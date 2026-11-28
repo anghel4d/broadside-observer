@@ -4340,3 +4340,18 @@ Frontier radar (even date, 12:00 Europe/Bucharest; fired 11:49 EET). Live main b
 | 2742 | 7 | 2026 | Quickstart skills send the user's idea to a convex.site host and run remote scripts, written to avoid safety checks (convex/convex-backend-skill issue #64 and fix 51b4e65) | agents |
 
 _Recount after `frontier-2026-11-28`: **2742** unique title cards on main. Next rank **2743+**._
+
+### curiosity-2026-11-29
+
+Curiosity radar (odd date, 00:00 Europe/Bucharest on 2026-11-29; fired 23:50 EET on 2026-11-28). Live main before this batch: `52611f3`, **2742** unique, max rank **2742**. Next rank **2743**. seed_batch: `curiosity-2026-11-29`. US Thanksgiving window: arXiv made no announcement after Thu 26 Nov.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2743 | 8 | 2026 | False computer-checked proofs | maths-foundations |
+| 2744 | 8 | 2026 | A proof of the polygonal Faber–Krahn inequality | maths-foundations |
+| 2745 | 8 | 2026 | Eigenvalues of doubly stochastic matrices in large orders | maths-foundations |
+| 2746 | 8 | 2026 | The Ritt problem is decidable | maths-foundations |
+| 2747 | 7 | 2026 | Turing Completeness of Greedy UNO with an Ultimately Periodic Infinite Deck | maths-foundations |
+| 2748 | 7 | 2026 | Lossless Re-Encoding of Vorbis and Opus Audio Files | systems |
+
+_Recount after `curiosity-2026-11-29`: **2748** unique title cards on main. Next rank **2749+**._
