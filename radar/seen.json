@@ -7046,17 +7046,21 @@
     "Lossless Re-Encoding of Vorbis and Opus Audio Files",
     "Revisiting the Algebraic Foundation of Relational Data (Prela), with \"Lua as a Query Language\"",
     "FastLanes: A Next-Gen File Format (PhD thesis)",
-    "Odin's #soa Compared With ISPC"
+    "Odin's #soa Compared With ISPC",
+    "Optimal Prepaging and Font Caching",
+    "A General Version of Crow's Shadow Volumes",
+    "Efficient Synchronization of Multiprocessors with Shared Memory",
+    "Allocation without Locking"
   ],
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "pass2_batch": "systems-prefill-2026-08-13",
   "pass2_count": 250,
   "curiosity_batch": "curiosity-2026-11-29",
   "curiosity_count": 6,
   "craft_batch": "craft-2026-11-29",
   "craft_count": 3,
-  "archive_batch": "archive-2026-11-28",
-  "archive_count": 3,
+  "archive_batch": "archive-2026-11-30",
+  "archive_count": 4,
   "frontier_batch": "frontier-2026-11-28",
   "frontier_count": 1,
   "rc3d_batch": "radiance-cascades-3d-2026-08-20",
@@ -9209,7 +9213,11 @@
     "https://doi.org/10.5463/thesis.1348",
     "https://odin-lang.org/news/soa-and-ispc/",
     "https://remy.wang/blog/lua-ql.html",
-    "https://research.vu.nl/en/publications/fastlanes-a-next-gen-file-format/"
+    "https://research.vu.nl/en/publications/fastlanes-a-next-gen-file-format/",
+    "https://doi.org/10.1145/2363.2367",
+    "https://doi.org/10.1109/MCG.1986.276543",
+    "https://doi.org/10.1145/48022.48024",
+    "https://doi.org/10.1002/spe.4380190704"
   ],
   "rc_wip_batch": "radiance-cascades-wip-2026-08-20",
   "rc_wip_count": 8,
@@ -23141,5 +23149,59 @@
     "2611.21277 r-connected unlabeled MAPF with makespan <= 2 is NP-hard for 2 <= r = O(|V|^(1-eps)) (Suzuki, Okumura). Formation-keeping hardness for RTS group moves; theory only",
     "2611.23715 JITAtlas: checks lifetime/borrow/ownership obligations of optimizer rewrites in CPython (15 new bugs, 47% precision). Refcount-specific",
     "https://www.nexusmods.com/witcher3/mods/15843 CRCGI Radiance Cascade SSGI for The Witcher 3 Remastered (v2 24 Nov, v2.2 27 Nov): shipping RC screen-space GI mod; no write-up or source yet"
+  ],
+  "archive_2026_11_30_batch": [
+    "2752-optimal-prepaging-and-font-caching",
+    "2753-a-general-version-of-crows-shadow-volumes",
+    "2754-efficient-synchronization-of-multiprocessors-with-shared-memory",
+    "2755-allocation-without-locking"
+  ],
+  "archive_2026_11_30_count": 4,
+  "archive_2026_11_30_titles": [
+    "Optimal Prepaging and Font Caching",
+    "A General Version of Crow's Shadow Volumes",
+    "Efficient Synchronization of Multiprocessors with Shared Memory",
+    "Allocation without Locking"
+  ],
+  "archive_2026_11_30_urls": [
+    "https://doi.org/10.1145/2363.2367",
+    "https://doi.org/10.1109/MCG.1986.276543",
+    "https://doi.org/10.1145/48022.48024",
+    "https://doi.org/10.1002/spe.4380190704"
+  ],
+  "archive_2026_11_30_arxiv": [],
+  "archive_2026_11_30_near_keepers": [
+    "Differential Evaluation: A Cache-Based Technique for Incremental Update of Graphical Displays of Structures (Dunlavey, SP&E 1993) — FIFO-cached re-execution of a display procedure with SHOW/UPDATE/ERASE modes; an immediate-mode-GUI ancestor; Wiley full text not reachable, abstract and the author's 2008 PAGE poster only; card when a readable copy appears",
+    "Boolean Array Structures for a Rule-Based Forward Chaining Inference Engine (Fordyce & Sullivan, APL 87) — second retry failed: Wayback returned TLS errors and HTTP 500 for the ACM PDF snapshot on 2026-11-29; still first pick for next Archive",
+    "Polymorphic Type, Region and Effect Inference (Talpin & Jouvelot, JFP 1992) — effect-system companion to Tofte-Talpin (030); open copy listed on research.amanote.com, not read; deferred for keep rate",
+    "Generating Soft Shadows with a Depth Buffer Algorithm (Brotman & Badler, IEEE CG&A 1984) — cited by 2753; shadow-volumes/soft-shadow lineage; not fetched",
+    "The Concept of a Supercompiler (Turchin, TOPLAS 1986) — not fetched; partial-evaluation lineage",
+    "I-structures: Data Structures for Parallel Computing (Arvind, Nikhil & Pingali, TOPLAS 1989) — write-once arrays with deferred reads; not fetched; ano/dataflow fit",
+    "CustoMalloc: Efficient Synthesized Memory Allocators (Grunwald & Zorn, SP&E 1993) — profile-synthesized allocators; Wiley only"
+  ],
+  "archive_2026_11_30_screened": [
+    "An APL Compiler for a Vector Processor (Budd, TOPLAS 1984)",
+    "A Directly Executable Encoding for APL (Hobson, TOPLAS 1984)",
+    "Q'Nial: A Portable Interpreter for the Nested Interactive Array Language, Nial (Jenkins, SP&E 1989)",
+    "A Structure for Efficient Update, Incremental Redisplay and Undo in Graphical Editors (Dannenberg, SP&E 1990)",
+    "Signalling Regions: Multiprocessing in a Shared Memory Reconsidered (Reynolds, SP&E 1990)",
+    "Logic-Programming Production Systems with METALOG (Schoppers, SP&E 1983)",
+    "A Comparison of Antialiasing Techniques (Crow, IEEE CG&A 1981)",
+    "A Characterization of Ten Rasterization Techniques (Gharachorloo et al., SIGGRAPH 1989) — hand-off, deferred again",
+    "A Linear-Time Probabilistic Counting Algorithm for Database Applications (Whang et al., TODS 1990) — hand-off, deferred again",
+    "Efficient Implementation of the First-Fit Strategy for Dynamic Storage Allocation (Brent, TOPLAS 1989)",
+    "Rules in Database Systems (Ceri & Ramakrishnan, ACM CSUR 1996)",
+    "Kleisli, a Functional Query System (Wong, JFP 2000)",
+    "Empirical and Analytic Study of Stack versus Heap Cost for Languages with Closures (Appel & Shao, JFP 1996)",
+    "A New Method for Functional Arrays (O'Neill & Burton, JFP 1997)",
+    "Efficient Graph Algorithms Using Lazy Monolithic Arrays (Johnsson, JFP 1998)",
+    "Memory Allocation Costs in Large C and C++ Programs (Detlefs, Dosser & Zorn, SP&E 1994)",
+    "Hardware Assistance for Z-Buffer Visible Surface Algorithms (Booth, Forsey & Paeth, IEEE CG&A 1986)",
+    "Powerlist: A Structure for Parallel Recursion (Misra, TOPLAS 1994)",
+    "Optimal Evaluation of Array Expressions on Massively Parallel Machines (Chatterjee et al., TOPLAS 1995)",
+    "Smart Recompilation (Tichy, TOPLAS 1986)",
+    "Incremental Data-Flow Analysis Algorithms (Ryder & Paull, TOPLAS 1988)",
+    "Spatial Transformations for Rapid Scan-Line Surface Shadowing (Robertson, IEEE CG&A 1989)",
+    "Efficient Shadow Computations in Ray Tracing (Woo, IEEE CG&A 1993)"
   ]
 }
