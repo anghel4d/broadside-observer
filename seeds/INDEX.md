@@ -4355,3 +4355,15 @@ Curiosity radar (odd date, 00:00 Europe/Bucharest on 2026-11-29; fired 23:50 EET
 | 2748 | 7 | 2026 | Lossless Re-Encoding of Vorbis and Opus Audio Files | systems |
 
 _Recount after `curiosity-2026-11-29`: **2748** unique title cards on main. Next rank **2749+**._
+
+### craft-2026-11-29
+
+Craft radar (odd date, 12:00 Europe/Bucharest; fired 11:52 EET). Live main before this batch: `3916b86`, **2748** unique, max rank **2748**. Next rank **2749**. seed_batch: `craft-2026-11-29`. US Thanksgiving window: arXiv made no announcement after Thu 26 Nov, so this run widened by date and category.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2749 | 8 | 2026 | Revisiting the Algebraic Foundation of Relational Data (Prela), with "Lua as a Query Language" | languages |
+| 2750 | 8 | 2026 | FastLanes: A Next-Gen File Format (PhD thesis) | systems |
+| 2751 | 7 | 2026 | Odin's #soa Compared With ISPC | languages |
+
+_Recount after `craft-2026-11-29`: **2751** unique title cards on main. Next rank **2752+**._
