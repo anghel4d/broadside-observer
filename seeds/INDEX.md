@@ -4367,3 +4367,16 @@ Craft radar (odd date, 12:00 Europe/Bucharest; fired 11:52 EET). Live main befor
 | 2751 | 7 | 2026 | Odin's #soa Compared With ISPC | languages |
 
 _Recount after `craft-2026-11-29`: **2751** unique title cards on main. Next rank **2752+**._
+
+### archive-2026-11-30
+
+Archive radar (even date, 00:00 Europe/Bucharest on 2026-11-30; fired 23:55 EET on 2026-11-29). Live main before this batch: `e752160`, **2751** unique, max rank **2751**. Next rank **2752**. seed_batch: `archive-2026-11-30`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2752 | 8 | 1985 | Optimal Prepaging and Font Caching | systems |
+| 2753 | 7 | 1986 | A General Version of Crow's Shadow Volumes | graphics |
+| 2754 | 8 | 1988 | Efficient Synchronization of Multiprocessors with Shared Memory | systems |
+| 2755 | 8 | 1989 | Allocation without Locking | systems |
+
+_Recount after `archive-2026-11-30`: **2755** unique title cards on main. Next rank **2756+**._
