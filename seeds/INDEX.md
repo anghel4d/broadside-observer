@@ -4394,3 +4394,20 @@ Frontier radar (even date, 12:00 Europe/Bucharest; fired 11:54 EET). Live main b
 | 2760 | 8 | 2026 | Does a Trivially True Predicate Invalidate a Kernel-Checked Proof? An Independent Build and Dependency Audit of the Alpöge Lean Archive for the Riemann Hypothesis | maths-foundations |
 
 _Recount after `frontier-2026-11-30`: **2760** unique title cards on main. Next rank **2761+**._
+
+### curiosity-2026-12-01
+
+Curiosity radar (odd date, 00:00 Europe/Bucharest on 2026-12-01; fired 23:54 EET on 2026-11-30). Live main before this batch: `2dfa87f`, **2760** unique, max rank **2760**. Next rank **2761**. seed_batch: `curiosity-2026-12-01`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2761 | 8 | 2026 | Capture of a diffusing lamb by three diffusing lions: hidden symmetry and an exact solution | maths-foundations |
+| 2762 | 8 | 2026 | A family of integrals for π with the symmetry z ↦ 2/z, and the bound μ(π) ≤ 6.0446 | maths-foundations |
+| 2763 | 8 | 2026 | More than 2^d neighbourly simplices in R^d | maths-foundations |
+| 2764 | 8 | 2026 | Explicit O(1) Tree Code | maths-foundations |
+| 2765 | 7 | 2026 | A construction of optimal single-track Gray codes of length 2p | maths-foundations |
+| 2766 | 7 | 2026 | An evaluation of spectral zeta functions of metric graphs at any integer argument | maths-foundations |
+| 2767 | 8 | 2026 | A proof of the weak Meyniel's Conjecture | game-ai |
+| 2768 | 7 | 2026 | Nature's simplest perfect strategy | maths-foundations |
+
+_Recount after `curiosity-2026-12-01`: **2768** unique title cards on main. Next rank **2769+**._
