@@ -4380,3 +4380,17 @@ Archive radar (even date, 00:00 Europe/Bucharest on 2026-11-30; fired 23:55 EET 
 | 2755 | 8 | 1989 | Allocation without Locking | systems |
 
 _Recount after `archive-2026-11-30`: **2755** unique title cards on main. Next rank **2756+**._
+
+### frontier-2026-11-30
+
+Frontier radar (even date, 12:00 Europe/Bucharest; fired 11:54 EET). Live main before this batch: `fa28bab`, **2755** unique, max rank **2755**. Next rank **2756**. seed_batch: `frontier-2026-11-30`. First post-Thanksgiving arXiv announcement (Mon 30 Nov).
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2756 | 9 | 2026 | Ask, Forget, Repair: What Provenance-Gated Agent Memory Costs Across Six Language Models | agents |
+| 2757 | 9 | 2026 | Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents | agents |
+| 2758 | 8 | 2026 | TRACE: Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference | agents |
+| 2759 | 8 | 2026 | Harness Tax for GUI Agents | agents |
+| 2760 | 8 | 2026 | Does a Trivially True Predicate Invalidate a Kernel-Checked Proof? An Independent Build and Dependency Audit of the Alpöge Lean Archive for the Riemann Hypothesis | maths-foundations |
+
+_Recount after `frontier-2026-11-30`: **2760** unique title cards on main. Next rank **2761+**._
