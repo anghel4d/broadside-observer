@@ -4411,3 +4411,17 @@ Curiosity radar (odd date, 00:00 Europe/Bucharest on 2026-12-01; fired 23:54 EET
 | 2768 | 7 | 2026 | Nature's simplest perfect strategy | maths-foundations |
 
 _Recount after `curiosity-2026-12-01`: **2768** unique title cards on main. Next rank **2769+**._
+
+### craft-2026-12-01
+
+Craft radar (odd date, 12:00 Europe/Bucharest; fired 11:53 EET). Live main before this batch: `37072a2`, **2768** unique, max rank **2768**. Next rank **2769**. seed_batch: `craft-2026-12-01`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2769 | 8 | 2026 | Ray Tracing Large Dynamic Game Worlds on AMD GPUs (GPC 2026), with "Ray tracing large, dynamic worlds with RT-MLAS" | graphics |
+| 2770 | 8 | 2026 | Pathfinding for games, and a planner of blocks, areas and doors | game-ai |
+| 2771 | 8 | 2026 | Who Owns the Wheel (retiring stash and scheduler for the `wheel` timer library) | systems |
+| 2772 | 8 | 2026 | A Better UTF-8 Automaton | systems |
+| 2773 | 7 | 2026 | Memory management in 40 major C projects, a survey | systems |
+
+_Recount after `craft-2026-12-01`: **2773** unique title cards on main. Next rank **2774+**._
