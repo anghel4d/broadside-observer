@@ -7081,17 +7081,20 @@
     "Pathfinding for games, and a planner of blocks, areas and doors",
     "Who Owns the Wheel (retiring stash and scheduler for the `wheel` timer library)",
     "A Better UTF-8 Automaton",
-    "Memory management in 40 major C projects, a survey"
+    "Memory management in 40 major C projects, a survey",
+    "Radiosity in Flatland",
+    "Radiosity for Dynamic Scenes in Flatland with the Visibility Complex",
+    "Basic Polymorphic Typechecking"
   ],
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "pass2_batch": "systems-prefill-2026-08-13",
   "pass2_count": 250,
   "curiosity_batch": "curiosity-2026-12-01",
   "curiosity_count": 8,
   "craft_batch": "craft-2026-12-01",
   "craft_count": 5,
-  "archive_batch": "archive-2026-11-30",
-  "archive_count": 4,
+  "archive_batch": "archive-2026-12-02",
+  "archive_count": 3,
   "frontier_batch": "frontier-2026-11-30",
   "frontier_count": 5,
   "rc3d_batch": "radiance-cascades-3d-2026-08-20",
@@ -9268,7 +9271,13 @@
     "https://kronuz.github.io/blog/retiring-the-sparse-wheel/",
     "https://github.com/Kronuz/wheel",
     "https://orlp.net/blog/utf8-dfa/",
-    "https://theconsensus.dev/p/2026/11/08/c-memory-management-survey.html"
+    "https://theconsensus.dev/p/2026/11/08/c-memory-management-survey.html",
+    "https://doi.org/10.1111/1467-8659.1130181",
+    "https://publications.ri.cmu.edu/storage/publications/pub_files/pub1/heckbert_paul_1992_1/heckbert_paul_1992_1.pdf",
+    "https://doi.org/10.1111/1467-8659.1530237",
+    "https://people.csail.mit.edu/fredo/PUBLI/EG96.pdf",
+    "https://doi.org/10.1016/0167-6423(87)90019-0",
+    "https://lucacardelli.name/Papers/BasicTypechecking.pdf"
   ],
   "rc_wip_batch": "radiance-cascades-wip-2026-08-20",
   "rc_wip_count": 8,
@@ -27621,5 +27630,47 @@
     "2611.37221 MKC: Exact k-mer Counting into a Compact Cache-Line Cuckoo Index (Szewczyk) — two-choice cuckoo table of 64-byte buckets, Elias-Fano quotients, one cache line per lookup",
     "https://lucastilford.com/memoria/veilfall.html Veilfall (Tilford, 9 Nov) — pure C++17 RTS, fixed 30 Hz sim over flat pools (8,192 units), 64x64 spatial hash rebuilt per tick, 48 cached flow fields; devlog",
     "https://www.danielbellido.com/post/gpu-driven-cascaded-shadows-executeindirect-and-persistent-gpu-data Bellido, GPU-driven cascaded shadows with ExecuteIndirect and persistent caster data (DX12)"
+  ],
+  "archive_2026_12_02_batch": [
+    "2774-radiosity-in-flatland",
+    "2775-radiosity-for-dynamic-scenes-in-flatland-with-the-visibility-complex",
+    "2776-basic-polymorphic-typechecking"
+  ],
+  "archive_2026_12_02_count": 3,
+  "archive_2026_12_02_titles": [
+    "Radiosity in Flatland",
+    "Radiosity for Dynamic Scenes in Flatland with the Visibility Complex",
+    "Basic Polymorphic Typechecking"
+  ],
+  "archive_2026_12_02_urls": [
+    "https://doi.org/10.1111/1467-8659.1130181",
+    "https://publications.ri.cmu.edu/storage/publications/pub_files/pub1/heckbert_paul_1992_1/heckbert_paul_1992_1.pdf",
+    "https://doi.org/10.1111/1467-8659.1530237",
+    "https://people.csail.mit.edu/fredo/PUBLI/EG96.pdf",
+    "https://doi.org/10.1016/0167-6423(87)90019-0",
+    "https://lucacardelli.name/Papers/BasicTypechecking.pdf"
+  ],
+  "archive_2026_12_02_arxiv": [],
+  "archive_2026_12_02_near_keepers": [
+    "Getting Rid of Links in Hierarchical Radiosity (Stamminger, Schirmacher, Slusallek & Seidel, CGF 1998) — link-free HR by shooting only unshot radiosity so link count decays exponentially; recompute instead of store; best fit for the FMM/HR link-refinement thread; author PDF (graphics.cs.uni-sb.de eg98-links.pdf) 404s, Wayback snapshot 2011-03-31 exists but web.archive.org unreachable from the box; card when a copy is readable",
+    "A Nonblocking Algorithm for Shared Queues Using Compare-and-Swap (Prakash, Lee & Johnson, IEEE TC 1994, doi 10.1109/12.280802) — pre-Michael-Scott CAS FIFO with snapshot-and-help; IEEE only, UF TR 91-002 not found online",
+    "Compact Hash Tables Using Bidirectional Linear Probing (Cleary, IEEE TC 1984; Crossref lists the author as 'Clerry', doi 10.1109/tc.1984.1676499) — quotient-style compact hashing ancestor for open-addressing; closed access",
+    "A Syntax-Free Semantics for the APL Operators (Elgot, Perlis & Snyder, IPL 1982, doi 10.1016/0020-0190(82)90069-2) — APL operators as semantic objects; closed access",
+    "Boolean Array Structures for a Rule-Based Forward Chaining Inference Engine (Fordyce & Sullivan, APL 87) — third retry failed 2026-12-01: availability API now reports a 2024-04-15 200 snapshot of dl.acm.org/doi/pdf/10.1145/384282.28337, but web.archive.org TLS-fails from the box and WebFetch reports no stored copy; try from a browser"
+  ],
+  "archive_2026_12_02_screened": [
+    "Engines from Continuations (Dybvig & Hieb, Computer Languages 1989)",
+    "Efficient Hierarchical Refinement and Clustering for Radiosity in Complex Environments (Gibson & Hubbold, CGF 1996)",
+    "A Practical Analysis of Clustering Strategies for Hierarchical Radiosity (Hasenfratz, Damez, Sillion & Drettakis, CGF 1999)",
+    "Conservative Visibility and Strong Occlusion for Viewspace Partitioning of Densely Occluded Scenes (Cohen-Or, Fibich, Halperin & Zadicario, CGF 1998)",
+    "Database Applications of the FETCH-AND-ADD Instruction (Stone, IEEE TC 1984)",
+    "Storage Allocation is NP-Hard (Robson, IPL 1980)",
+    "A Logical Basis for Nested Array Data Structures (Jenkins & Glasgow, Computer Languages 1989)",
+    "Implementation of a Wait-Free Synchronization Primitive that Solves n-Process Consensus (Feitelson & Rudolph, IPL 1989)",
+    "Systematic Derivation of Incremental Programs (Liu & Teitelbaum, SCP 1995)",
+    "Progressive Refinement of Raster Images (Sloan & Tanimoto, IEEE TC 1979)",
+    "Non-Associative Parallel Prefix Computation (Chen & Hou, IPL 1992)",
+    "Smoothsort, an Alternative for Sorting in Situ (Dijkstra, SCP 1982)",
+    "Polymorphic Type, Region and Effect Inference (Talpin & Jouvelot, JFP 1992) — dropped from the queue: card 142 (The Type and Effect Discipline) already covers this line"
   ]
 }

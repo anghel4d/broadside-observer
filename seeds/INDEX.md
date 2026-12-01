@@ -4425,3 +4425,15 @@ Craft radar (odd date, 12:00 Europe/Bucharest; fired 11:53 EET). Live main befor
 | 2773 | 7 | 2026 | Memory management in 40 major C projects, a survey | systems |
 
 _Recount after `craft-2026-12-01`: **2773** unique title cards on main. Next rank **2774+**._
+
+### archive-2026-12-02
+
+Archive radar (even date, 00:00 Europe/Bucharest on 2026-12-02; fired 23:45 EET on 2026-12-01). Live main before this batch: `51ea5f7`, **2773** unique, max rank **2773**. Next rank **2774**. seed_batch: `archive-2026-12-02`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2774 | 8 | 1992 | Radiosity in Flatland | graphics |
+| 2775 | 8 | 1996 | Radiosity for Dynamic Scenes in Flatland with the Visibility Complex | graphics |
+| 2776 | 8 | 1987 | Basic Polymorphic Typechecking | languages |
+
+_Recount after `archive-2026-12-02`: **2776** unique title cards on main. Next rank **2777+**._
