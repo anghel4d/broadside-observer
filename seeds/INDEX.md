@@ -4437,3 +4437,18 @@ Archive radar (even date, 00:00 Europe/Bucharest on 2026-12-02; fired 23:45 EET 
 | 2776 | 8 | 1987 | Basic Polymorphic Typechecking | languages |
 
 _Recount after `archive-2026-12-02`: **2776** unique title cards on main. Next rank **2777+**._
+
+### frontier-2026-12-02
+
+Frontier radar (even date, 12:00 Europe/Bucharest; fired 11:50 EET). Live main before this batch: `6bee271`, **2776** unique, max rank **2776**. Next rank **2777**. seed_batch: `frontier-2026-12-02`. arXiv announcements Tue 1 Dec and Wed 2 Dec 2026.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2777 | 9 | 2026 | Model or Scaffold? Decomposing the Ability of AI Coding Agents with Explanatory Item Response Theory | agents |
+| 2778 | 9 | 2026 | Freehand: The Bitter Lesson Comes to Agent Harnesses | agents |
+| 2779 | 9 | 2026 | Everything Is a Commit: git-harness, a Git-Native Coding Agent Harness | agents |
+| 2780 | 8 | 2026 | PrefixChain: Compact Prefix Caching for Hybrid LLMs | agents |
+| 2781 | 8 | 2026 | Measure Then Revise: Budgeted Compute Routers From a Harness Self-Improvement Loop | agents |
+| 2782 | 9 | 2026 | When Nothing Announces the Change: Derivation-Certificate Memory under Silent Environment Drift | agents |
+
+_Recount after `frontier-2026-12-02`: **2782** unique title cards on main. Next rank **2783+**._
