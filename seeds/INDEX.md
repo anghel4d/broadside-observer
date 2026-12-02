@@ -4452,3 +4452,20 @@ Frontier radar (even date, 12:00 Europe/Bucharest; fired 11:50 EET). Live main b
 | 2782 | 9 | 2026 | When Nothing Announces the Change: Derivation-Certificate Memory under Silent Environment Drift | agents |
 
 _Recount after `frontier-2026-12-02`: **2782** unique title cards on main. Next rank **2783+**._
+
+### curiosity-2026-12-03
+
+Curiosity radar (odd date, 00:00 Europe/Bucharest on 2026-12-03; fired 23:47 EET on 2026-12-02). Live main before this batch: `ca1e50b`, **2782** unique, max rank **2782**. Next rank **2783**. seed_batch: `curiosity-2026-12-03`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2783 | 9 | 2026 | Galactic quasi-polynomial quantum algorithms for integral and module lattices | maths-foundations |
+| 2784 | 8 | 2026 | EFX Need Not Exist | game-ai |
+| 2785 | 8 | 2026 | The random k-SAT threshold is at most the survey propagation prediction | maths-foundations |
+| 2786 | 8 | 2026 | The limit shape of uniform alternating sign matrices | maths-foundations |
+| 2787 | 8 | 2026 | A quartic lower bound for the Hilbert number | maths-foundations |
+| 2788 | 7 | 2026 | Colouring Euclidean spaces | maths-foundations |
+| 2789 | 8 | 2026 | The planar Gates of Hell problem via recursive matrix sparsification | graphics |
+| 2790 | 7 | 2026 | Below 3/4: the critical connectivity of Kuramoto networks is at most 0.717 | maths-foundations |
+
+_Recount after `curiosity-2026-12-03`: **2790** unique title cards on main. Next rank **2791+**._
