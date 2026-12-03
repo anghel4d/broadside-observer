@@ -4483,3 +4483,15 @@ Craft radar (odd date, 12:00 Europe/Bucharest; fired 11:45 EET). Live main befor
 | 2795 | 7 | 2026 | Floating-Point Printing and Parsing Can Be Simple And Fast (with its Zig std.fmt.float adoption) | languages |
 
 _Recount after `craft-2026-12-03`: **2795** unique title cards on main. Next rank **2796+**._
+
+### archive-2026-12-04
+
+Archive radar (even date, 00:00 Europe/Bucharest on 2026-12-04; fired 23:48 EET on 2026-12-03). Live main before this batch: `8c49368`, **2795** unique, max rank **2795**. Next rank **2796**. seed_batch: `archive-2026-12-04`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2796 | 7 | 1976 | An Efficient, Incremental, Automatic Garbage Collector | languages |
+| 2797 | 7 | 1994 | Are Wait-Free Algorithms Fast? | engines |
+| 2798 | 7 | 1995 | Using Multiset Discrimination to Solve Language Processing Problems Without Hashing | languages |
+
+_Recount after `archive-2026-12-04`: **2798** unique title cards on main. Next rank **2799+**._

@@ -7128,16 +7128,19 @@
     "Lightning-Speed Futexes",
     "TLA+ Model Checking 4,600× Faster on a GPU: PaxosCommit in 3.65 Seconds (warpspec)",
     "Introducing BasedPL (an APL-derived array language with named axes, autodiff and fused kernels)",
-    "Floating-Point Printing and Parsing Can Be Simple And Fast (with its Zig std.fmt.float adoption)"
+    "Floating-Point Printing and Parsing Can Be Simple And Fast (with its Zig std.fmt.float adoption)",
+    "An Efficient, Incremental, Automatic Garbage Collector",
+    "Are Wait-Free Algorithms Fast?",
+    "Using Multiset Discrimination to Solve Language Processing Problems Without Hashing"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "pass2_batch": "systems-prefill-2026-08-13",
   "pass2_count": 250,
   "curiosity_batch": "curiosity-2026-12-03",
   "curiosity_count": 8,
   "craft_batch": "craft-2026-12-03",
   "craft_count": 5,
-  "archive_batch": "archive-2026-12-02",
+  "archive_batch": "archive-2026-12-04",
   "archive_count": 3,
   "frontier_batch": "frontier-2026-12-02",
   "frontier_count": 6,
@@ -9344,7 +9347,13 @@
     "https://bpl.fast.ai/blog/introducing-basedpl.html",
     "https://github.com/AnswerDotAI/basedpl",
     "https://research.swtch.com/fp",
-    "https://codeberg.org/ziglang/zig/pulls/37793"
+    "https://codeberg.org/ziglang/zig/pulls/37793",
+    "https://doi.org/10.1145/360336.360345",
+    "https://people.cs.umass.edu/~emery/classes/cmpsci691s-fall2004/papers/p522-deutsch.pdf",
+    "https://doi.org/10.1145/179812.179902",
+    "https://groups.csail.mit.edu/tds/papers/Lynch/jacm94-waitfree.pdf",
+    "https://doi.org/10.1016/0304-3975(94)00183-J",
+    "https://cs.nyu.edu/home/people/in_memoriam/paige/papers/hash.ps"
   ],
   "rc_wip_batch": "radiance-cascades-wip-2026-08-20",
   "rc_wip_count": 8,
@@ -34157,5 +34166,51 @@
     "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/ Reidel, 128-bit atomics on AArch64 in Cranelift (ldaxp/stlxp vs LSE CASP) — good practice note, compiler-backend specific",
     "https://willcrichton.net/notes/verus-lean-bitset/ Crichton, Proof-oriented programming in Verus vs Lean on a verified bitset — type-safety craft, held for cap",
     "https://devblogs.microsoft.com/directx/agility-sdk-1-621-retail-and-shader-model-6-10 SM 6.10 retail: LinAlg Matrix, DebugBreak, TriangleObjectPositions/ClusterID, variable groupshared — D3D12-side; card 2693 already covers clustered geometry"
+  ],
+  "archive_2026_12_04_batch": [
+    "2796-an-efficient-incremental-automatic-garbage-collector",
+    "2797-are-wait-free-algorithms-fast",
+    "2798-using-multiset-discrimination-to-solve-language-processing-problems"
+  ],
+  "archive_2026_12_04_count": 3,
+  "archive_2026_12_04_titles": [
+    "An Efficient, Incremental, Automatic Garbage Collector",
+    "Are Wait-Free Algorithms Fast?",
+    "Using Multiset Discrimination to Solve Language Processing Problems Without Hashing"
+  ],
+  "archive_2026_12_04_urls": [
+    "https://doi.org/10.1145/360336.360345",
+    "https://people.cs.umass.edu/~emery/classes/cmpsci691s-fall2004/papers/p522-deutsch.pdf",
+    "https://doi.org/10.1145/179812.179902",
+    "https://groups.csail.mit.edu/tds/papers/Lynch/jacm94-waitfree.pdf",
+    "https://doi.org/10.1016/0304-3975(94)00183-J",
+    "https://cs.nyu.edu/home/people/in_memoriam/paige/papers/hash.ps"
+  ],
+  "archive_2026_12_04_arxiv": [],
+  "archive_2026_12_04_near_keepers": [
+    "Reasoning About Arrays (Reynolds, CACM 1979, 10.1145/359104.359110) — Hoare-style array logic with arrays as functions; open PDF on CMU KiltHub is a scan with no text layer and no OCR on the box; read page images next time",
+    "Semantics of Production Systems (Pacini & Turini, Information and Computation 1987, 10.1016/0890-5401(87)90016-2) — operational/denotational semantics of production systems with powerdomains; only abstract and references seen (Elsevier 403, Academia stub)",
+    "Shifting Garbage Collection Overhead to Compile Time (Barth, CACM 1977, 10.1145/359636.359713) — compile-time ownership/reclamation ancestor; ACM PDF 403 and no other copy found",
+    "Getting Rid of Links in Hierarchical Radiosity (Stamminger et al., CGF 1998, 10.1111/1467-8659.00264) — still closed; author PDF 404, Wayback fetch returns the viewer HTML only",
+    "Engines from Continuations (Dybvig & Hieb, Computer Languages 1989, 10.1016/0096-0551(89)90018-0) — no readable open copy (Indiana pubs link redirects, CiteSeerX only)",
+    "Fordyce & Sullivan 1987 (APL 87, 10.1145/384282.28337) — fourth retry failed; ACM 403, Wayback snapshot body empty",
+    "A Comparison of Three Shadow Volume Algorithms (Slater, The Visual Computer 1992, 10.1007/bf01901026) — closed; fits the missing shadow-volumes lineage",
+    "The Discoveries of Continuations (Reynolds, LASC 1993, 10.1007/bf01019459) — closed"
+  ],
+  "archive_2026_12_04_screened": [
+    "Fixing Some Space Leaks with a Garbage Collector (Wadler, SPE 1987)",
+    "Lazy Garbage Collection (Glaser & Thompson, SPE 1987)",
+    "Faster Optimal Parallel Prefix Sums and List Ranking (Cole & Vishkin, IC 1989)",
+    "Arrays in Pure Functional Programming Languages (Grue, LASC 1989)",
+    "Block Structures, Indirect Addressing, and Garbage Collection (Kain, CACM 1969)",
+    "Minimizing Garbage Collection as a Function of Region Size (Larson, SICOMP 1977)",
+    "Performance Analysis of On-the-Fly Garbage Collection (Hickey & Cohen, CACM 1984)",
+    "A Fast Algorithm for Copying List Structures (Clark, CACM 1978)",
+    "Continuation-Based Program Transformation Strategies (Wand, JACM 1980)",
+    "The Complexity of Maintaining an Array and Computing Its Partial Sums (Fredman, JACM 1982)",
+    "Hashing Schemes for Extendible Arrays (Rosenberg & Stockmeyer, JACM 1977)",
+    "The Scanline Principle (Barkan & Gordon, The Visual Computer 1999)",
+    "Space-Efficient Region Filling in Raster Graphics (Henrich, The Visual Computer 1994)",
+    "Dynamic Partitioning for Array Languages (Phillips & Adams, CACM 1972)"
   ]
 }
