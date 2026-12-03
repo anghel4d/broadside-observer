@@ -4469,3 +4469,17 @@ Curiosity radar (odd date, 00:00 Europe/Bucharest on 2026-12-03; fired 23:47 EET
 | 2790 | 7 | 2026 | Below 3/4: the critical connectivity of Kuramoto networks is at most 0.717 | maths-foundations |
 
 _Recount after `curiosity-2026-12-03`: **2790** unique title cards on main. Next rank **2791+**._
+
+### craft-2026-12-03
+
+Craft radar (odd date, 12:00 Europe/Bucharest; fired 11:45 EET). Live main before this batch: `2be7a55`, **2790** unique, max rank **2790**. Next rank **2791**. seed_batch: `craft-2026-12-03`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2791 | 8 | 2026 | Shokado and Bento: GPU compiler infrastructure as one C library (0.1.0-alpha) | graphics |
+| 2792 | 8 | 2026 | Lightning-Speed Futexes | systems |
+| 2793 | 8 | 2026 | TLA+ Model Checking 4,600× Faster on a GPU: PaxosCommit in 3.65 Seconds (warpspec) | systems |
+| 2794 | 8 | 2026 | Introducing BasedPL (an APL-derived array language with named axes, autodiff and fused kernels) | languages |
+| 2795 | 7 | 2026 | Floating-Point Printing and Parsing Can Be Simple And Fast (with its Zig std.fmt.float adoption) | languages |
+
+_Recount after `craft-2026-12-03`: **2795** unique title cards on main. Next rank **2796+**._
