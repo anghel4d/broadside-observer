@@ -4495,3 +4495,18 @@ Archive radar (even date, 00:00 Europe/Bucharest on 2026-12-04; fired 23:48 EET 
 | 2798 | 7 | 1995 | Using Multiset Discrimination to Solve Language Processing Problems Without Hashing | languages |
 
 _Recount after `archive-2026-12-04`: **2798** unique title cards on main. Next rank **2799+**._
+
+### frontier-2026-12-04
+
+Frontier radar (even date, 12:00 Europe/Bucharest; fired 11:53 EET). Live main before this batch: `49a8e5a`, **2798** unique, max rank **2798**. Next rank **2799**. seed_batch: `frontier-2026-12-04`. arXiv announcements Thu 3 Dec and Fri 4 Dec 2026.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2799 | 9 | 2026 | HarnessTax: How Much Does the Harness Matter for Coding Agents? | agents |
+| 2800 | 9 | 2026 | Waiting for Gödel: Do Self-Improving Agents Improve at Improving? | agents |
+| 2801 | 8 | 2026 | AutoCache: Agentic Search for LLM Prefix Cache Compression | agents |
+| 2802 | 8 | 2026 | Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity in LLM Security Review | agents |
+| 2803 | 8 | 2026 | RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement | agents |
+| 2804 | 7 | 2026 | Which Read Supplied That Reply? Auditing Shared and Cached MCP Work | agents |
+
+_Recount after `frontier-2026-12-04`: **2804** unique title cards on main. Next rank **2805+**._
