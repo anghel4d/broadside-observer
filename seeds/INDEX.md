@@ -4510,3 +4510,18 @@ Frontier radar (even date, 12:00 Europe/Bucharest; fired 11:53 EET). Live main b
 | 2804 | 7 | 2026 | Which Read Supplied That Reply? Auditing Shared and Cached MCP Work | agents |
 
 _Recount after `frontier-2026-12-04`: **2804** unique title cards on main. Next rank **2805+**._
+
+### curiosity-2026-12-05
+
+Curiosity radar (odd date, 00:00 Europe/Bucharest on 2026-12-05; fired 23:51 EET on 2026-12-04). Live main before this batch: `6e4f89a`, **2804** unique, max rank **2804**. Next rank **2805**. seed_batch: `curiosity-2026-12-05`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2805 | 8 | 2026 | Erdős's 1974 distance-product volume problem resolved: the ball is always the unique maximizer in d ≥ 2 | maths-foundations |
+| 2806 | 8 | 2026 | Every graph with no K7⁻ minor is 6-colorable (two independent proofs) | maths-foundations |
+| 2807 | 8 | 2026 | Formalizing Leray–Hopf Nonuniqueness for the Unforced Navier–Stokes Equations | maths-foundations |
+| 2808 | 7 | 2026 | Self-organized cell flows recorded in the microstructure of tooth enamel | maths-foundations |
+| 2809 | 7 | 2026 | Recamán's sequence at high altitude | maths-foundations |
+| 2810 | 7 | 2026 | A solution to the covariogram problem in R³ | maths-foundations |
+
+_Recount after `curiosity-2026-12-05`: **2810** unique title cards on main. Next rank **2811+**._
