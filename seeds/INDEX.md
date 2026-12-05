@@ -4538,3 +4538,16 @@ Craft radar (odd date, 12:00 Europe/Bucharest; fired 11:46 EET). Live main befor
 | 2814 | 7 | 2026 | VK_EXT_cooperative_vector (Vulkan 1.4.370): cross-vendor per-invocation matrix-vector ops for small neural networks in shaders | graphics |
 
 _Recount after `craft-2026-12-05`: **2814** unique title cards on main. Next rank **2815+**._
+
+### archive-2026-12-06
+
+Archive radar (even date, 00:00 Europe/Bucharest on 2026-12-06; fired 23:52 EET on 2026-12-05). Live main before this batch: `096ca91`, **2814** unique, max rank **2814**. Next rank **2815**. seed_batch: `archive-2026-12-06`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2815 | 7 | 1979 | Reasoning About Arrays | languages |
+| 2816 | 7 | 1998 | The Implementation and Evaluation of Fusion and Contraction in Array Languages | languages |
+| 2817 | 7 | 1999 | Space-Efficient Scheduling of Nested Parallelism | systems |
+| 2818 | 8 | 2007 | Implicit Visibility and Antiradiance for Interactive Global Illumination | graphics |
+
+_Recount after `archive-2026-12-06`: **2818** unique title cards on main. Next rank **2819+**._
