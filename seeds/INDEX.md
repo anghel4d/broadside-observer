@@ -4525,3 +4525,16 @@ Curiosity radar (odd date, 00:00 Europe/Bucharest on 2026-12-05; fired 23:51 EET
 | 2810 | 7 | 2026 | A solution to the covariogram problem in R³ | maths-foundations |
 
 _Recount after `curiosity-2026-12-05`: **2810** unique title cards on main. Next rank **2811+**._
+
+### craft-2026-12-05
+
+Craft radar (odd date, 12:00 Europe/Bucharest; fired 11:46 EET). Live main before this batch: `dbe3241`, **2810** unique, max rank **2810**. Next rank **2811**. seed_batch: `craft-2026-12-05`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2811 | 8 | 2026 | Building Correct Systems Software (lease-client: Aeneas-to-Lean proofs, Veil model checking, refinement and deterministic simulation) | systems |
+| 2812 | 8 | 2026 | FlashM2L: A Parity-Ordered FP64 Tensor-Core Multipole-to-Local Operator That Runs the Black-Box FMM Above the FP64 Vector Peak | engines |
+| 2813 | 7 | 2026 | WebGPU - Futhark on your GPU in your browser (experimental WebGPU backend merged) | languages |
+| 2814 | 7 | 2026 | VK_EXT_cooperative_vector (Vulkan 1.4.370): cross-vendor per-invocation matrix-vector ops for small neural networks in shaders | graphics |
+
+_Recount after `craft-2026-12-05`: **2814** unique title cards on main. Next rank **2815+**._
