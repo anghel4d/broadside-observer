@@ -7155,17 +7155,21 @@
     "Building Correct Systems Software (lease-client: Aeneas-to-Lean proofs, Veil model checking, refinement and deterministic simulation)",
     "FlashM2L: A Parity-Ordered FP64 Tensor-Core Multipole-to-Local Operator That Runs the Black-Box FMM Above the FP64 Vector Peak",
     "WebGPU - Futhark on your GPU in your browser (experimental WebGPU backend merged)",
-    "VK_EXT_cooperative_vector (Vulkan 1.4.370): cross-vendor per-invocation matrix-vector ops for small neural networks in shaders"
+    "VK_EXT_cooperative_vector (Vulkan 1.4.370): cross-vendor per-invocation matrix-vector ops for small neural networks in shaders",
+    "Reasoning About Arrays",
+    "The Implementation and Evaluation of Fusion and Contraction in Array Languages",
+    "Space-Efficient Scheduling of Nested Parallelism",
+    "Implicit Visibility and Antiradiance for Interactive Global Illumination"
   ],
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "pass2_batch": "systems-prefill-2026-08-13",
   "pass2_count": 250,
   "curiosity_batch": "curiosity-2026-12-03",
   "curiosity_count": 8,
   "craft_batch": "craft-2026-12-05",
   "craft_count": 4,
-  "archive_batch": "archive-2026-12-04",
-  "archive_count": 3,
+  "archive_batch": "archive-2026-12-06",
+  "archive_count": 4,
   "frontier_batch": "frontier-2026-12-04",
   "frontier_count": 6,
   "rc3d_batch": "radiance-cascades-3d-2026-08-20",
@@ -9389,7 +9393,15 @@
     "https://arxiv.org/abs/2612.05388",
     "https://futhark-lang.org/blog/2026-12-04-webgpu.html",
     "https://github.com/diku-dk/futhark/pull/2140",
-    "https://github.com/KhronosGroup/Vulkan-Docs/blob/v1.4.370/proposals/VK_EXT_cooperative_vector.adoc"
+    "https://github.com/KhronosGroup/Vulkan-Docs/blob/v1.4.370/proposals/VK_EXT_cooperative_vector.adoc",
+    "https://doi.org/10.1145/359104.359110",
+    "https://www.cs.cmu.edu/afs/cs/user/jcr/ftp/arrayreason.pdf",
+    "https://doi.org/10.1145/277650.277663",
+    "https://www.cs.utexas.edu/~lin/papers/pldi98.pdf",
+    "https://doi.org/10.1145/314602.314607",
+    "https://www.cs.cmu.edu/~guyb/papers/toplas98.pdf",
+    "https://doi.org/10.1145/1276377.1276453",
+    "https://www-sop.inria.fr/reves/Basilic/2007/DSDD07/ImplicitVisibilityAndAntiradiance.pdf"
   ],
   "rc_wip_batch": "radiance-cascades-wip-2026-08-20",
   "rc_wip_count": 8,
@@ -37892,5 +37904,51 @@
     "web: https://blog.yoshuawuyts.com/linear-types-assume-convergence — linear (!Leak) values may only be held in !div (provably terminating) contexts; Leak vs Forget; Rust design note",
     "web: https://multiarrayqueue.github.io/Paper_LF_WF_MultiArrayQueues.pdf — lock-free and wait-free Multi-Array Queue (Procházka, 30 Nov 2026): garbage-free growable array queue, KP-style helping; self-described academic, no benchmarks",
     "web: https://modulovalue.com/blog/vectorizing-ascii-decoding/ — ASCII validation 2.5 to 114 GB/s in Dart via SWAR/SIMD, step-by-step; good teaching, Dart-specific"
+  ],
+  "archive_2026_12_06_batch": [
+    "2815-reasoning-about-arrays",
+    "2816-the-implementation-and-evaluation-of-fusion-and-contraction-in-array-languages",
+    "2817-space-efficient-scheduling-of-nested-parallelism",
+    "2818-implicit-visibility-and-antiradiance-for-interactive-global-illumination"
+  ],
+  "archive_2026_12_06_count": 4,
+  "archive_2026_12_06_titles": [
+    "Reasoning About Arrays",
+    "The Implementation and Evaluation of Fusion and Contraction in Array Languages",
+    "Space-Efficient Scheduling of Nested Parallelism",
+    "Implicit Visibility and Antiradiance for Interactive Global Illumination"
+  ],
+  "archive_2026_12_06_urls": [
+    "https://doi.org/10.1145/359104.359110",
+    "https://www.cs.cmu.edu/afs/cs/user/jcr/ftp/arrayreason.pdf",
+    "https://doi.org/10.1145/277650.277663",
+    "https://www.cs.utexas.edu/~lin/papers/pldi98.pdf",
+    "https://doi.org/10.1145/314602.314607",
+    "https://www.cs.cmu.edu/~guyb/papers/toplas98.pdf",
+    "https://doi.org/10.1145/1276377.1276453",
+    "https://www-sop.inria.fr/reves/Basilic/2007/DSDD07/ImplicitVisibilityAndAntiradiance.pdf"
+  ],
+  "archive_2026_12_06_arxiv": [],
+  "archive_2026_12_06_near_keepers": [
+    "Fast and Accurate Hierarchical Radiosity Using Global Visibility (Durand, Drettakis & Puech, TOG 1999, 10.1145/318009.318012) — visibility-skeleton-driven HR link refinement and exact point-to-polygon form factors; open PDF at people.csail.mit.edu/fredo/TOG/tog.pdf; cut only by the 20% cap (sits beside 2775 and 2818)",
+    "Parallelizing Complex Scans and Reductions (Fisher & Ghuloum, PLDI 1994, 10.1145/178243.178255) — extracts parallel prefix from sequential loops by finding closed forms for compositions of the loop body; ACM 403 from the box, no author copy found; strong ano fit",
+    "An Exhaustive Error-Bounding Algorithm for Hierarchical Radiosity (Holzschuch & Sillion, CGF 1998, 10.1111/1467-8659.00285) — per-link error bounds driving refinement; HAL copy inria-00098630 behind a bot check from the box",
+    "A Light Hierarchy for Fast Rendering of Scenes with Many Lights (Paquette, Poulin & Drettakis, CGF 1998, 10.1111/1467-8659.00254) — octree of virtual lights with error bounds, a lightcuts ancestor; INRIA and ETS PDFs returned HTTP 500 this run",
+    "Reference Counting as a Computational Interpretation of Linear Logic (Chirimar, Gunter & Riecke, JFP 1996, 10.1017/S0956796800001660) — open Cambridge PDF fetched (22k words) but not read in time; candidate for a reference-counting thread beside 2796",
+    "Minimizing Reference Count Updating with Deferred and Anchored Pointers for Functional Data Structures (Baker, SIGPLAN Notices 1994, 10.1145/185009.185016) — readable on the plover.com hbaker archive; short, beside 2796 and Perceus",
+    "Relational Data-Base Management and APL (Codd, APL 79, 10.1145/390009.804439) — Codd on APL and the relational model; abstract only, ACM 403",
+    "Texture-Based Visibility for Efficient Lighting Simulation (Soler & Sillion, TOG 2000, 10.1145/380666.380679) — convolution visibility maps inside HR with clustering; successor to card 1521, ACM 403"
+  ],
+  "archive_2026_12_06_screened": [
+    "Typed Memory Management via Static Capabilities (Walker, Crary & Morrisett, TOPLAS 2000) — journal version of card 028; dropped as a near-duplicate",
+    "Regions (Chamberlain, Lewis, Lin & Snyder, APL 98) — ZPL regions already covered by card 2358",
+    "Wait-Free Algorithms for Fast, Long-Lived Renaming (Moir & Anderson, SCP 1995)",
+    "Object-Oriented Execution of OPS5 Production Systems (Odeh & Padget, OOPSLA 1993)",
+    "Sparse Arrays in J (Hui, APL 98)",
+    "Transforming High-Level Data-Parallel Programs into Vector Operations (Prins & Palmer, PPoPP 1993)",
+    "Set Constraints for Destructive Array Update Optimization (Wand & Clinger, JFP 2001)",
+    "Bounded Radiosity – Illumination on General Surfaces and Clusters (Stamminger, Slusallek & Seidel, CGF 1997)",
+    "A Brief Introduction to Regions (Tofte, ISMM 1998) — overview; card 030 covers the core work",
+    "Simple Linear-Time Polygon Triangulation (Dallant & Iacono, arXiv 2612.04591, 2026) — suggested by craft-2026-12-05; not archive-shaped (2026) and purely theoretical (K = 2^258)"
   ]
 }
