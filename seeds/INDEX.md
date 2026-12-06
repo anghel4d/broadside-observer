@@ -4563,3 +4563,14 @@ Frontier radar (even date, 12:00 Europe/Bucharest on Sunday 2026-12-06; fired 11
 | 2821 | 7 | 2026 | mcpfs: MCP Filesystem Tools | agents |
 
 _Recount after `frontier-2026-12-06`: **2821** unique title cards on main. Next rank **2822+**._
+
+### curiosity-2026-12-07
+
+Curiosity radar (odd date, 00:00 Europe/Bucharest on 2026-12-07; fired 16:52 EST on 2026-12-06). Live main before this batch: `f859e16`, **2821** unique, max rank **2821**. Next rank **2822**. seed_batch: `curiosity-2026-12-07`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2822 | 8 | 2026 | The smooth four-dimensional Poincaré conjecture is false: exotic four-spheres from Khovanov homology and from the Yamabe invariant | maths-foundations |
+| 2823 | 7 | 2026 | Straight boundary segments in the limiting shapes of Abelian sandpiles | maths-foundations |
+
+_Recount after `curiosity-2026-12-07`: **2823** unique title cards on main. Next rank **2824+**._
