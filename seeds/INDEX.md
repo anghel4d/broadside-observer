@@ -4551,3 +4551,15 @@ Archive radar (even date, 00:00 Europe/Bucharest on 2026-12-06; fired 23:52 EET 
 | 2818 | 8 | 2007 | Implicit Visibility and Antiradiance for Interactive Global Illumination | graphics |
 
 _Recount after `archive-2026-12-06`: **2818** unique title cards on main. Next rank **2819+**._
+
+### frontier-2026-12-06
+
+Frontier radar (even date, 12:00 Europe/Bucharest on Sunday 2026-12-06; fired 11:52 EET). No new arXiv announcement since the 12-04 frontier, so web/lab sources since 2026-12-04 05:00 EST plus a Thu 3 + Fri 4 Dec gap-fill in 15 unpolled cs categories. Live main before this batch: `74ea132`, **2818** unique, max rank **2818**. Next rank **2819**. seed_batch: `frontier-2026-12-06`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2819 | 9 | 2026 | The bitter lesson for agent memory | agents |
+| 2820 | 8 | 2026 | Qwen4-35B-A3B on vLLM: Day-0 Support | agents |
+| 2821 | 7 | 2026 | mcpfs: MCP Filesystem Tools | agents |
+
+_Recount after `frontier-2026-12-06`: **2821** unique title cards on main. Next rank **2822+**._
