@@ -7166,16 +7166,20 @@
     "mcpfs: MCP Filesystem Tools",
     "Making Separation Logic Verification Scale: Strategies and Lessons from a Large-Scale Case Study",
     "Split Radiance Cascades in WebGPU: pmndrs/gi's rebuild, audited against the paper and the authors' Chandra source",
-    "Pocket RTS: open-source TypeScript libraries for deterministic lockstep RTS (determinism, lockstep, grid flow fields and marches)"
+    "Pocket RTS: open-source TypeScript libraries for deterministic lockstep RTS (determinism, lockstep, grid flow fields and marches)",
+    "A Parallel Algorithm for the Efficient Solution of a General Class of Recurrence Equations",
+    "Reference Counting as a Computational Interpretation of Linear Logic",
+    "Fast Horizon Computation at All Points of a Terrain with Visibility and Shading Applications",
+    "Fast and Accurate Hierarchical Radiosity Using Global Visibility"
   ],
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "pass2_batch": "systems-prefill-2026-08-13",
   "pass2_count": 250,
   "curiosity_batch": "curiosity-2026-12-03",
   "curiosity_count": 8,
   "craft_batch": "craft-2026-12-07",
   "craft_count": 3,
-  "archive_batch": "archive-2026-12-06",
+  "archive_batch": "archive-2026-12-08",
   "archive_count": 4,
   "frontier_batch": "frontier-2026-12-06",
   "frontier_count": 3,
@@ -9417,7 +9421,15 @@
     "https://arxiv.org/abs/2612.07538",
     "https://github.com/pmndrs/gi/blob/main/docs/radiance-cascades/divergence.md",
     "https://github.com/pmndrs/gi",
-    "https://github.com/baijunjie/pocketrts"
+    "https://github.com/baijunjie/pocketrts",
+    "https://doi.org/10.1109/TC.1973.5009159",
+    "https://gwern.net/doc/cs/algorithm/1973-kogge.pdf",
+    "https://doi.org/10.1017/S0956796800001660",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0956796800001660",
+    "https://doi.org/10.1109/2945.675656",
+    "https://research.cs.queensu.ca/home/jstewart/papers/tvcg97.pdf",
+    "https://doi.org/10.1145/318009.318012",
+    "https://people.csail.mit.edu/fredo/TOG/tog.pdf"
   ],
   "rc_wip_batch": "radiance-cascades-wip-2026-08-20",
   "rc_wip_count": 8,
@@ -39635,5 +39647,72 @@
     "https://brad.westness.cc/2026/12/02/introducing-faultline/ Faultline (Westness, 2 Dec) — deterministic simulation testing for .NET 10/11 with seed replay and Perfetto traces; language-specific, principles already in 2811",
     "https://github.com/NJUCG/tile-based-frame-extrapolation Tile-based Frame Extrapolation (Pu et al., SIGGRAPH Asia 2026 code) — G-buffer-guided warp + tiled irradiance-repair net; paper not yet public, scene-dependent network; card when the paper lands",
     "https://github.com/linebender/vello/releases/tag/v0.12.1 Vello 0.12.1 / sparse-strips 0.5.0 / glifo 0.6.0 (7 Dec) — Mali device loss from an underflowed workgroup-array index in the discarded arm of select(); foldhash glyph-cache keys; release churn"
+  ],
+  "archive_2026_12_08_batch": [
+    "2827-a-parallel-algorithm-for-the-efficient-solution-of-a-general-class-of-recurrence-equations",
+    "2828-reference-counting-as-a-computational-interpretation-of-linear-logic",
+    "2829-fast-horizon-computation-at-all-points-of-a-terrain-with-visibility-and-shading-applications",
+    "2830-fast-and-accurate-hierarchical-radiosity-using-global-visibility"
+  ],
+  "archive_2026_12_08_count": 4,
+  "archive_2026_12_08_titles": [
+    "A Parallel Algorithm for the Efficient Solution of a General Class of Recurrence Equations",
+    "Reference Counting as a Computational Interpretation of Linear Logic",
+    "Fast Horizon Computation at All Points of a Terrain with Visibility and Shading Applications",
+    "Fast and Accurate Hierarchical Radiosity Using Global Visibility"
+  ],
+  "archive_2026_12_08_urls": [
+    "https://doi.org/10.1109/TC.1973.5009159",
+    "https://gwern.net/doc/cs/algorithm/1973-kogge.pdf",
+    "https://doi.org/10.1017/S0956796800001660",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0956796800001660",
+    "https://doi.org/10.1109/2945.675656",
+    "https://research.cs.queensu.ca/home/jstewart/papers/tvcg97.pdf",
+    "https://doi.org/10.1145/318009.318012",
+    "https://people.csail.mit.edu/fredo/TOG/tog.pdf"
+  ],
+  "archive_2026_12_08_arxiv": [],
+  "archive_2026_12_08_near_keepers": [
+    "Multipole Expansion of the Light Vector (Hausner, IEEE TVCG 3(1) 1997, 10.1109/2945.582335) — spherical-harmonic multipole expansion of the light field of an unoccluded, possibly nonuniform area source: a two-phase 'source coefficients, then evaluate anywhere' split that is literally a P2M/M2P step for lighting; no open copy found (IEEE only, abstract read via OpenAlex); top FMM/M2L+RC fit, first pick when a copy turns up",
+    "Minimizing Reference Count Updating with Deferred and Anchored Pointers for Functional Data Structures (Baker, SIGPLAN Notices 29(9) 1994, 10.1145/185009.185016) — readable on the plover.com hbaker archive; cut by the 20% cap as the second reference-counting card of the night (cited from 2828)",
+    "Mesh Layouts for Block-Based Caches (Yoon & Lindstrom, IEEE TVCG 2006, 10.1109/TVCG.2006.162) — cache-oblivious mesh layout metric; no open copy probed this run",
+    "Algorithms for Reporting and Counting Geometric Intersections (Bentley & Ottmann, IEEE TC 1979, 10.1109/TC.1979.1675432) — the plane-sweep classic; uncarded; IEEE only, no open copy probed",
+    "Parallel View-Dependent Level-of-Detail Control (Hu, Sander & Hoppe, IEEE TVCG 2010, 10.1109/TVCG.2009.101) — GPU-parallel progressive-mesh LOD; not read",
+    "Aspects of Applicative Programming for Parallel Processing (Friedman & Wise, IEEE TC 1978, 10.1109/TC.1978.1675100) — applicative/speculative parallel evaluation of cons; IEEE only",
+    "Does APL Really Need Run-Time Checking? (Bauer & Saal, Software: Practice and Experience 1974) — static type/shape inference for APL; Wiley only, no open copy found",
+    "Characterizing the Performance of Algorithms for Lock-Free Objects (T. Johnson, IEEE TC 1995, 10.1109/12.467694) — queueing-model analysis of lock-free retry contention; IEEE only"
+  ],
+  "archive_2026_12_08_screened": [
+    "Design Considerations for Array Processing Languages (Wetherell, SPE 1980) — array-language design survey; Wiley only, not read",
+    "Extensions to Grid Selector Composition and Compilation in APL (Treat & Budd, IPL 1984) — APL selection compilation; 4 citations, Elsevier only",
+    "Does APL Really Need Run-Time Parsing? (Strawn, SPE 1977) — companion to Bauer & Saal; Wiley only",
+    "Reference Count Garbage Collection (Christopher, SPE 1984) — cycle detection for RC; superseded in-library by 2378 line",
+    "Cyclic Reference Counting with Lazy Mark-Scan (Lins, IPL 1992) — open copy at kar.kent.ac.uk; the ancestor of Bacon–Rajan, covered by 2378",
+    "Stop-and-Copy and One-Bit Reference Counting (Wise, IPL 1993) — short note; Elsevier only",
+    "Introspective Sorting and Selection Algorithms (Musser, SPE 1997) — introsort; well known, low Broadside fit",
+    "A Killer Adversary for Quicksort (McIlroy, SPE 1999) — delightful; better suited to a Curiosity slot",
+    "How to Make a Correct Multiprocess Program Execute Correctly on a Multiprocessor (Lamport, IEEE TC 1997) — follow-up to the carded 1979 sequential-consistency paper; IEEE only",
+    "A High Performance Memory Allocator for Object-Oriented Systems (Chang & Gehringer, IEEE TC 1996) — hardware-assisted allocator; IEEE only, weak fit vs memory-allocators lineage",
+    "Conservative and Tiled Rasterization Using a Modified Triangle Set-Up (Akenine-Möller & Aila, JGT 2005) — short JGT technique; Taylor & Francis only",
+    "Simple and Efficient Traversal Methods for Quadtrees and Octrees (Frisken & Perry, JGT 2002) — bit-trick traversal; no open copy probed",
+    "Asynchronous Parallel Prefix Computation (Manohar & Tierno, IEEE TC 1998) — hardware prefix circuits; outside ano scope",
+    "Efficient Conservative Visibility Culling Using the Prioritized-Layered Projection Algorithm (Klosowski & Silva, IEEE TVCG 2001) — PLP culling; IEEE only",
+    "Fast and Accurate Hierarchical Radiosity Using Global Visibility (Durand, Drettakis & Puech, TOG 1999) — 12-06 near-keeper retried and KEPT as 2830",
+    "Reference Counting as a Computational Interpretation of Linear Logic (Chirimar, Gunter & Riecke, JFP 1996) — 12-06 near-keeper retried and KEPT as 2828",
+    "A Light Hierarchy for Many Lights (Paquette, Poulin & Drettakis, CGF 1998) — 12-06 near-keeper; INRIA Basilic page returned HTTP 500 again"
+  ],
+  "archive_2026_12_08_web_screened": [
+    "Parallel hashing algorithms (Goto, Ida & Gunji, IPL 1977) — skimmed title only",
+    "A hashing method for fast set operations (Sassa & Goto, IPL 1976) — skimmed title only",
+    "A Rule-based Extension to the C++ Language (Mulvaney & Bristow, SPE 1997) — production rules in C++; 6 citations",
+    "Automatic parallel control structures in SequenceL (Cooke & Andersen, SPE 2000) — normalize-transpose semantics; weak evidence",
+    "Frame-to-frame coherent animation with two-pass radiosity (Martin, Pueyo & Tost, IEEE TVCG 2003)",
+    "Random-Accessible Compressed Triangle Meshes (Yoon & Lindstrom, IEEE TVCG 2007)",
+    "Using Graphics Hardware to Speed Up Visibility Queries (Alonso & Holzschuch, JGT 2000) — open on HAL",
+    "Efficient Shadows for Sampled Environment Maps (Ben-Artzi, Ramamoorthi & Agrawala, JGT 2006) — open via Columbia",
+    "Data Parallel Algorithms (Hillis & Steele, CACM 1986) — already in seen.json titles; skipped at dedupe",
+    "Fast allocation and deallocation of memory based on object lifetimes (Hanson, SPE 1990) — already in library; skipped at dedupe",
+    "How to Make a Multiprocessor Computer That Correctly Executes Multiprocess Programs (Lamport, IEEE TC 1979) — already in library; skipped at dedupe",
+    "Fast Multipole Method for Solving the Radiosity Equation (Springer chapter, 2007, 10.1007/978-3-540-34288-5_58) — surfaced while probing Hausner; not read"
   ]
 }
