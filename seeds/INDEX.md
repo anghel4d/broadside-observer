@@ -4586,3 +4586,16 @@ Craft radar (odd date, 12:00 Europe/Bucharest; fired 11:50 EET). Live main befor
 | 2826 | 6 | 2026 | Pocket RTS: open-source TypeScript libraries for deterministic lockstep RTS (determinism, lockstep, grid flow fields and marches) | game-ai |
 
 _Recount after `craft-2026-12-07`: **2826** unique title cards on main. Next rank **2827+**._
+
+### archive-2026-12-08
+
+Archive radar (even date, 00:00 Europe/Bucharest on 2026-12-08; fired 23:52 EET on 2026-12-07). Live main before this batch: `e8e58c3`, **2826** unique, max rank **2826**. Next rank **2827**. seed_batch: `archive-2026-12-08`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2827 | 8 | 1973 | A Parallel Algorithm for the Efficient Solution of a General Class of Recurrence Equations | systems |
+| 2828 | 7 | 1996 | Reference Counting as a Computational Interpretation of Linear Logic | languages |
+| 2829 | 7 | 1998 | Fast Horizon Computation at All Points of a Terrain with Visibility and Shading Applications | graphics |
+| 2830 | 8 | 1999 | Fast and Accurate Hierarchical Radiosity Using Global Visibility | graphics |
+
+_Recount after `archive-2026-12-08`: **2830** unique title cards on main. Next rank **2831+**._
