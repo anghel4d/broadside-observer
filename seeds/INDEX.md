@@ -4574,3 +4574,15 @@ Curiosity radar (odd date, 00:00 Europe/Bucharest on 2026-12-07; fired 16:52 EST
 | 2823 | 7 | 2026 | Straight boundary segments in the limiting shapes of Abelian sandpiles | maths-foundations |
 
 _Recount after `curiosity-2026-12-07`: **2823** unique title cards on main. Next rank **2824+**._
+
+### craft-2026-12-07
+
+Craft radar (odd date, 12:00 Europe/Bucharest; fired 11:50 EET). Live main before this batch: `ed45060`, **2823** unique, max rank **2823**. Next rank **2824**. seed_batch: `craft-2026-12-07`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2824 | 8 | 2026 | Making Separation Logic Verification Scale: Strategies and Lessons from a Large-Scale Case Study | systems |
+| 2825 | 7 | 2026 | Split Radiance Cascades in WebGPU: pmndrs/gi's rebuild, audited against the paper and the authors' Chandra source | graphics |
+| 2826 | 6 | 2026 | Pocket RTS: open-source TypeScript libraries for deterministic lockstep RTS (determinism, lockstep, grid flow fields and marches) | game-ai |
+
+_Recount after `craft-2026-12-07`: **2826** unique title cards on main. Next rank **2827+**._
