@@ -4611,3 +4611,17 @@ Frontier radar (even date, 12:00 Europe/Bucharest on Tuesday 2026-12-08; fired 1
 | 2833 | 8 | 2026 | DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons? | agents |
 
 _Recount after `frontier-2026-12-08`: **2833** unique title cards on main. Next rank **2834+**._
+
+### curiosity-2026-12-09
+
+Curiosity radar (odd date, 00:00 Europe/Bucharest on 2026-12-09; fired 23:53 EET on 2026-12-08). Live main before this batch: `8622acf`, **2833** unique, max rank **2833**. Next rank **2834**. seed_batch: `curiosity-2026-12-09`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2834 | 9 | 2026 | Resolution of singularities in positive and mixed characteristic: an anonymous 4.5-million-line Lean development | maths-foundations |
+| 2835 | 8 | 2026 | Hilbert's tenth problem over totally real number fields | maths-foundations |
+| 2836 | 7 | 2026 | Building monostable Platonic solids | maths-foundations |
+| 2837 | 7 | 2026 | Exact residual entropy of the monotile artificial spin ice and the sign of Pauling's error | maths-foundations |
+| 2838 | 8 | 2026 | The Post Correspondence Problem with Four Pairs | languages |
+
+_Recount after `curiosity-2026-12-09`: **2838** unique title cards on main. Next rank **2839+**._
