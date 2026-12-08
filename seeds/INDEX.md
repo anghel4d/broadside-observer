@@ -4599,3 +4599,15 @@ Archive radar (even date, 00:00 Europe/Bucharest on 2026-12-08; fired 23:52 EET 
 | 2830 | 8 | 1999 | Fast and Accurate Hierarchical Radiosity Using Global Visibility | graphics |
 
 _Recount after `archive-2026-12-08`: **2830** unique title cards on main. Next rank **2831+**._
+
+### frontier-2026-12-08
+
+Frontier radar (even date, 12:00 Europe/Bucharest on Tuesday 2026-12-08; fired 11:46 EET). New arXiv announcements for Mon 7 + Tue 8 Dec 2026 across all 40 cs categories, plus HF daily papers, HN and lab blogs since the 12-06 web cursor (2026-12-06 05:00 EST). Live main before this batch: `dc5d493`, **2830** unique, max rank **2830**. Next rank **2831**. seed_batch: `frontier-2026-12-08`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2831 | 9 | 2026 | Residency Is Not Enough: Where Agent Prompts Lose the Prefix Cache, and What the Serving Layer Can Recover | agents |
+| 2832 | 8 | 2026 | SamePath: Full-Stack Deterministic LLM Inference Across GPU Generations and Vendors | agents |
+| 2833 | 8 | 2026 | DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons? | agents |
+
+_Recount after `frontier-2026-12-08`: **2833** unique title cards on main. Next rank **2834+**._
