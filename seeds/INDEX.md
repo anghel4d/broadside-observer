@@ -4637,5 +4637,9 @@ Craft radar (odd date, 12:00 Europe/Bucharest on 2026-12-09; fired 11:50 EET). a
 | 2841 | 7 | 2026 | FPSQ: Flexible and Performant Segmented Queues with Lock-Free and Wait-Free Progress and Two-Level Index Access | systems |
 | 2842 | 7 | 2026 | Algebraic Properties of Integer Division for Compilers | languages |
 | 2843 | 7 | 2026 | A very nasty unsound optimisation bug (Futhark: size facts, safety-check certificates and dead-code elimination) | languages |
+| 2844 | 8 | 2004 | Spherical Harmonic Gradients for Mid-Range Illumination | graphics |
+| 2845 | 7 | 2006 | Wavelet Radiance Transport for Interactive Indirect Lighting | graphics |
+| 2846 | 7 | 1999 | Face Cluster Radiosity | graphics |
+| 2847 | 8 | 2007 | Scan Primitives for GPU Computing | systems |
 
-_Recount after `craft-2026-12-09`: **2843** unique title cards on main. Next rank **2844+**._
+_Recount after `archive-2026-12-10`: **2847** unique title cards on main. Next rank **2848+**._
