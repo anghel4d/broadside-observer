@@ -7192,16 +7192,20 @@
     "Optimizing beyond the compiler with kernel-checked equivalence proofs (Tacit Research)",
     "FPSQ: Flexible and Performant Segmented Queues with Lock-Free and Wait-Free Progress and Two-Level Index Access",
     "Algebraic Properties of Integer Division for Compilers",
-    "A very nasty unsound optimisation bug (Futhark: size facts, safety-check certificates and dead-code elimination)"
+    "A very nasty unsound optimisation bug (Futhark: size facts, safety-check certificates and dead-code elimination)",
+    "Spherical Harmonic Gradients for Mid-Range Illumination",
+    "Wavelet Radiance Transport for Interactive Indirect Lighting",
+    "Face Cluster Radiosity",
+    "Scan Primitives for GPU Computing"
   ],
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "pass2_batch": "systems-prefill-2026-08-13",
   "pass2_count": 250,
   "curiosity_batch": "curiosity-2026-12-09",
   "curiosity_count": 5,
   "craft_batch": "craft-2026-12-09",
   "craft_count": 5,
-  "archive_batch": "archive-2026-12-08",
+  "archive_batch": "archive-2026-12-10",
   "archive_count": 4,
   "frontier_batch": "frontier-2026-12-08",
   "frontier_count": 3,
@@ -9466,7 +9470,17 @@
     "https://tacitresearch.com/blog/proved-faster-machine-code/",
     "https://arxiv.org/abs/2612.11697",
     "https://arxiv.org/abs/2612.09449",
-    "https://futhark-lang.org/blog/2026-12-08-a-very-nasty-soundness-bug.html"
+    "https://futhark-lang.org/blog/2026-12-08-a-very-nasty-soundness-bug.html",
+    "https://doi.org/10.2312/EGWR/EGSR04/331-336",
+    "https://diglib.eg.org/bitstreams/b4a9c8ec-f3ac-4814-9306-3eb6f12fa046/download",
+    "https://doi.org/10.2312/EGWR/EGSR06/161-171",
+    "https://diglib.eg.org/bitstreams/22db7437-f3ac-4f82-a3e1-6ebb83e80bb8/download",
+    "https://inria.hal.science/inria-00379398",
+    "https://doi.org/10.2312/EGWR/EGWR99/293-304",
+    "https://doi.org/10.1007/978-3-7091-6809-7_26",
+    "https://diglib.eg.org/bitstreams/899d3edf-3147-4148-a2ae-3ea0574e92b3/download",
+    "https://doi.org/10.2312/EGGH/EGGH07/097-106",
+    "https://diglib.eg.org/bitstreams/475b901c-aec7-432b-afac-c1f1b8fa8b26/download"
   ],
   "rc_wip_batch": "radiance-cascades-wip-2026-08-20",
   "rc_wip_count": 8,
@@ -45037,5 +45051,62 @@
     "2612.12689 Distributed Local Guidance for High-Performance MAPF (Watanabe, Okumura) — partitions LG construction for PIBT-family MAPF; RTS crowd pathing relevance, incremental",
     "State of Allocators in 2026 – Finally Stabilised (cetra3) — Rust allocator API stabilised in 1.100; bump/arena use-case tutorial",
     "Adapting CPython for yk (Laurence Tratt) — yk meta-tracing JIT retrofitted onto CPython in days; beats CPython JIT on several AWFY benchmarks; blog numbers, follow-up to earlier yk post"
-  ]
+  ],
+  "archive_2026_12_10_batch": [
+    "2844-spherical-harmonic-gradients-for-mid-range-illumination",
+    "2845-wavelet-radiance-transport-for-interactive-indirect-lighting",
+    "2846-face-cluster-radiosity",
+    "2847-scan-primitives-for-gpu-computing"
+  ],
+  "archive_2026_12_10_count": 4,
+  "archive_2026_12_10_titles": [
+    "Spherical Harmonic Gradients for Mid-Range Illumination",
+    "Wavelet Radiance Transport for Interactive Indirect Lighting",
+    "Face Cluster Radiosity",
+    "Scan Primitives for GPU Computing"
+  ],
+  "archive_2026_12_10_urls": [
+    "https://doi.org/10.2312/EGWR/EGSR04/331-336",
+    "https://diglib.eg.org/bitstreams/b4a9c8ec-f3ac-4814-9306-3eb6f12fa046/download",
+    "https://doi.org/10.2312/EGWR/EGSR06/161-171",
+    "https://diglib.eg.org/bitstreams/22db7437-f3ac-4f82-a3e1-6ebb83e80bb8/download",
+    "https://inria.hal.science/inria-00379398",
+    "https://doi.org/10.2312/EGWR/EGWR99/293-304",
+    "https://doi.org/10.1007/978-3-7091-6809-7_26",
+    "https://diglib.eg.org/bitstreams/899d3edf-3147-4148-a2ae-3ea0574e92b3/download",
+    "https://doi.org/10.2312/EGGH/EGGH07/097-106",
+    "https://diglib.eg.org/bitstreams/475b901c-aec7-432b-afac-c1f1b8fa8b26/download"
+  ],
+  "archive_2026_12_10_arxiv": [],
+  "archive_2026_12_10_near_keepers": [
+    "Multipole Expansion of the Light Vector (Hausner, IEEE TVCG 3(1) 1997, 10.1109/2945.582335) — retried: OpenAlex still lists no OA copy and the Eurographics Digital Library search has no record; still the top M2L+RC fit, needs a library copy",
+    "A Practical Algorithm for Exact Array Dependence Analysis (Pugh, CACM 35(8) 1992, 10.1145/135226.135233) — the Omega test, ano-compiler fit; OpenAlex marks it OA on ACM DL but dl.acm.org returns 403 to the box; first pick next Archive with a browser",
+    "Advanced Compiler Optimizations for Supercomputers (Padua & Wolfe, CACM 29(12) 1986, 10.1145/7902.7904) — vectorization/dependence survey for ano lowering; ACM DL OA but 403 from the box",
+    "Minimizing Reference Count Updating with Deferred and Anchored Pointers for Functional Data Structures (Baker, SIGPLAN Notices 29(9) 1994, 10.1145/185009.185016) — carried from 12-08; readable, cut by the cap again (no RC card this night)",
+    "Real-Time Diffuse Global Illumination Using Radiance Hints (Papaioannou, HPG 2011, 10.1145/2018323.2018326) — SH probe-grid GI with occlusion-aware hints, RC-adjacent; no open copy found",
+    "Efficient Stream Compaction on Wide SIMD Many-Core Architectures (Billeter, Olsson & Assarsson, HPG 2009, 10.1145/1572769.1572795) — compaction without full scan, pairs with 2847; no open copy probed"
+  ],
+  "archive_2026_12_10_screened": [
+    "Making Radiance and Irradiance Caching Practical: Adaptive Caching and Neighbor Clamping (Křivánek et al., EGSR 2006) — OA on diglib; cache tuning, weaker M2L+RC fit than 2844",
+    "An Irradiance Atlas for Global Illumination in Complex Production Scenes (Christensen & Batali, EGSR 2004) — OA on diglib; production brick-map cache, offline",
+    "Coherent Out-of-Core Point-Based Global Illumination (Kontkanen et al., EGSR/CGF 2011) — 2011, Wiley only",
+    "The Soft Heap (Chazelle, JACM 2000) — Curiosity candidate rather than Archive engine fit",
+    "A Fast Bit-Vector Algorithm for Approximate String Matching (Myers, JACM 1999) — bit-parallel DP, Curiosity/ano candidate",
+    "Fast Allocation and Deallocation with an Improved Buddy System (Brodal, Demaine & Munro, Acta Informatica 2005) — Springer only",
+    "A Construction of Distributed Reference Counting (Moreau, Acta Informatica 2001) — distributed setting, off-mission",
+    "Parallel Discrete Event Simulation (Fujimoto, CACM 1990) — RTS sim fit but survey; ACM DL 403",
+    "A Survey of Stream Processing (Stephens, Acta Informatica 1997) — survey, Springer only",
+    "Algorithms for Reporting and Counting Geometric Intersections (Bentley & Ottmann, IEEE TC 1979) — carried near keeper, still no open copy",
+    "Mesh Layouts for Block-Based Caches (Yoon & Lindstrom, TVCG 2006) — carried near keeper, no open copy found"
+  ],
+  "archive_2026_12_10_funnel": {
+    "raw_records": 3012,
+    "unique_titles": 2683,
+    "already_seen": 87,
+    "unique_unseen": 2579,
+    "cheap_filter_slice": 437,
+    "shortlist": 21,
+    "keepers": 4,
+    "keep_rate": 0.19
+  }
 }
