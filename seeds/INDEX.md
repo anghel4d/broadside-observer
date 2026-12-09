@@ -4625,3 +4625,17 @@ Curiosity radar (odd date, 00:00 Europe/Bucharest on 2026-12-09; fired 23:53 EET
 | 2838 | 8 | 2026 | The Post Correspondence Problem with Four Pairs | languages |
 
 _Recount after `curiosity-2026-12-09`: **2838** unique title cards on main. Next rank **2839+**._
+
+### craft-2026-12-09
+
+Craft radar (odd date, 12:00 Europe/Bucharest on 2026-12-09; fired 11:50 EET). arXiv submissions 5–9 Dec 2026 across 22 categories plus grouped keyword queries; HN, lobste.rs, GitHub releases, blog indexes and targeted web searches since the 12-07 cursor (2026-12-07 04:45 EST). Live main before this batch: `5013466`, **2838** unique, max rank **2838**. Next rank **2839**. seed_batch: `craft-2026-12-09`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2839 | 8 | 2026 | D3D12 Work Lists: GPU-Driven Rendering with Dynamic Program Selection (spec v0.86) | graphics |
+| 2840 | 8 | 2026 | Optimizing beyond the compiler with kernel-checked equivalence proofs (Tacit Research) | languages |
+| 2841 | 7 | 2026 | FPSQ: Flexible and Performant Segmented Queues with Lock-Free and Wait-Free Progress and Two-Level Index Access | systems |
+| 2842 | 7 | 2026 | Algebraic Properties of Integer Division for Compilers | languages |
+| 2843 | 7 | 2026 | A very nasty unsound optimisation bug (Futhark: size facts, safety-check certificates and dead-code elimination) | languages |
+
+_Recount after `craft-2026-12-09`: **2843** unique title cards on main. Next rank **2844+**._
