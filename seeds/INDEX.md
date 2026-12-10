@@ -4643,3 +4643,15 @@ Craft radar (odd date, 12:00 Europe/Bucharest on 2026-12-09; fired 11:50 EET). a
 | 2847 | 8 | 2007 | Scan Primitives for GPU Computing | systems |
 
 _Recount after `archive-2026-12-10`: **2847** unique title cards on main. Next rank **2848+**._
+
+### frontier-2026-12-10
+
+Frontier radar (even date, 12:00 Europe/Bucharest on Thursday 2026-12-10; fired 11:50 EET). New arXiv announcements for Wed 9 + Thu 10 Dec 2026 across all 40 cs categories, plus HF daily papers, HN and lab blogs since the 12-08 web cursor (2026-12-08 04:46 EST). Live main before this batch: `c61e3a3`, **2847** unique, max rank **2847**. Next rank **2848**. seed_batch: `frontier-2026-12-10`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2848 | 9 | 2026 | A Large-Scale Characterization of Human-Driven Agentic Workloads | agents |
+| 2849 | 8 | 2026 | Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode | agents |
+| 2850 | 8 | 2026 | A N log^2 N Radiosity Method for Global Illumination with Provably Convergent Negative-Light Occlusion | graphics |
+
+_Recount after `frontier-2026-12-10`: **2850** unique title cards on main. Next rank **2851+**._
