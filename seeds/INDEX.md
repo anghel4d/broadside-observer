@@ -4655,3 +4655,18 @@ Frontier radar (even date, 12:00 Europe/Bucharest on Thursday 2026-12-10; fired 
 | 2850 | 8 | 2026 | A N log^2 N Radiosity Method for Global Illumination with Provably Convergent Negative-Light Occlusion | graphics |
 
 _Recount after `frontier-2026-12-10`: **2850** unique title cards on main. Next rank **2851+**._
+
+### curiosity-2026-12-11
+
+Curiosity radar (odd date, 00:00 Europe/Bucharest on 2026-12-11; fired 23:46 EET on 2026-12-10). Live main before this batch: `3e7bd45`, **2850** unique, max rank **2850**. Next rank **2851**. seed_batch: `curiosity-2026-12-11`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2851 | 8 | 2026 | The multiplier conjecture disproved twice: new infinite families of abelian difference sets (Kölsch; Feng–Kang–Schmidt–Xiang) | maths-foundations |
+| 2852 | 9 | 2026 | The sausage conjecture in dimensions five and higher | maths-foundations |
+| 2853 | 8 | 2026 | The figure eight is the unique action minimiser in its symmetry class | maths-foundations |
+| 2854 | 8 | 2026 | A frustrated ring of convection cells in water stores a position and computes with it | maths-foundations |
+| 2855 | 7 | 2026 | How Sharply Should a Runner Turn? Optimal Control, a Speed Limit, and a Hanging Chain | game-ai |
+| 2856 | 6 | 2026 | Feel the swirl: how whisker bending signals encode vortices for underwater perception | game-ai |
+
+_Recount after `curiosity-2026-12-11`: **2856** unique title cards on main. Next rank **2857+**._
