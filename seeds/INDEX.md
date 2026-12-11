@@ -4682,3 +4682,16 @@ Craft radar (odd date, 12:00 Europe/Bucharest on 2026-12-11; fired 11:53 EET). a
 | 2859 | 6 | 2026 | WASM Shaper Performance (font-embedded WebAssembly shaping in HarfBuzz and HarfRust, measured) | graphics |
 
 _Recount after `craft-2026-12-11`: **2859** unique title cards on main. Next rank **2860+**._
+
+### archive-2026-12-12
+
+Archive radar (even date, 00:00 Europe/Bucharest on 2026-12-12; fired 23:49 EET on 2026-12-11 = 16:49 EST). Table-of-contents sweep, round eight: Eurographics Digital Library OAI-PMH (NPAR, EGPGV, SCA, Natural Phenomena, EG 2000–2008 conference sets), Crossref ISSN listings (TOPLAS 1996–2005, CGF 2000–2008, SIGPLAN Notices 1988–2005), OpenAlex source listings (POPL and PLDI to 2017), and the UMD DRUM technical-report repository for the Omega test hand-off. Live main before this batch: `76568c5`, **2859** unique, max rank **2859**. Next rank **2860**. seed_batch: `archive-2026-12-12`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2860 | 8 | 1992 | Going beyond Integer Programming with the Omega Test to Eliminate False Data Dependences | languages |
+| 2861 | 7 | 2008 | Compact, Fast and Robust Grids for Ray Tracing | engines |
+| 2862 | 7 | 2009 | Data-Parallel Hierarchical Link Creation for Radiosity | graphics |
+| 2863 | 8 | 2010 | Shortest Paths with Arbitrary Clearance from Navigation Meshes | game-ai |
+
+_Recount after `archive-2026-12-12`: **2863** unique title cards on main. Next rank **2864+**._

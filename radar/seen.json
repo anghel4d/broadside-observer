@@ -7219,16 +7219,20 @@
     "Feel the swirl: how whisker bending signals encode vortices for underwater perception",
     "A better description of lsm trees (deletes, MVCC and a clock-driven merge schedule, with Lean proofs)",
     "Verifying Distributed Systems with Self-Checking Workloads",
-    "WASM Shaper Performance (font-embedded WebAssembly shaping in HarfBuzz and HarfRust, measured)"
+    "WASM Shaper Performance (font-embedded WebAssembly shaping in HarfBuzz and HarfRust, measured)",
+    "Going beyond Integer Programming with the Omega Test to Eliminate False Data Dependences",
+    "Compact, Fast and Robust Grids for Ray Tracing",
+    "Data-Parallel Hierarchical Link Creation for Radiosity",
+    "Shortest Paths with Arbitrary Clearance from Navigation Meshes"
   ],
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "pass2_batch": "systems-prefill-2026-08-13",
   "pass2_count": 250,
   "curiosity_batch": "curiosity-2026-12-11",
   "curiosity_count": 6,
   "craft_batch": "craft-2026-12-11",
   "craft_count": 3,
-  "archive_batch": "archive-2026-12-10",
+  "archive_batch": "archive-2026-12-12",
   "archive_count": 4,
   "frontier_batch": "frontier-2026-12-10",
   "frontier_count": 3,
@@ -9524,7 +9528,17 @@
     "https://arxiv.org/abs/2612.15270",
     "https://github.com/mit-pdos/perennial/tree/8386854bd9ee3a1b47b29c38dc12f0ce2d0ca55f",
     "https://simoncozens.github.io/wasm-performance/",
-    "https://simoncozens.github.io/wasm-shaping/"
+    "https://simoncozens.github.io/wasm-shaping/",
+    "https://doi.org/10.1109/71.342135",
+    "https://doi.org/10.1145/143095.143129",
+    "https://hdl.handle.net/1903/605",
+    "https://api.drum.lib.umd.edu/server/api/core/bitstreams/e6543c92-cc34-4d4c-9bbe-961dd54e325c/content",
+    "https://doi.org/10.1111/j.1467-8659.2008.01262.x",
+    "https://lirias.kuleuven.be/retrieve/650ea83c-93c0-4c57-b6d3-ead4e44b3a5d",
+    "https://doi.org/10.2312/EGPGV/EGPGV09/065-070",
+    "https://diglib.eg.org/bitstreams/8d459713-d04a-468a-b27c-4a216ab9626b/download",
+    "https://doi.org/10.2312/SCA/SCA10/159-168",
+    "https://diglib.eg.org/bitstreams/0e75ed5e-7b60-4228-bc8f-6749ca996af0/download"
   ],
   "rc_wip_batch": "radiance-cascades-wip-2026-08-20",
   "rc_wip_count": 8,
@@ -48831,5 +48845,68 @@
     "strict_shortlist": 19,
     "keepers": 3,
     "keep_rate": 0.16
+  },
+  "archive_2026_12_12_batch": [
+    "2860-going-beyond-integer-programming-with-the-omega-test-to-eliminate-false-data-dependences",
+    "2861-compact-fast-and-robust-grids-for-ray-tracing",
+    "2862-data-parallel-hierarchical-link-creation-for-radiosity",
+    "2863-shortest-paths-with-arbitrary-clearance-from-navigation-meshes"
+  ],
+  "archive_2026_12_12_count": 4,
+  "archive_2026_12_12_titles": [
+    "Going beyond Integer Programming with the Omega Test to Eliminate False Data Dependences",
+    "Compact, Fast and Robust Grids for Ray Tracing",
+    "Data-Parallel Hierarchical Link Creation for Radiosity",
+    "Shortest Paths with Arbitrary Clearance from Navigation Meshes"
+  ],
+  "archive_2026_12_12_urls": [
+    "https://doi.org/10.1109/71.342135",
+    "https://doi.org/10.1145/143095.143129",
+    "https://hdl.handle.net/1903/605",
+    "https://api.drum.lib.umd.edu/server/api/core/bitstreams/e6543c92-cc34-4d4c-9bbe-961dd54e325c/content",
+    "https://doi.org/10.1111/j.1467-8659.2008.01262.x",
+    "https://lirias.kuleuven.be/retrieve/650ea83c-93c0-4c57-b6d3-ead4e44b3a5d",
+    "https://doi.org/10.2312/EGPGV/EGPGV09/065-070",
+    "https://diglib.eg.org/bitstreams/8d459713-d04a-468a-b27c-4a216ab9626b/download",
+    "https://doi.org/10.2312/SCA/SCA10/159-168",
+    "https://diglib.eg.org/bitstreams/0e75ed5e-7b60-4228-bc8f-6749ca996af0/download"
+  ],
+  "archive_2026_12_12_arxiv": [],
+  "archive_2026_12_12_near_keepers": [
+    "A Practical Algorithm for Exact Array Dependence Analysis (Pugh, CACM 35(8) 1992, 10.1145/135226.135233) — the Omega test itself; ACM DL still 403 to the box, WebFetch of the ePDF timed out; not in UMD DRUM; 2860 (the DRUM TR of the PLDI'92/TPDS'95 follow-up) now restates its core, so lower priority",
+    "Advanced Compiler Optimizations for Supercomputers (Padua & Wolfe, CACM 29(12) 1986, 10.1145/7902.7904) — ACM DL 403 again; no author or Illinois copy found",
+    "Dependence Graphs and Compiler Optimizations (Kuck, Kuhn, Padua, Leasure & Wolfe, POPL 1981, 10.1145/567532.567555) — foundational dependence-graph paper for ano lowering; ACM DL only (OA there, 403 to the box)",
+    "Constraint-Based Array Dependence Analysis (Pugh & Wonnacott, TOPLAS 20(3) 1998, 10.1145/291889.291900) — journal capstone of 2860; ACM DL only; DRUM has precursors CS-TR-3371 (Experiences…, 1994) and CS-TR-3372 (Nonlinear Array Dependence Analysis, 1994)",
+    "A Unifying Framework for Iteration Reordering Transformations (Kelly & Pugh, UMD CS-TR-3430, 1995) — open on UMD DRUM (item 4c3f7a45-779e-4e5f-9388-5837604da470); natural ano follow-up to 2860, cut by the cap",
+    "Wait-Free Shared-Memory Irradiance Cache (Dubla, Debattista, Santos & Chalmers, EGPGV 2009, diglib bitstream a7aa682c-f48a-4d1c-87e4-eb9c12f9ec09) — read the abstract and intro; lock-free + GI cache, cut by the cap",
+    "Implementation of a Portable Nested Data-Parallel Language (Blelloch, Hardwick, Chatterjee, Sipelstein & Zagha, PPoPP 1993 / JPDC 1994) — NESL implementation for ano; open copy not yet probed (CMU tech report likely)",
+    "Multipole Expansion of the Light Vector (Hausner, IEEE TVCG 3(1) 1997, 10.1109/2945.582335) — retried: OpenAlex and Semantic Scholar both still closed; needs a library copy",
+    "Minimizing Reference Count Updating with Deferred and Anchored Pointers (Baker, SIGPLAN Notices 1994) — readable, carried near keeper, cut by the cap again"
+  ],
+  "archive_2026_12_12_screened": [
+    "Array SSA Form and Its Use in Parallelization (Knobe & Sarkar, POPL 1998, 10.1145/268946.268956) — ACM DL only",
+    "Improving Data Locality with Loop Transformations (McKinley, Carr & Tseng, TOPLAS 18(4) 1996, 10.1145/233561.233564) — ACM DL OA; author copy not probed",
+    "Automatic Array Alignment in Data-Parallel Programs (Chatterjee, Gilbert, Schreiber & Teng, POPL 1993, 10.1145/158511.158517) — no OA",
+    "Functional Array Fusion (Chakravarty & Keller, ICFP 2001, 10.1145/507635.507661) — no OA location; author copy not probed",
+    "Filter Fusion (Proebsting, POPL 1996, 10.1145/237721.237760) — ACM DL only",
+    "Linear Analysis and Optimization of Stream Programs (Lamb, Thies & Amarasinghe, PLDI 2003, 10.1145/781131.781134) — open on MIT DSpace; StreamIt line, weaker ano fit",
+    "Garbage Collection Safety for Region-Based Memory Management (Elsman, TLDI 2003, 10.1145/604174.604190) — no OA; region-memory thread already has 8 cards",
+    "Through the Concurrency Gateway: a Challenge from the Near Future of Graphics Hardware (Welch, EGPGV 2004) — OA on diglib; CSP/occam position paper, no technique",
+    "Volume Rendering Via Data-Parallel Primitives (Larsen, Labasan, Navrátil, Meredith & Childs, EGPGV 2015) — OA on diglib; VTK-m DPP style, visualization-focused",
+    "An Adaptive Method for Indirect Illumination Using Light Vectors (Serpaggi & Péroche, CGF 20(3) 2001, 10.1111/1467-8659.00520) — Wiley only; light-vector thread beside Hausner",
+    "PLEdestrians: A Least-Effort Approach to Crowd Simulation (Guy et al., SCA 2010, 10.2312/SCA/SCA10/119-128) — OA; crowd-steering lineage already dense",
+    "Particle-Based Simulation of Granular Materials (Bell, Yu & Mucha, SCA 2005) — no diglib bitstream found; falling-sand topic candidate"
+  ],
+  "archive_2026_12_12_funnel": {
+    "raw_records": 11049,
+    "in_year_window": 8969,
+    "unique_titles": 8062,
+    "already_seen": 198,
+    "unique_unseen": 7700,
+    "cheap_filter_slice": 2049,
+    "hand_skim_slice": 479,
+    "shortlist": 22,
+    "keepers": 4,
+    "keep_rate": 0.18
   }
 }
