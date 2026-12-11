@@ -4670,3 +4670,15 @@ Curiosity radar (odd date, 00:00 Europe/Bucharest on 2026-12-11; fired 23:46 EET
 | 2856 | 6 | 2026 | Feel the swirl: how whisker bending signals encode vortices for underwater perception | game-ai |
 
 _Recount after `curiosity-2026-12-11`: **2856** unique title cards on main. Next rank **2857+**._
+
+### craft-2026-12-11
+
+Craft radar (odd date, 12:00 Europe/Bucharest on 2026-12-11; fired 11:53 EET). arXiv submissions 7–11 Dec 2026 across 22 categories plus grouped keyword queries; the SIGGRAPH Asia 2026 technical-papers list; HN, lobste.rs, GitHub releases, blog indexes and targeted web searches since the 12-09 cursor (2026-12-09 04:50 EST). Live main before this batch: `6bfca35`, **2856** unique, max rank **2856**. Next rank **2857**. seed_batch: `craft-2026-12-11`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2857 | 8 | 2026 | A better description of lsm trees (deletes, MVCC and a clock-driven merge schedule, with Lean proofs) | systems |
+| 2858 | 7 | 2026 | Verifying Distributed Systems with Self-Checking Workloads | systems |
+| 2859 | 6 | 2026 | WASM Shaper Performance (font-embedded WebAssembly shaping in HarfBuzz and HarfRust, measured) | graphics |
+
+_Recount after `craft-2026-12-11`: **2859** unique title cards on main. Next rank **2860+**._
