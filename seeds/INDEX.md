@@ -4707,3 +4707,18 @@ Frontier radar (even date, 12:00 Europe/Bucharest on Saturday 2026-12-12; fired 
 | 2866 | 8 | 2026 | LLM Aggregators Count Copies Where They Should Count Sources | agents |
 
 _Recount after `frontier-2026-12-12`: **2866** unique title cards on main. Next rank **2867+**._
+
+### curiosity-2026-12-13
+
+Curiosity radar (odd date, 00:00 Europe/Bucharest on 2026-12-13; fired 23:48 EET on 2026-12-12 = 16:48 America/Toronto). Live main before this batch: `1662cf5`, **2866** unique, max rank **2866**. Next rank **2867**. seed_batch: `curiosity-2026-12-13`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2867 | 9 | 2026 | Schanuel's conjecture: e and π are algebraically independent, and the real exponential field is decidable | maths-foundations |
+| 2868 | 8 | 2026 | The abc conjecture, effectively: c ≤ max{tow₆(10¹⁵N), rad(abc)^(1+ε)} | maths-foundations |
+| 2869 | 7 | 2026 | The Willmore conjecture for 2-tori in the n-sphere | maths-foundations |
+| 2870 | 8 | 2026 | Any 12 points can be covered by disjoint unit disks | maths-foundations |
+| 2871 | 8 | 2026 | Binary words avoiding the fourth Zimin pattern: the exact threshold f(4,2) = 18615 | maths-foundations |
+| 2872 | 7 | 2026 | Seeded random-number streams as fingerprints: screening published data for np.random.seed(42) | engines |
+
+_Recount after `curiosity-2026-12-13`: **2872** unique title cards on main. Next rank **2873+**._
