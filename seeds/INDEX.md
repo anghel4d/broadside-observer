@@ -4695,3 +4695,15 @@ Archive radar (even date, 00:00 Europe/Bucharest on 2026-12-12; fired 23:49 EET 
 | 2863 | 8 | 2010 | Shortest Paths with Arbitrary Clearance from Navigation Meshes | game-ai |
 
 _Recount after `archive-2026-12-12`: **2863** unique title cards on main. Next rank **2864+**._
+
+### frontier-2026-12-12
+
+Frontier radar (even date, 12:00 Europe/Bucharest on Saturday 2026-12-12; fired about 11:52 EET = 04:52 America/Toronto). Only one new arXiv announcement since the 12-10 frontier: the Fri 11 Dec 2026 listing across all 40 cs categories (no Saturday announcement), plus an arXiv API `submittedDate` 9–12 Dec cross-check, HF daily papers 10–12 Dec, HN and lab blogs since the 12-10 web cursor (2026-12-10 04:52 EST). Live main before this batch: `997dd92`, **2863** unique, max rank **2863**. Next rank **2864**. seed_batch: `frontier-2026-12-12`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2864 | 8 | 2026 | A Fast Kernel Is Not a Ship: Field Lessons from Agentic Optimization in vLLM | agents |
+| 2865 | 8 | 2026 | Merge Without Measure: Entity Resolution and Deduplication in Six Agent-Memory Systems | agents |
+| 2866 | 8 | 2026 | LLM Aggregators Count Copies Where They Should Count Sources | agents |
+
+_Recount after `frontier-2026-12-12`: **2866** unique title cards on main. Next rank **2867+**._
