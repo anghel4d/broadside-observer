@@ -4734,3 +4734,18 @@ Craft radar (odd date, 12:00 Europe/Bucharest on 2026-12-13; fired 11:52 EET). a
 | 2875 | 6 | 2026 | We can do better than realloc (expand-in-place allocator APIs) | engines |
 
 _Recount after `craft-2026-12-13`: **2875** unique title cards on main. Next rank **2876+**._
+
+### archive-2026-12-14
+
+Archive radar (even date, 00:00 Europe/Bucharest on 2026-12-14; fired 23:54 EET on 2026-12-13 = 16:54 EST). Table-of-contents sweep, round nine. Sources: Eurographics Digital Library OAI-PMH (EG 2009–2017 conference sets, EGSR, TPCG, CAe, EGVE), Crossref ISSN listing (JFP 2006–2017), OpenAlex source listings (ICFP, FPCA, LFP, PPoPP, ISMM, I3D, VEE, OOPSLA up to 2017), DataCite prefix 10.20380 (Graphics Interface), and UMD DRUM for the Kelly & Pugh hand-off. Live main before this batch: `f8d857d`, **2875** unique, max rank **2875**. Next rank **2876**. seed_batch: `archive-2026-12-14`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2876 | 8 | 1995 | A Unifying Framework for Iteration Reordering Transformations | languages |
+| 2877 | 9 | 2012 | Internally Deterministic Parallel Algorithms Can Be Fast | systems |
+| 2878 | 8 | 2010 | Parallel Banding Algorithm to Compute Exact Distance Transform with the GPU | graphics |
+| 2879 | 8 | 2017 | Ambient Dice | graphics |
+| 2880 | 6 | 2009 | Wait-Free Shared-Memory Irradiance Cache | engines |
+| 2881 | 6 | 2011 | Functional and dynamic programming in the design of parallel prefix networks | languages |
+
+_Recount after `archive-2026-12-14`: **2881** unique title cards on main. Next rank **2882+**._
