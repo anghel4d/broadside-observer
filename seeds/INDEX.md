@@ -4722,3 +4722,15 @@ Curiosity radar (odd date, 00:00 Europe/Bucharest on 2026-12-13; fired 23:48 EET
 | 2872 | 7 | 2026 | Seeded random-number streams as fingerprints: screening published data for np.random.seed(42) | engines |
 
 _Recount after `curiosity-2026-12-13`: **2872** unique title cards on main. Next rank **2873+**._
+
+### craft-2026-12-13
+
+Craft radar (odd date, 12:00 Europe/Bucharest on 2026-12-13; fired 11:52 EET). arXiv had no new announcement since the 12-11 Craft run (weekend), so the pool was HN, lobste.rs, GitHub releases, blog feeds and targeted web searches since the 12-11 cursor (2026-12-11 04:50 EST). Live main before this batch: `606b0f0`, **2872** unique, max rank **2872**. Next rank **2873**. seed_batch: `craft-2026-12-13`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2873 | 8 | 2026 | Virtual Memory in Practice (Memory Allocation Strategies, parts 7 and 8) | engines |
+| 2874 | 7 | 2026 | QEMU is wasting your time: deterministic VMs with virtual time (Rewind VM and NixOS tests) | systems |
+| 2875 | 6 | 2026 | We can do better than realloc (expand-in-place allocator APIs) | engines |
+
+_Recount after `craft-2026-12-13`: **2875** unique title cards on main. Next rank **2876+**._

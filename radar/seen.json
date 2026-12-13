@@ -7238,14 +7238,17 @@
     "The Willmore conjecture for 2-tori in the n-sphere",
     "Any 12 points can be covered by disjoint unit disks",
     "Binary words avoiding the fourth Zimin pattern: the exact threshold f(4,2) = 18615",
-    "Seeded random-number streams as fingerprints: screening published data for np.random.seed(42)"
+    "Seeded random-number streams as fingerprints: screening published data for np.random.seed(42)",
+    "Virtual Memory in Practice (Memory Allocation Strategies, parts 7 and 8)",
+    "QEMU is wasting your time: deterministic VMs with virtual time (Rewind VM and NixOS tests)",
+    "We can do better than realloc (expand-in-place allocator APIs)"
   ],
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "pass2_batch": "systems-prefill-2026-08-13",
   "pass2_count": 250,
   "curiosity_batch": "curiosity-2026-12-13",
   "curiosity_count": 6,
-  "craft_batch": "craft-2026-12-11",
+  "craft_batch": "craft-2026-12-13",
   "craft_count": 3,
   "archive_batch": "archive-2026-12-12",
   "archive_count": 4,
@@ -50745,5 +50748,101 @@
     "full_text_opened": 6,
     "keepers": 6,
     "keep_rate": 0.133
-  }
+  },
+  "craft_2026_12_13_batch": [
+    "2873-virtual-memory-in-practice-memory-allocation-strategies-parts-7-and-8",
+    "2874-qemu-is-wasting-your-time-deterministic-vms-with-virtual-time-rewind-vm",
+    "2875-we-can-do-better-than-realloc-expand-in-place-allocator-apis"
+  ],
+  "craft_2026_12_13_count": 3,
+  "craft_2026_12_13_arxiv": [],
+  "craft_2026_12_13_titles": [
+    "Virtual Memory in Practice (Memory Allocation Strategies, parts 7 and 8)",
+    "QEMU is wasting your time: deterministic VMs with virtual time (Rewind VM and NixOS tests)",
+    "We can do better than realloc (expand-in-place allocator APIs)"
+  ],
+  "craft_2026_12_13_urls": [
+    "https://www.gingerbill.org/article/2026/12/11/memory-allocation-strategies-008/",
+    "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+    "https://belkadan.com/blog/2026/12/realloc/"
+  ],
+  "craft_2026_12_13_screened": [],
+  "craft_2026_12_13_web_screened": [
+    "https://safe-c-project.github.io/",
+    "https://www.gingerbill.org/article/2026/12/11/memory-allocation-strategies-008/",
+    "https://www.gingerbill.org/article/2026/12/11/memory-allocation-strategies-007/",
+    "https://www.gingerbill.org/article/2026/12/12/internal-is-not-private/",
+    "https://belkadan.com/blog/2026/12/realloc/",
+    "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+    "https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/",
+    "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2026.20",
+    "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus",
+    "https://claytonwramsey.com/blog/flat-planning/",
+    "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+    "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+    "https://www.snowflake.com/en/blog/engineering/postgres-19-jit-default-change/",
+    "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+    "https://www.zibra.ai/blog/zibragds-best-in-show-siggraph-asia-2026",
+    "https://earendil.com/posts/radius/",
+    "https://servo.org/blog/2026/12/11/servo-0.9.0-release/",
+    "https://inko-lang.org/news/inko-0-22-0-released/",
+    "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+    "https://engineersneedart.com/blog/phosphor/phosphor.html"
+  ],
+  "craft_2026_12_13_near_keepers": [
+    "Safe C / Safe C++ (safe-c-project.github.io, HN 11-12 Dec) - compile-time memory-safety subset of ISO C/C++, safecc ownership annotations (_Owned, __counted_by as macros), claims 46/46 rules proved in Lean, 21/21 CVEs blocked, 8,330 Juliet cases; directly relevant to Anoptic's C, but the evidence page 404s and the GitHub repo is empty (0 stars) - revisit when evidence is published",
+    "A Lock-Free Move-To-Front List with a Working Set Bound (Asbell & Ruppert, DISC 2026, 10.4230/LIPIcs.DISC.2026.20) - first linearizable concurrent dynamic set whose amortized cost adapts to the working set plus point contention; theory-first, list-based",
+    "Formally verifying authorization decisions with Verus (Bryan Parno, Amazon Science, 10 Dec) - IAM authorization engine proved correct in Verus/Rust, 3x more efficient plus 2x from Java->Rust, zero discrepancies on trillions of shadowed production requests; blog-level, no artifact",
+    "Looking at IR is good, actually (Max Bernstein & Hartley McGuire, 11 Dec) - YJIT/ZJIT IR reading to explain a benchmark; good practice, Ruby-specific",
+    "Kinodynamic planning shouldn't scare you (Clayton Ramsey, 3 Dec) - differential-flatness planning at ms scale; robotics, paper already screened by Frontier 11-24"
+  ],
+  "craft_2026_12_13_shortlist": [
+    "web:safe-c",
+    "web:gingerbill-vm",
+    "web:belkadan-realloc",
+    "web:fzakaria-rewind",
+    "web:bernstein-ir",
+    "DISC2026.20 lock-free MTF",
+    "web:verus-iam",
+    "web:kinodynamic-flat",
+    "web:zinc-fpga",
+    "web:cosmopolitan-5",
+    "web:postgres19-jit",
+    "web:lean-vs-dafny",
+    "web:zibragds"
+  ],
+  "craft_2026_12_13_funnel": [
+    [
+      "raw",
+      968
+    ],
+    [
+      "arxiv_polled",
+      791
+    ],
+    [
+      "arxiv_new_after_dedupe",
+      0
+    ],
+    [
+      "unique",
+      150
+    ],
+    [
+      "title_pass",
+      30
+    ],
+    [
+      "strict_shortlist",
+      13
+    ],
+    [
+      "keepers",
+      3
+    ],
+    [
+      "keep_rate",
+      0.23
+    ]
+  ]
 }
