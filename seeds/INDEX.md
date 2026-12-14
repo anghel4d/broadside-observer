@@ -4749,3 +4749,15 @@ Archive radar (even date, 00:00 Europe/Bucharest on 2026-12-14; fired 23:54 EET 
 | 2881 | 6 | 2011 | Functional and dynamic programming in the design of parallel prefix networks | languages |
 
 _Recount after `archive-2026-12-14`: **2881** unique title cards on main. Next rank **2882+**._
+
+### frontier-2026-12-14
+
+Frontier radar (even date, 12:00 Europe/Bucharest on Monday 2026-12-14; fired about 11:49 EET = 04:49 America/Toronto). One new arXiv announcement since the 12-12 frontier: the Mon 14 Dec 2026 listing across all 40 cs categories (no weekend announcements), plus an arXiv API `submittedDate` 11–14 Dec cross-check, HF daily papers 11–14 Dec, HN and lab blogs since the 12-12 web cursor (2026-12-12 04:52 EST). Live main before this batch: `6af15e2`, **2881** unique, max rank **2881**. Next rank **2882**. seed_batch: `frontier-2026-12-14`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2882 | 9 | 2026 | KCert: A Verified Optimizing Compiler for GPU Kernels | languages |
+| 2883 | 8 | 2026 | ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents | agents |
+| 2884 | 7 | 2026 | Promptly Crashed: Systematic Crash Consistency Testing for LLM Agents | agents |
+
+_Recount after `frontier-2026-12-14`: **2884** unique title cards on main. Next rank **2885+**._
