@@ -4761,3 +4761,17 @@ Frontier radar (even date, 12:00 Europe/Bucharest on Monday 2026-12-14; fired ab
 | 2884 | 7 | 2026 | Promptly Crashed: Systematic Crash Consistency Testing for LLM Agents | agents |
 
 _Recount after `frontier-2026-12-14`: **2884** unique title cards on main. Next rank **2885+**._
+
+### curiosity-2026-12-15
+
+Curiosity radar (odd date, 00:00 Europe/Bucharest on Tuesday 2026-12-15; fired 23:47 EET on 2026-12-14 = 16:47 America/Toronto). arXiv API `submittedDate` 11–15 Dec over 77 categories (855 ids) plus the Mon 14 Dec `/new` listings for math, physics, q-bio, nlin, cond-mat and cs.CG/DS/GR/FL/LO/GT/PL/DM (1,116), HN (Algolia, >40 points since 12 Dec), Quanta RSS and openai/math (no new commits). 944 unique after dedupe, strict shortlist 34, 5 keepers (0.147, cap 0.15).
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2885 | 9 | 2026 | The extended Riemann hypothesis for Dedekind zeta functions | maths-foundations |
+| 2886 | 8 | 2026 | The Moving Sofa Problem in Angled Hallways | maths-foundations |
+| 2887 | 7 | 2026 | Statistical mechanics for Scrabble predicts strategy, entropy and l... | game-ai |
+| 2888 | 8 | 2026 | A counterexample to Jacobson's conjecture | maths-foundations |
+| 2889 | 7 | 2026 | Every Convex Ternary Sextic Is a Sum of Squares | maths-foundations |
+
+_Recount after `curiosity-2026-12-15`: **2889** unique title cards on main. Next rank **2890+**._
