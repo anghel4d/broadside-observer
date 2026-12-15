@@ -4787,3 +4787,17 @@ Craft radar (odd date, 12:00 Europe/Bucharest on Tuesday 2026-12-15; fired 11:53
 | 2892 | 7 | 2026 | Radiance Cascades with Ray Splitting: a 3D implementation walkthrough in Unreal (Split Radiance Cascades) | graphics |
 
 _Recount after `craft-2026-12-15`: **2892** unique title cards on main. Next rank **2893+**._
+
+### archive-2026-12-16
+
+Archive radar (even date, 00:00 Europe/Bucharest on Wednesday 2026-12-16; fired 23:50 EET on 2026-12-15). Table-of-contents sweep, round ten, on venues no earlier Archive run had listed: OpenAlex source listings for SPAA, PODC, CGO, the Haskell Symposium, PPDP, DLS and DAMP (to 2017), plus Crossref ISSN listing for JFP 1990–2005 (the 12-14 hand-off). Live main before this batch: `9795fe5`, **2892** unique, max rank **2892**. Next rank **2893**. 4,807 records, 4,677 unique and unseen, strict shortlist 32, 5 keepers (0.156, cap 0.20). seed_batch: `archive-2026-12-16`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2893 | 9 | 2010 | Non-blocking Binary Search Trees | systems |
+| 2894 | 8 | 2016 | Just Join for Parallel Ordered Sets | systems |
+| 2895 | 8 | 2017 | LIFT: A Functional Data-Parallel IR for High-Performance GPU Code Generation | languages |
+| 2896 | 7 | 2003 | From Datalog Rules to Efficient Programs with Time and Space Guarantees | languages |
+| 2897 | 7 | 2009 | Push-Pull Functional Reactive Programming | languages |
+
+_Recount after `archive-2026-12-16`: **2897** unique title cards on main. Next rank **2898+**._

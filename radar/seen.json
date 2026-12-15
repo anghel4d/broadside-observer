@@ -3227,7 +3227,8 @@
     "2612.17947",
     "2612.18636",
     "2612.19910",
-    "2612.22399"
+    "2612.22399",
+    "1602.02120"
   ],
   "titles": [
     "(2-dep,$σ$)-categories are not generalised categories with families",
@@ -7267,17 +7268,22 @@
     "Every Convex Ternary Sextic Is a Sum of Squares",
     "Vec-DESPOT: Vectorized Belief-Tree Search on CPUs for Online POMDP Planning",
     "Scalable Exact Optimal Transport Assignments",
-    "Radiance Cascades with Ray Splitting: a 3D implementation walkthrough in Unreal (Split Radiance Cascades)"
+    "Radiance Cascades with Ray Splitting: a 3D implementation walkthrough in Unreal (Split Radiance Cascades)",
+    "Non-blocking Binary Search Trees",
+    "Just Join for Parallel Ordered Sets",
+    "LIFT: A Functional Data-Parallel IR for High-Performance GPU Code Generation",
+    "From Datalog Rules to Efficient Programs with Time and Space Guarantees",
+    "Push-Pull Functional Reactive Programming"
   ],
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "pass2_batch": "systems-prefill-2026-08-13",
   "pass2_count": 250,
   "curiosity_batch": "curiosity-2026-12-15",
   "curiosity_count": 5,
   "craft_batch": "craft-2026-12-15",
   "craft_count": 3,
-  "archive_batch": "archive-2026-12-14",
-  "archive_count": 6,
+  "archive_batch": "archive-2026-12-16",
+  "archive_count": 5,
   "frontier_batch": "frontier-2026-12-14",
   "frontier_count": 3,
   "rc3d_batch": "radiance-cascades-3d-2026-08-20",
@@ -9622,7 +9628,18 @@
     "https://arxiv.org/abs/2612.19910",
     "https://arxiv.org/abs/2612.22399",
     "https://www.jacktollenaar.top/articles/split-rc.html",
-    "https://github.com/Twenmod/UERadianceCascades"
+    "https://github.com/Twenmod/UERadianceCascades",
+    "https://doi.org/10.1145/1835698.1835736",
+    "https://www.eecs.yorku.ca/research/techreports/2010/CSE-2010-04.pdf",
+    "https://doi.org/10.1145/2935764.2935768",
+    "https://arxiv.org/abs/1602.02120",
+    "https://doi.org/10.1109/CGO.2017.7863730",
+    "https://eprints.gla.ac.uk/146596/",
+    "https://doi.org/10.1145/888251.888268",
+    "https://doi.org/10.1145/1552309.1552311",
+    "https://www3.cs.stonybrook.edu/~liu/papers/Rules-TOPLAS09.pdf",
+    "https://doi.org/10.1145/1596638.1596643",
+    "https://conal.net/papers/push-pull-frp/"
   ],
   "rc_wip_batch": "radiance-cascades-wip-2026-08-20",
   "rc_wip_count": 8,
@@ -54265,5 +54282,80 @@
     "strict_shortlist": 19,
     "kept": 3,
     "keep_rate": 0.158
+  },
+  "archive_2026_12_16_batch": [
+    "2893-non-blocking-binary-search-trees",
+    "2894-just-join-for-parallel-ordered-sets",
+    "2895-lift-a-functional-data-parallel-ir-for-high-performance-gpu-code-generation",
+    "2896-from-datalog-rules-to-efficient-programs-with-time-and-space-guarantees",
+    "2897-push-pull-functional-reactive-programming"
+  ],
+  "archive_2026_12_16_count": 5,
+  "archive_2026_12_16_titles": [
+    "Non-blocking Binary Search Trees",
+    "Just Join for Parallel Ordered Sets",
+    "LIFT: A Functional Data-Parallel IR for High-Performance GPU Code Generation",
+    "From Datalog Rules to Efficient Programs with Time and Space Guarantees",
+    "Push-Pull Functional Reactive Programming"
+  ],
+  "archive_2026_12_16_urls": [
+    "https://doi.org/10.1145/1835698.1835736",
+    "https://www.eecs.yorku.ca/research/techreports/2010/CSE-2010-04.pdf",
+    "https://doi.org/10.1145/2935764.2935768",
+    "https://arxiv.org/abs/1602.02120",
+    "https://doi.org/10.1109/CGO.2017.7863730",
+    "https://eprints.gla.ac.uk/146596/",
+    "https://doi.org/10.1145/888251.888268",
+    "https://doi.org/10.1145/1552309.1552311",
+    "https://www3.cs.stonybrook.edu/~liu/papers/Rules-TOPLAS09.pdf",
+    "https://doi.org/10.1145/1596638.1596643",
+    "https://conal.net/papers/push-pull-frp/"
+  ],
+  "archive_2026_12_16_arxiv": [
+    "1602.02120"
+  ],
+  "archive_2026_12_16_near_keepers": [
+    "Greedy sequential maximal independent set and matching are parallel on average (Blelloch, Fineman & Shun, SPAA 2012, 10.1145/2312005.2312058, arXiv 1202.3205) — read: random-order greedy MIS/matching has O(log^2 n) dependence length w.h.p., so prefix-parallel execution returns exactly the sequential answer in linear work; strongest unminted pick, but the deterministic-reservations card 2877 already carries the idea",
+    "Optimal weighted loop fusion for parallel programs (Megiddo & Sarkar, SPAA 1997, 10.1145/258492.258520) — linear-size integer program for weighted loop fusion, pairs with 2876 for ano fusion; ACM DL PDF returns 403 to the box and the IBM Research page's download link points back to ACM",
+    "Accelerating Haskell array codes with multicore GPUs (Chakravarty, Keller, Lee, McDonell & Grover, DAMP 2011, 10.1145/1926354.1926358) — the Accelerate paper, cited by 2895; UNSW author PDF returns 403 to the box",
+    "A lock-free B+tree (Braginsky & Petrank, SPAA 2012, 10.1145/2312005.2312016) — chunk-based lock-free B+tree, the cache-friendly sibling of 2893; Technion full-version PDF returns 200, not read; deferred for keep rate",
+    "Executing dynamic data-graph computations deterministically using chromatic scheduling (Kaler, Hasenplaugh, Schardl & Leiserson, SPAA 2014, 10.1145/2612669.2612673) — deterministic parallel update schedule by graph colouring, lockstep-sim fit; MIT DSpace copy, not read",
+    "A work-efficient parallel breadth-first search algorithm (or how to cope with the nondeterminism of reducers) (Leiserson & Schardl, SPAA 2010, 10.1145/1810479.1810534) — bag/pennant data structure for parallel BFS frontiers; MIT DSpace handle, not read",
+    "Extensible effects: an alternative to monad transformers (Kiselyov, Sabry & Swords, Haskell 2013, 10.1145/2503778.2503791) — open-union effect handlers; okmij.org PDF returns 200; deferred, algebraic-effects lineage already has 021",
+    "The Pochoir stencil compiler (Tang, Chowdhury, Kuszmaul, Luk & Leiserson, SPAA 2011, 10.1145/1989493.1989508) — cache-oblivious trapezoidal stencil decomposition from a C++ DSL; MIT DSpace copy (HTTP 405 to curl), not read",
+    "Context Threading: A Flexible and Efficient Dispatch Technique for Virtual Machine Interpreters (Berndl, Vitale, Zaleski & Brown, CGO 2005, 10.1109/CGO.2005.14) — fourth carry; interpreter-dispatch lineage, no open copy probed this run"
+  ],
+  "archive_2026_12_16_screened": [
+    "The data locality of work stealing (Acar, Blelloch & Blumofe, SPAA 2000) — cache-miss bounds for work stealing; theory-heavy, 200/430 cover the scheduler",
+    "Reducers and other Cilk++ hyperobjects (Frigo, Halpern, Leiserson et al., SPAA 2009) — Cilk-specific runtime feature",
+    "Linear scan register allocation on SSA form (Wimmer & Franz, CGO 2010) — 1103 covers linear scan",
+    "Partial Escape Analysis and Scalar Replacement for Java (Stadler, Würthinger & Mössenböck, CGO 2014) — JIT-specific (Graal)",
+    "Parallelism in Randomized Incremental Algorithms (Blelloch, Gu, Shun & Sun, SPAA 2016) — dependence-depth analysis of incremental geometry; close to the MIS near keeper",
+    "Data flow fusion with series expressions in Haskell (Lippmeier, Chakravarty, Keller & Robinson, Haskell 2013) — fusion for ano; Waters series expressions already near-kept",
+    "de Bruijn notation as a nested datatype (Bird & Paterson, JFP 1999) — elegant but narrow",
+    "Simple optimizations for an applicative array language for graphics processors (Larsen, DAMP 2011) — small workshop paper",
+    "Shared memory multiprocessor support for functional array processing in SAC (Grelck, JFP 2005) — 1044 covers SAC",
+    "Loci: a rule-based framework for parallel multi-disciplinary simulation synthesis (Luke & George, JFP 2005) — rule-based scheduling of simulation kernels; CFD-specific",
+    "Specification and Complexity of Collaborative Text Editing (Attiya, Burckhardt, Gotsman, Morrison, Yang et al., PODC 2016) — CRDT/OT theory, off the archive clusters",
+    "A lock-free algorithm for concurrent bags (Sundell, Gidenstam, Papatriantafilou & Tsigas, SPAA 2011)",
+    "Transactional predication: high-performance concurrent sets and maps for STM (Bronson, Casper, Chafi & Olukotun, PODC 2010)",
+    "A comparison of sorting algorithms for the connection machine CM-2 (Blelloch, Leiserson, Maggs, Plaxton et al., SPAA 1991) — classic but machine-specific",
+    "List ranking and list scan on the Cray C-90 (Reid-Miller, SPAA 1994)",
+    "A simple and practical linear-work parallel algorithm for connectivity (Shun, Dhulipala & Blelloch, SPAA 2014)",
+    "Bringing practical lock-free synchronization to 64-bit applications (Doherty, Herlihy, Luchangco & Moir, PODC 2004)",
+    "On-the-fly maintenance of series-parallel relationships in fork-join multithreaded programs (Bender, Fineman, Gilbert & Leiserson, SPAA 2004) — race-detector bookkeeping"
+  ],
+  "archive_2026_12_16_funnel": {
+    "raw_records": 4807,
+    "in_year_window": 4806,
+    "unique_titles": 4737,
+    "already_seen": 57,
+    "short_titles_dropped": 3,
+    "unique_unseen": 4677,
+    "cheap_filter_slice": 934,
+    "hand_skim_slice": 337,
+    "shortlist": 32,
+    "keepers": 5,
+    "keep_rate": 0.156
   }
 }
