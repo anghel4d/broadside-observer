@@ -4775,3 +4775,15 @@ Curiosity radar (odd date, 00:00 Europe/Bucharest on Tuesday 2026-12-15; fired 2
 | 2889 | 7 | 2026 | Every Convex Ternary Sextic Is a Sum of Squares | maths-foundations |
 
 _Recount after `curiosity-2026-12-15`: **2889** unique title cards on main. Next rank **2890+**._
+
+### craft-2026-12-15
+
+Craft radar (odd date, 12:00 Europe/Bucharest on Tuesday 2026-12-15; fired 11:53 EET). arXiv API `submittedDate` 11–15 Dec over the same 22 categories and 9 grouped keyword queries as 12-13 (1,196 ids, incl. Monday's 14 Dec batch), plus HN (Algolia, >30 points since the 12-13 cursor), lobste.rs, 25 release feeds, JCGT and targeted web searches. Live main before this batch: `2018fa5`, **2889** unique, max rank **2889**. 1,186 arXiv ids unique after dedupe, strict shortlist 19, 3 keepers (0.158, cap 0.25). seed_batch: `craft-2026-12-15`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2890 | 7 | 2026 | Vec-DESPOT: Vectorized Belief-Tree Search on CPUs for Online POMDP Planning | game-ai |
+| 2891 | 7 | 2026 | Scalable Exact Optimal Transport Assignments | graphics |
+| 2892 | 7 | 2026 | Radiance Cascades with Ray Splitting: a 3D implementation walkthrough in Unreal (Split Radiance Cascades) | graphics |
+
+_Recount after `craft-2026-12-15`: **2892** unique title cards on main. Next rank **2893+**._
