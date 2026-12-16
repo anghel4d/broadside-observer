@@ -4813,3 +4813,17 @@ Frontier radar (even date, 12:00 Europe/Bucharest on Wednesday 2026-12-16; fired
 | 2900 | 7 | 2026 | More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows | agents |
 
 _Recount after `frontier-2026-12-16`: **2900** unique title cards on main. Next rank **2901+**._
+
+### curiosity-2026-12-17
+
+Curiosity radar (odd date, 00:00 Europe/Bucharest on Thursday 2026-12-17; fired 23:45 EET on Wednesday 2026-12-16 = 16:45 America/Toronto). arXiv API `submittedDate` 12–17 Dec over the same 77 categories as 12-15 (3,823 ids) plus the Tue 15 and Wed 16 Dec `/pastweek` listing sections for math, physics, q-bio, nlin, cond-mat, astro-ph, gr-qc, quant-ph and cs.CG/DS/GR/FL/LO/GT/PL/DM (3,404), HN (Algolia, >40 points since the 12-15 cursor, 109), Quanta RSS, openai/math (the 14 Dec drop, family 385) and Sutherland's verification pages. Live main before this batch: `b98178b`, **2900** unique, max rank **2900**. 4,649 arXiv ids unique after dedupe, strict shortlist 40, 5 keepers (0.125, cap 0.15). seed_batch: `curiosity-2026-12-17`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2901 | 9 | 2026 | Beal's conjecture and primes of order three | maths-foundations |
+| 2902 | 9 | 2026 | Verification of the Alpöge–Anonymous–Claude Lean proofs | maths-foundations |
+| 2903 | 8 | 2026 | Turing's Equations are Turing Universal | maths-foundations |
+| 2904 | 8 | 2026 | The Steiner ratio of the Euclidean plane | maths-foundations |
+| 2905 | 8 | 2026 | The Three-Body Problem is Computationally Hard | maths-foundations |
+
+_Recount after `curiosity-2026-12-17`: **2905** unique title cards on main. Next rank **2906+**._
