@@ -4801,3 +4801,15 @@ Archive radar (even date, 00:00 Europe/Bucharest on Wednesday 2026-12-16; fired 
 | 2897 | 7 | 2009 | Push-Pull Functional Reactive Programming | languages |
 
 _Recount after `archive-2026-12-16`: **2897** unique title cards on main. Next rank **2898+**._
+
+### frontier-2026-12-16
+
+Frontier radar (even date, 12:00 Europe/Bucharest on Wednesday 2026-12-16; fired about 11:55 EET = 04:55 America/Toronto). Two new arXiv announcements since the 12-14 frontier: the Tue 15 Dec and Wed 16 Dec 2026 listings across all 40 cs categories, plus an arXiv API `submittedDate` 13–16 Dec cross-check over the listed categories and topic query hints, HF daily papers 14–16 Dec and HN since 14 Dec. Tuesday ids screened only by the 12-15 Curiosity/Craft runs were re-admitted for a frontier read. Live main before this batch: `6f79150`, **2897** unique, max rank **2897**. Next rank **2898**. seed_batch: `frontier-2026-12-16`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2898 | 8 | 2026 | Just Redefine the Portal: Freeing Agent Context Management from Prefix-Cache Awareness | agents |
+| 2899 | 8 | 2026 | CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers | agents |
+| 2900 | 7 | 2026 | More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows | agents |
+
+_Recount after `frontier-2026-12-16`: **2900** unique title cards on main. Next rank **2901+**._
