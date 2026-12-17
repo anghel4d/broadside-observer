@@ -4827,3 +4827,14 @@ Curiosity radar (odd date, 00:00 Europe/Bucharest on Thursday 2026-12-17; fired 
 | 2905 | 8 | 2026 | The Three-Body Problem is Computationally Hard | maths-foundations |
 
 _Recount after `curiosity-2026-12-17`: **2905** unique title cards on main. Next rank **2906+**._
+
+### craft-2026-12-17
+
+Craft radar (odd date, 12:00 Europe/Bucharest on Thursday 2026-12-17; fired 11:51 EET). arXiv API `submittedDate` 15–17 Dec over the same 22 categories and 9 grouped keyword queries as 12-15 (807 ids; the API returned the 15 and 16 Dec batches), plus HN (Algolia, >30 points since the 12-15 cursor), lobste.rs, 25 release feeds, JCGT and targeted web searches, including the Craft hand-offs from Curiosity 12-17. Live main before this batch: `0e0681a`, **2905** unique, max rank **2905**. 800 arXiv ids unique after dedupe, strict shortlist 14, 2 keepers (0.143, cap 0.25). seed_batch: `craft-2026-12-17`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2906 | 7 | 2026 | Kyber: an in-database reactivity engine for live queries in Postgres (whitepaper) | systems |
+| 2907 | 7 | 2026 | mcrs: How a tick runs in parallel (Jacobi entity pass, sharded domains and thread-count-invariant determinism on Bevy ECS) | engines |
+
+_Recount after `craft-2026-12-17`: **2907** unique title cards on main. Next rank **2908+**._
