@@ -4838,3 +4838,17 @@ Craft radar (odd date, 12:00 Europe/Bucharest on Thursday 2026-12-17; fired 11:5
 | 2907 | 7 | 2026 | mcrs: How a tick runs in parallel (Jacobi entity pass, sharded domains and thread-count-invariant determinism on Bevy ECS) | engines |
 
 _Recount after `craft-2026-12-17`: **2907** unique title cards on main. Next rank **2908+**._
+
+### archive-2026-12-18
+
+Archive radar (even date, 00:00 Europe/Bucharest on Friday 2026-12-18; fired 23:49 EET on Thursday 2026-12-17). Table-of-contents sweep, round eleven: OpenAlex source listings for HPG (`S4306418536`), ISMM (`S4306420174`, `S7407087240`), CC (`S4306417924`, `S7407106430`), ARRAY (`S7407107073`) and ECOOP (`S4306418338`), plus Crossref journal listing for Computer Graphics Forum 2009–2017 (`0167-7055`) and Crossref LNCS proceedings queries for ESOP/APLAS, DISC and ECOOP, all ≤ 2017. Live main before this batch: `f46d0ef`, **2907** unique, max rank **2907**. 4,673 unique unseen records, strict shortlist 30, 5 keepers (0.167, cap 0.20). seed_batch: `archive-2026-12-18`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2908 | 9 | 2009 | Spatial Splits in Bounding Volume Hierarchies | graphics |
+| 2909 | 8 | 2011 | C4: The Continuously Concurrent Compacting Collector | systems |
+| 2910 | 8 | 2010 | Concurrent Abstract Predicates | languages |
+| 2911 | 9 | 2016 | The Key to a Data Parallel Compiler | languages |
+| 2912 | 8 | 2005 | Using Datalog with Binary Decision Diagrams for Program Analysis | languages |
+
+_Recount after `archive-2026-12-18`: **2912** unique title cards on main. Next rank **2913+**._
