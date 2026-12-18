@@ -4852,3 +4852,16 @@ Archive radar (even date, 00:00 Europe/Bucharest on Friday 2026-12-18; fired 23:
 | 2912 | 8 | 2005 | Using Datalog with Binary Decision Diagrams for Program Analysis | languages |
 
 _Recount after `archive-2026-12-18`: **2912** unique title cards on main. Next rank **2913+**._
+
+### frontier-2026-12-18
+
+Frontier radar (even date, 12:00 Europe/Bucharest on Friday 2026-12-18; fired 11:48 EET). Two new arXiv announcement days (Thu 17 Dec & Fri 18 Dec 2026) across all 40 cs.* categories plus arXiv API cross-check, HF Daily Papers (Dec 16–18), and HN (>30 pts since Dec 16 00:00 UTC). Live main before this batch: `afa57f6`, **2912** unique, max rank **2912**. 2,059 arXiv frontier pool (+152 HN), 52 abstracts read, strict shortlist 20, 4 keepers (0.20, cap 0.25). seed_batch: `frontier-2026-12-18`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2913 | 9 | 2026 | Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving | agents |
+| 2914 | 8 | 2026 | SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads | agents |
+| 2915 | 8 | 2026 | A Compiler for Position-independent KV Cache Reuse | language |
+| 2916 | 8 | 2026 | Optimal Optimization of Optimal Joins | language |
+
+_Recount after `frontier-2026-12-18`: **2916** unique title cards on main. Next rank **2917+**._
