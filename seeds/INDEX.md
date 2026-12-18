@@ -4865,3 +4865,15 @@ Frontier radar (even date, 12:00 Europe/Bucharest on Friday 2026-12-18; fired 11
 | 2916 | 8 | 2026 | Optimal Optimization of Optimal Joins | language |
 
 _Recount after `frontier-2026-12-18`: **2916** unique title cards on main. Next rank **2917+**._
+
+### curiosity-2026-12-19
+
+Curiosity radar (odd date, 00:00 Europe/Bucharest on Saturday 2026-12-19; fired 23:46 EET on Friday 2026-12-18 = 21:46 UTC). arXiv API `submittedDate` 16-19 Dec over 81 maths, physics, q-bio, nlin, cond-mat, astro-ph and cs.CG/DM/CC/FL/LO/GT/DS categories (1,741 ids), HN (Algolia, >40 points since 2026-12-16 21:45 UTC, 120) and Quanta RSS (5). Live main before this batch: `fcc15ef`, **2916** unique, max rank 2916.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2917 | 7 | 2026 | The critical connectivity of Kuramoto networks is 0.6929077... | maths-foundations |
+| 2918 | 7 | 2026 | Four Smaller Cubes Are Necessary and Sufficient to Cover a Unit Cube | maths-foundations |
+| 2919 | 7 | 2026 | Perfect rhythmic tilings | maths-foundations |
+
+_Recount after `curiosity-2026-12-19`: **2919** unique title cards on main. Next rank **2920+**._
