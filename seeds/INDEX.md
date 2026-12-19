@@ -4877,3 +4877,15 @@ Curiosity radar (odd date, 00:00 Europe/Bucharest on Saturday 2026-12-19; fired 
 | 2919 | 7 | 2026 | Perfect rhythmic tilings | maths-foundations |
 
 _Recount after `curiosity-2026-12-19`: **2919** unique title cards on main. Next rank **2920+**._
+
+### craft-2026-12-19
+
+Craft radar (odd date, 12:00 Europe/Bucharest on Saturday 2026-12-19; fired 11:53 EET = 09:53 UTC). arXiv API `submittedDate` 17-19 Dec across 22 categories + 9 grouped Craft keyword queries (398 ids), HN (Algolia, >30 points since 2026-12-17 09:50 UTC, 121), lobste.rs (9 tags, 15), GitHub releases (25 repos, 2) and 4 targeted web searches (20). Live main before this batch: `112a8a0`, **2919** unique, max rank 2919.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2920 | 8 | 2026 | Proof-producing Derivation of a Modern Regular Expression Matcher in Rocq | languages |
+| 2921 | 8 | 2026 | Scan or Sort? Portable Run-Time Workspace Selection for Sparse Tensor Algebra | languages |
+| 2922 | 7 | 2026 | FlowShard: Breaking Serialization Bottlenecks in GPU Graph-Based Search | systems |
+
+_Recount after `craft-2026-12-19`: **2922** unique title cards on main. Next rank **2923+**._
