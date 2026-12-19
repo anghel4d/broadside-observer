@@ -4889,3 +4889,17 @@ Craft radar (odd date, 12:00 Europe/Bucharest on Saturday 2026-12-19; fired 11:5
 | 2922 | 7 | 2026 | FlowShard: Breaking Serialization Bottlenecks in GPU Graph-Based Search | systems |
 
 _Recount after `craft-2026-12-19`: **2922** unique title cards on main. Next rank **2923+**._
+
+### archive-2026-12-20
+
+Archive radar (even date, 00:00 Europe/Bucharest on Sunday 2026-12-20; fired 23:53 EET on 2026-12-19). Crossref CGF 2001–2008 (ISSN 0167-7055, 896 <=2017), Crossref proceedings queries (ASPLOS 431, APLQQ 250, EuroSys 234, EGSR 234, VEE 233), and jsoftware.com/papers/ archive (99 <=2017). Live main before this batch: `0f1b4b0`, **2922** unique, max rank 2922.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2923 | 9 | 1991 | Tacit Definition | languages |
+| 2924 | 9 | 1991 | The Cache Performance and Optimizations of Blocked Algorithms | systems |
+| 2925 | 8 | 2007 | How to Shadow Every Byte of Memory Used by a Program | systems |
+| 2926 | 9 | 2008 | Shallow Bounding Volume Hierarchies for Fast SIMD Ray Tracing of Incoherent Rays | graphics |
+| 2927 | 9 | 2004 | Coherent Hierarchical Culling: Hardware Occlusion Queries Made Useful | graphics |
+
+_Recount after `archive-2026-12-20`: **2927** unique title cards on main. Next rank **2928+**._
