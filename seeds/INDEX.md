@@ -4901,3 +4901,16 @@ Craft radar (odd date, 12:00 Europe/Bucharest on Monday 2026-12-21; fired 11:53 
 | 2925 | 8 | 2026 | Occlusion-Point Reuse for Ray-Traced Ambient Occlusion and Shadow | graphics |
 
 _Recount after `craft-2026-12-21`: **2925** unique title cards on main. Next rank **2926+**._
+
+### archive-2026-12-22
+
+Archive radar (even date, 00:00 Europe/Bucharest on Tuesday 2026-12-22; fired 23:52 EET on Monday 2026-12-21). Table-of-contents sweep, round thirteen: Crossref polite-pool (`mailto=radar@broadside.tech`, `until-pub-date:2017-12-31`) bibliographic queries for EGSR / Rendering Techniques, SOSP, OSDI, USENIX ATC, EuroSys, ISMM, POPL, PLDI, ICFP, APL Quote Quad, SIGGRAPH and production-rule systems, plus the `jsoftware.com/papers/` HTML index. Live main before this batch: `bccb5e3`, **2925** unique, max rank **2925** (open PR #272's five keepers excluded). 5,850 unique unseen records, strict shortlist 26, 4 keepers (0.154, cap 0.20). seed_batch: `archive-2026-12-22`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2926 | 9 | 2002 | A Simple and Robust Mutation Strategy for the Metropolis Light Transport Algorithm | graphics |
+| 2927 | 8 | 2011 | Multicore Garbage Collection with Local Heaps | systems |
+| 2928 | 8 | 1986 | Empty Frames in SHARP APL | languages |
+| 2929 | 9 | 2003 | The Marriage of Effects and Monads | languages |
+
+_Recount after `archive-2026-12-22`: **2929** unique title cards on main (excluding PR #272; **2934** once #272 merges, which would shift these ranks to 2931–2934 if #272 lands first). Next rank **2930+**._
