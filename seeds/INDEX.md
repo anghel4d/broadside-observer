@@ -4890,16 +4890,28 @@ Craft radar (odd date, 12:00 Europe/Bucharest on Saturday 2026-12-19; fired 11:5
 
 _Recount after `craft-2026-12-19`: **2922** unique title cards on main. Next rank **2923+**._
 
-### archive-2026-12-20
+### craft-2026-12-21
 
-Archive radar (even date, 00:00 Europe/Bucharest on Sunday 2026-12-20; fired 23:53 EET on 2026-12-19). Crossref CGF 2001–2008 (ISSN 0167-7055, 896 <=2017), Crossref proceedings queries (ASPLOS 431, APLQQ 250, EuroSys 234, EGSR 234, VEE 233), and jsoftware.com/papers/ archive (99 <=2017). Live main before this batch: `0f1b4b0`, **2922** unique, max rank 2922.
+Craft radar (odd date, 12:00 Europe/Bucharest on Monday 2026-12-21; fired 11:53 EET = 09:53 UTC). arXiv API recent window (Dec 18–21, 11 categories) + targeted Craft keyword queries (238 unique ids), HN (Algolia, >30 points since 2026-12-19 09:50 UTC, 92), lobste.rs (9 tags, 25), JCGT check + 6 targeted web searches (~30). Live main before this batch: `0f1b4b0`, **2922** unique, max rank 2922.
 
 | rank | score | year | title | pool |
 |---|---|---|---|---|
-| 2923 | 9 | 1991 | Tacit Definition | languages |
-| 2924 | 9 | 1991 | The Cache Performance and Optimizations of Blocked Algorithms | systems |
-| 2925 | 8 | 2007 | How to Shadow Every Byte of Memory Used by a Program | systems |
-| 2926 | 9 | 2008 | Shallow Bounding Volume Hierarchies for Fast SIMD Ray Tracing of Incoherent Rays | graphics |
-| 2927 | 9 | 2004 | Coherent Hierarchical Culling: Hardware Occlusion Queries Made Useful | graphics |
+| 2923 | 8 | 2025 | FlowLog: Efficient and Extensible Datalog via Incrementality | languages |
+| 2924 | 8 | 2026 | Efficient Extraction for Effectful E-graphs | languages |
+| 2925 | 8 | 2026 | Occlusion-Point Reuse for Ray-Traced Ambient Occlusion and Shadow | graphics |
 
-_Recount after `archive-2026-12-20`: **2927** unique title cards on main. Next rank **2928+**._
+_Recount after `craft-2026-12-21`: **2925** unique title cards on main. Next rank **2926+**._
+
+### archive-2026-12-20
+
+Archive radar (even date, 00:00 Europe/Bucharest on Sunday 2026-12-20; fired 23:53 EET on 2026-12-19). Crossref CGF 2001–2008 (ISSN 0167-7055, 896 <=2017), Crossref proceedings queries (ASPLOS 431, APLQQ 250, EuroSys 234, EGSR 234, VEE 233), and jsoftware.com/papers/ archive (99 <=2017). Live main at numbering: `bccb5e3` after `craft-2026-12-21` landed on the original `0f1b4b0` tip, **2925** unique, max rank 2925. Renumbered 2923–2927 → **2926–2930**.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2926 | 9 | 1991 | Tacit Definition | languages |
+| 2927 | 9 | 1991 | The Cache Performance and Optimizations of Blocked Algorithms | systems |
+| 2928 | 8 | 2007 | How to Shadow Every Byte of Memory Used by a Program | systems |
+| 2929 | 9 | 2008 | Shallow Bounding Volume Hierarchies for Fast SIMD Ray Tracing of Incoherent Rays | graphics |
+| 2930 | 9 | 2004 | Coherent Hierarchical Culling: Hardware Occlusion Queries Made Useful | graphics |
+
+_Recount after `archive-2026-12-20`: **2930** unique title cards on main. Next rank **2931+**._

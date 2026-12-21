@@ -17,7 +17,7 @@ topics:
   - "ray-tracing"
   - "acceleration-structures"
   - "data-oriented-design"
-seed_rank: 2926
+seed_rank: 2929
 seed_batch: "archive-2026-12-20"
 reviewed: "2026-12-20"
 pool: "graphics"

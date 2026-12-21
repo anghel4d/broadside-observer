@@ -16,7 +16,7 @@ topics:
   - "memory-safety"
   - "data-structures"
   - "runtime-systems"
-seed_rank: 2925
+seed_rank: 2928
 seed_batch: "archive-2026-12-20"
 reviewed: "2026-12-20"
 pool: "systems"

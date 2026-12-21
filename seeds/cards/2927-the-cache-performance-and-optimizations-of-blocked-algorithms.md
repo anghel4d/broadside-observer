@@ -17,7 +17,7 @@ topics:
   - "conflict-misses"
   - "data-locality"
   - "compilers"
-seed_rank: 2924
+seed_rank: 2927
 seed_batch: "archive-2026-12-20"
 reviewed: "2026-12-20"
 pool: "systems"

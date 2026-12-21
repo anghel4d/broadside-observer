@@ -17,7 +17,7 @@ topics:
   - "j-language"
   - "apl"
   - "rank-polymorphism"
-seed_rank: 2923
+seed_rank: 2926
 seed_batch: "archive-2026-12-20"
 reviewed: "2026-12-20"
 pool: "languages"
