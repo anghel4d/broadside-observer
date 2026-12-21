@@ -4889,3 +4889,15 @@ Craft radar (odd date, 12:00 Europe/Bucharest on Saturday 2026-12-19; fired 11:5
 | 2922 | 7 | 2026 | FlowShard: Breaking Serialization Bottlenecks in GPU Graph-Based Search | systems |
 
 _Recount after `craft-2026-12-19`: **2922** unique title cards on main. Next rank **2923+**._
+
+### craft-2026-12-21
+
+Craft radar (odd date, 12:00 Europe/Bucharest on Monday 2026-12-21; fired 11:53 EET = 09:53 UTC). arXiv API recent window (Dec 18–21, 11 categories) + targeted Craft keyword queries (238 unique ids), HN (Algolia, >30 points since 2026-12-19 09:50 UTC, 92), lobste.rs (9 tags, 25), JCGT check + 6 targeted web searches (~30). Live main before this batch: `0f1b4b0`, **2922** unique, max rank 2922.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2923 | 8 | 2025 | FlowLog: Efficient and Extensible Datalog via Incrementality | languages |
+| 2924 | 8 | 2026 | Efficient Extraction for Effectful E-graphs | languages |
+| 2925 | 8 | 2026 | Occlusion-Point Reuse for Ray-Traced Ambient Occlusion and Shadow | graphics |
+
+_Recount after `craft-2026-12-21`: **2925** unique title cards on main. Next rank **2926+**._
