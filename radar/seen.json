@@ -67465,5 +67465,70 @@
     "2606.26612 (HiPR: Hierarchical Progressive Rendering for Immediate Feedback)",
     "2612.04180 (Not All E-Graph Cycles Are Equal: Identifying Removable Cycles for Extraction)",
     "https://linebender.org/blog/progress-since-fearless-simd-1-0/"
-  ]
+  ],
+  "archive_2026_12_22_batch": [
+    "2926-a-simple-and-robust-mutation-strategy-for-the-metropolis-light",
+    "2927-multicore-garbage-collection-with-local-heaps",
+    "2928-empty-frames-in-sharp-apl",
+    "2929-the-marriage-of-effects-and-monads"
+  ],
+  "archive_2026_12_22_count": 4,
+  "archive_2026_12_22_titles": [
+    "A Simple and Robust Mutation Strategy for the Metropolis Light Transport Algorithm",
+    "Multicore Garbage Collection with Local Heaps",
+    "Empty Frames in SHARP APL",
+    "The Marriage of Effects and Monads"
+  ],
+  "archive_2026_12_22_urls": [
+    "https://doi.org/10.1111/1467-8659.t01-1-00703",
+    "https://cg.iit.bme.hu/~szirmay/paper50_electronic.pdf",
+    "https://doi.org/10.1145/1993478.1993482",
+    "https://simonmar.github.io/bib/papers/local-gc.pdf",
+    "https://doi.org/10.1145/22008.22011",
+    "https://www.jsoftware.com/papers/EmptyFrames1.htm",
+    "https://doi.org/10.1145/601775.601776",
+    "https://homepages.inf.ed.ac.uk/wadler/papers/effectstocl/effectstocl.pdf"
+  ],
+  "archive_2026_12_22_arxiv": [],
+  "archive_2026_12_22_near_keepers": [
+    "Satyanarayanan, Mashburn, Kumar, Steere & Kistler 1993, Lightweight Recoverable Virtual Memory (SOSP '93, 10.1145/168619.168631) — RVM transactional persistent memory; strongest systems near miss, but no OA PDF found from the box (CMU Coda docdir guesses returned 404)",
+    "Walker & Watkins 2001, On Regions and Linear Types (ICFP '01, 10.1145/507635.507658) — regions + linear types, direct ano relevance; author PDF not located (Princeton/CMU guesses 404). Overlaps 1008/028",
+    "Lafortune & Willems 1996, Rendering Participating Media with Bidirectional Path Tracing (EGWR / Rendering Techniques '96, 10.1007/978-3-7091-7484-5_10) — volumetric BDPT; OA PDF not located (KU Leuven guess 404)",
+    "Pauly, Kollig & Keller 2000, Metropolis Light Transport for Participating Media (EGWR 2000, 10.1007/978-3-7091-6303-0_2) — volumetric MLT; deferred for keep rate (2926 covers the MLT lineage)",
+    "Hui 2014, APL and J Hashing Models (jsoftware.com/papers/APLHashingModel.htm) — HTML returns 200; short implementation model; deferred for keep rate (2928 takes this run's APL slot)",
+    "Cheriton & Duda 1995, Logged Virtual Memory (SOSP '95, 10.1145/224056.224060) — VM-level write logging; ACM-only from the box",
+    "Newton, Fogg & Varamesh 2015, Adaptive Lock-Free Maps: Purely-Functional to Scalable (ICFP '15, 10.1145/2784731.2784734) — adaptive data structure transition; deferred for keep rate",
+    "Domani et al. 2002, Thread-Local Heaps for Java (ISMM '02, 10.1145/512429.512439) — ancestor design to 2927; superseded in this run by 2927"
+  ],
+  "archive_2026_12_22_screened": [
+    "Carr & Hennessy 1981, WSCLOCK (SOSP, 10.1145/800216.806596)",
+    "Filinski 1999, Representing Layered Monads (POPL, 10.1145/292540.292557)",
+    "Kiselyov, Shan, Friedman & Sabry 2005, Backtracking, Interleaving, and Terminating Monad Transformers (ICFP, 10.1145/1086365.1086390)",
+    "Danvy 2008, Defunctionalized Interpreters for Programming Languages (ICFP, 10.1145/1411204.1411206)",
+    "Erkök & Launchbury 2000, Recursive Monadic Bindings (ICFP, 10.1145/351240.351257)",
+    "Qian & Hendren 2002, An Adaptive, Region-Based Allocator for Java (ISMM, 10.1145/512429.512446)",
+    "Jula & Rauchwerger 2009, Two Memory Allocators that Use Hints to Improve Locality (ISMM, 10.1145/1542431.1542447)",
+    "Nelson, Welch & Ousterhout 1987, Caching in the Sprite Network File System (SOSP, 10.1145/41457.37501)",
+    "Zhang 1998, Forward Shadow Mapping (EGWR, 10.1007/978-3-7091-6453-2_12)",
+    "Heidrich, Brabec & Seidel 2000, Soft Shadow Maps for Linear Lights (EGWR, 10.1007/978-3-7091-6303-0_24)",
+    "Iyengar, Gehringer, Wolf & Manivannan 2012, Scalable Concurrent and Parallel Mark (ISMM, 10.1145/2258996.2259006)",
+    "Gindraud, Rastello, Cohen & Dupont de Dinechin 2016, A Bounded Memory Allocator for Software-Defined Global Address Spaces (ISMM, 10.1145/2926697.2926709)",
+    "Schaufler 1997, Nailboards (EGWR, 10.1007/978-3-7091-6858-5_14)",
+    "Wadler 1998, The Marriage of Effects and Monads, ICFP original (superseded by the TOCL version kept as 2929)"
+  ],
+  "archive_2026_12_22_funnel": {
+    "raw_records": 7804,
+    "crossref_records": 7800,
+    "jsoftware_index_links": 4,
+    "in_year_window": 7804,
+    "short_titles_dropped": 816,
+    "unique_titles": 6041,
+    "already_seen": 191,
+    "unique_unseen": 5850,
+    "cheap_filter_slice": 2105,
+    "hand_skim_slice": 1196,
+    "shortlist": 26,
+    "keepers": 4,
+    "keep_rate": 0.154
+  }
 }
