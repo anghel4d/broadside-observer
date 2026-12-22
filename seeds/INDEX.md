@@ -4915,3 +4915,16 @@ Frontier radar (even date, 12:00 Europe/Bucharest on Tuesday 2026-12-22; fired 1
 | 2939 | 8 | 2026 | Small Coding Agents Fail at the Edit, Not the Search: An Error Budget for Gemma 4 on Grader-Faithful Software Tasks | agents |
 
 _Recount after `frontier-2026-12-22`: **2930** unique title cards on main. Ranks 2926–2934 reserved by open PRs #272 and #274. Next rank **2940+**._
+
+### curiosity-2026-12-23
+
+Curiosity radar (odd date, 00:00 Europe/Bucharest slot on Wednesday 2026-12-23; fired 23:48 EET on 22 Dec). Ranks continue from 2939.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2940 | 8 | 2026 | An Aperiodic Set of Two Convex Polygons | maths-foundations |
+| 2941 | 8 | 2026 | Boulder Dash is Turing-complete | engines |
+| 2942 | 8 | 2026 | The Mackey-Glass equation is chaotic | maths-foundations |
+| 2943 | 9 | 2026 | The Exponential Time Hypothesis is False | maths-foundations |
+
+_Recount after curiosity-2026-12-23: **2934** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2944+**._
