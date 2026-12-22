@@ -3290,7 +3290,10 @@
     "q-alg/9503002",
     "q-alg/9709040",
     "quant-ph/0402014",
-    "quant-ph/9707021"
+    "quant-ph/9707021",
+    "2612.35182",
+    "2612.35115",
+    "2612.30419"
   ],
   "titles": [
     "\"Close enough?\" An investigation into multiplication errors in LLMs",
@@ -7380,13 +7383,17 @@
     "xpbd: position-based simulation of compliant constrained dynamics",
     "yarrow: reconciling effect handlers and region-based memory management",
     "you can't escape your own activations : evaluation awareness and multi-agent monitoring",
-    "ziggurats, taut foliations, and contact structures"
+    "ziggurats, taut foliations, and contact structures",
+    "An Aperiodic Set of Two Convex Polygons",
+    "Boulder Dash is Turing-complete",
+    "The Mackey-Glass equation is chaotic",
+    "The Exponential Time Hypothesis is False"
   ],
   "updated": "2026-12-22",
   "pass2_batch": "systems-prefill-2026-08-13",
   "pass2_count": 250,
-  "curiosity_batch": "curiosity-2026-12-19",
-  "curiosity_count": 3,
+  "curiosity_batch": "curiosity-2026-12-23",
+  "curiosity_count": 4,
   "craft_batch": "craft-2026-12-19",
   "craft_count": 3,
   "archive_batch": "archive-2026-12-18",
@@ -9794,7 +9801,11 @@
     "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1992/Archive/CSD-92-675.pdf",
     "https://www3.cs.stonybrook.edu/~liu/papers/Rules-TOPLAS09.pdf",
     "https://youtu.be/FhMftauQZqU",
-    "https://z.ai/blog/glm-5.4"
+    "https://z.ai/blog/glm-5.4",
+    "https://arxiv.org/abs/2612.35182",
+    "https://arxiv.org/abs/2612.35115",
+    "https://arxiv.org/abs/2612.30419",
+    "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf"
   ],
   "rc_wip_batch": "radiance-cascades-wip-2026-08-20",
   "rc_wip_count": 8,
@@ -67573,5 +67584,71 @@
     "shortlist": 32,
     "keepers": 5,
     "keep_rate": 0.156
+  },
+  "curiosity_2026_12_23_batch": "curiosity-2026-12-23",
+  "curiosity_2026_12_23_count": 4,
+  "curiosity_2026_12_23_arxiv": [
+    "2612.35182",
+    "2612.35115",
+    "2612.30419"
+  ],
+  "curiosity_2026_12_23_titles": [
+    "An Aperiodic Set of Two Convex Polygons",
+    "Boulder Dash is Turing-complete",
+    "The Mackey-Glass equation is chaotic",
+    "The Exponential Time Hypothesis is False"
+  ],
+  "curiosity_2026_12_23_urls": [
+    "https://arxiv.org/abs/2612.35182",
+    "https://arxiv.org/abs/2612.35115",
+    "https://arxiv.org/abs/2612.30419",
+    "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf"
+  ],
+  "curiosity_2026_12_23_near_keepers": [
+    "2612.31342",
+    "2612.33470",
+    "2612.31629",
+    "2612.32525",
+    "2612.32237",
+    "2612.33584"
+  ],
+  "curiosity_2026_12_23_shortlist": [
+    "2612.35182",
+    "2612.35115",
+    "2612.30419",
+    "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf",
+    "2612.31342",
+    "2612.33470",
+    "2612.31629",
+    "2612.32525",
+    "2612.32237",
+    "2612.33584",
+    "2612.32118",
+    "2612.32785",
+    "2612.30458",
+    "2612.31737",
+    "2612.33692",
+    "2612.31975",
+    "2612.32098",
+    "2612.32334",
+    "2612.33867",
+    "2612.34312",
+    "2612.35402",
+    "2612.30348",
+    "2612.29996",
+    "2612.33339",
+    "2612.30269",
+    "2612.31112",
+    "2612.32960"
+  ],
+  "curiosity_2026_12_23_funnel": {
+    "raw": 1102,
+    "arxiv": 901,
+    "hn": 196,
+    "quanta": 5,
+    "model_screened": 800,
+    "shortlist": 27,
+    "keepers": 4,
+    "keep_rate": 0.148
   }
 }
