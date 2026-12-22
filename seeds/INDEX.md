@@ -4902,9 +4902,23 @@ Craft radar (odd date, 12:00 Europe/Bucharest on Monday 2026-12-21; fired 11:53 
 
 _Recount after `craft-2026-12-21`: **2925** unique title cards on main. Next rank **2926+**._
 
+### frontier-2026-12-22
+
+Frontier radar (even date, 12:00 Europe/Bucharest on Tuesday 2026-12-22; fired 11:53 EET = 09:53 UTC). Window since the 2026-12-20 noon Frontier run. arXiv pastweek listings (Mon 21 Dec) for cs.AI CL LG PL DC DS GR DB OS SE MA AR PF CR plus Hugging Face daily papers 21–22 Dec. Live main before this batch: `bccb5e3`, **2925** unique, max rank 2925. Ranks start at **2935** on purpose: open PRs #272 (2926–2930) and #274 (2926–2929) hold 2926–2934 once one of them is renumbered. seed_batch: `frontier-2026-12-22`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2935 | 8 | 2026 | Breaking the Dependency Wall: Scaling Agent Swarms via Speculative Execution | agents |
+| 2936 | 8 | 2026 | SnapWeave: Cross-Snapshot Page Sharing for Agent Sandboxes | systems |
+| 2937 | 8 | 2026 | Reducing KV Cache Restoration Stalls in LLM Serving | agents |
+| 2938 | 9 | 2026 | Refuto: Testing Formalized Mathematics by Interpretation | languages |
+| 2939 | 8 | 2026 | Small Coding Agents Fail at the Edit, Not the Search: An Error Budget for Gemma 4 on Grader-Faithful Software Tasks | agents |
+
+_Recount after `frontier-2026-12-22`: **2930** unique title cards on main. Ranks 2926–2934 reserved by open PRs #272 and #274. Next rank **2940+**._
+
 ### archive-2026-12-20
 
-Archive radar (even date, 00:00 Europe/Bucharest on Sunday 2026-12-20; fired 23:53 EET on 2026-12-19). Crossref CGF 2001–2008 (ISSN 0167-7055, 896 <=2017), Crossref proceedings queries (ASPLOS 431, APLQQ 250, EuroSys 234, EGSR 234, VEE 233), and jsoftware.com/papers/ archive (99 <=2017). Live main at numbering: `bccb5e3` after `craft-2026-12-21` landed on the original `0f1b4b0` tip, **2925** unique, max rank 2925. Renumbered 2923–2927 → **2926–2930**.
+Archive radar (even date, 00:00 Europe/Bucharest on Sunday 2026-12-20; fired 23:53 EET on 2026-12-19). Crossref CGF 2001–2008 (ISSN 0167-7055, 896 <=2017), Crossref proceedings queries (ASPLOS 431, APLQQ 250, EuroSys 234, EGSR 234, VEE 233), and jsoftware.com/papers/ archive (99 <=2017). Live main at first numbering: `0f1b4b0` (2922). Renumbered 2923–2927 → **2926–2930** after `craft-2026-12-21` (`bccb5e3`). `frontier-2026-12-22` (`28ed168`) skipped 2926–2934 on purpose, so these ranks stay.
 
 | rank | score | year | title | pool |
 |---|---|---|---|---|
@@ -4914,4 +4928,4 @@ Archive radar (even date, 00:00 Europe/Bucharest on Sunday 2026-12-20; fired 23:
 | 2929 | 9 | 2008 | Shallow Bounding Volume Hierarchies for Fast SIMD Ray Tracing of Incoherent Rays | graphics |
 | 2930 | 9 | 2004 | Coherent Hierarchical Culling: Hardware Occlusion Queries Made Useful | graphics |
 
-_Recount after `archive-2026-12-20`: **2930** unique title cards on main. Next rank **2931+**._
+_Recount after `archive-2026-12-20`: **2935** unique title cards on main. Ranks 2931–2934 reserved by open PR #274. Next rank **2940+**._
