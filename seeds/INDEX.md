@@ -4901,3 +4901,17 @@ Craft radar (odd date, 12:00 Europe/Bucharest on Monday 2026-12-21; fired 11:53 
 | 2925 | 8 | 2026 | Occlusion-Point Reuse for Ray-Traced Ambient Occlusion and Shadow | graphics |
 
 _Recount after `craft-2026-12-21`: **2925** unique title cards on main. Next rank **2926+**._
+
+### frontier-2026-12-22
+
+Frontier radar (even date, 12:00 Europe/Bucharest on Tuesday 2026-12-22; fired 11:53 EET = 09:53 UTC). Window since the 2026-12-20 noon Frontier run. arXiv pastweek listings (Mon 21 Dec) for cs.AI CL LG PL DC DS GR DB OS SE MA AR PF CR plus Hugging Face daily papers 21–22 Dec. Live main before this batch: `bccb5e3`, **2925** unique, max rank 2925. Ranks start at **2935** on purpose: open PRs #272 (2926–2930) and #274 (2926–2929) hold 2926–2934 once one of them is renumbered. seed_batch: `frontier-2026-12-22`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2935 | 8 | 2026 | Breaking the Dependency Wall: Scaling Agent Swarms via Speculative Execution | agents |
+| 2936 | 8 | 2026 | SnapWeave: Cross-Snapshot Page Sharing for Agent Sandboxes | systems |
+| 2937 | 8 | 2026 | Reducing KV Cache Restoration Stalls in LLM Serving | agents |
+| 2938 | 9 | 2026 | Refuto: Testing Formalized Mathematics by Interpretation | languages |
+| 2939 | 8 | 2026 | Small Coding Agents Fail at the Edit, Not the Search: An Error Budget for Gemma 4 on Grader-Faithful Software Tasks | agents |
+
+_Recount after `frontier-2026-12-22`: **2930** unique title cards on main. Ranks 2926–2934 reserved by open PRs #272 and #274. Next rank **2940+**._
