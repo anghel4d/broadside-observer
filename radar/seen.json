@@ -14195,10 +14195,7 @@
   "frontier_2026_11_24_urls": [
     "https://vllm.ai/blog/2026-11-23-skip-the-dram-tier",
     "https://z.ai/blog/glm-5.4",
-    "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
-    "https://arxiv.org/abs/2612.25612",
-    "https://arxiv.org/abs/2612.35978",
-    "https://arxiv.org/abs/2612.24317"
+    "https://github.com/anthropics/formal-math/tree/main/vp-vnp"
   ],
   "frontier_2026_11_24_near_keepers": [
     "Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents (arXiv 2611.28244)",
@@ -67659,5 +67656,10 @@
     "shortlist": 27,
     "keepers": 4,
     "keep_rate": 0.148
-  }
+  },
+  "craft_2026_12_23_urls": [
+    "https://arxiv.org/abs/2612.25612",
+    "https://arxiv.org/abs/2612.35978",
+    "https://arxiv.org/abs/2612.24317"
+  ]
 }
