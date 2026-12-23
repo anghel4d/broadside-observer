@@ -3293,7 +3293,10 @@
     "quant-ph/9707021",
     "2612.35182",
     "2612.35115",
-    "2612.30419"
+    "2612.30419",
+    "2612.25612",
+    "2612.35978",
+    "2612.24317"
   ],
   "titles": [
     "\"Close enough?\" An investigation into multiplication errors in LLMs",
@@ -7387,14 +7390,17 @@
     "An Aperiodic Set of Two Convex Polygons",
     "Boulder Dash is Turing-complete",
     "The Mackey-Glass equation is chaotic",
-    "The Exponential Time Hypothesis is False"
+    "The Exponential Time Hypothesis is False",
+    "Inferred Shading: GPU-Guided Neural Rendering",
+    "Borrow Calculus: a Sound Type System for Fine-grained Borrow Checking",
+    "SeQL: An Expressive Query Language for Patterns over Sequence Inverted Indexes"
   ],
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "pass2_batch": "systems-prefill-2026-08-13",
   "pass2_count": 250,
   "curiosity_batch": "curiosity-2026-12-23",
   "curiosity_count": 4,
-  "craft_batch": "craft-2026-12-19",
+  "craft_batch": "craft-2026-12-23",
   "craft_count": 3,
   "archive_batch": "archive-2026-12-18",
   "archive_count": 5,
@@ -67650,5 +67656,10 @@
     "shortlist": 27,
     "keepers": 4,
     "keep_rate": 0.148
-  }
+  },
+  "craft_2026_12_23_urls": [
+    "https://arxiv.org/abs/2612.25612",
+    "https://arxiv.org/abs/2612.35978",
+    "https://arxiv.org/abs/2612.24317"
+  ]
 }
