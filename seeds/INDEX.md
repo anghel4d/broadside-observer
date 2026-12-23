@@ -4928,3 +4928,15 @@ Curiosity radar (odd date, 00:00 Europe/Bucharest slot on Wednesday 2026-12-23; 
 | 2943 | 9 | 2026 | The Exponential Time Hypothesis is False | maths-foundations |
 
 _Recount after curiosity-2026-12-23: **2934** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2944+**._
+
+### craft-2026-12-23
+
+Craft radar (odd date, 12:00 Europe/Bucharest slot on Wednesday 2026-12-23). Ranks continue from 2943.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2944 | 8 | 2026 | Inferred Shading: GPU-Guided Neural Rendering | graphics |
+| 2945 | 9 | 2026 | Borrow Calculus: a Sound Type System for Fine-grained Borrow Checking | languages |
+| 2946 | 7 | 2026 | SeQL: An Expressive Query Language for Patterns over Sequence Inverted Indexes | systems |
+
+_Recount after craft-2026-12-23: **2937** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2947+**._
