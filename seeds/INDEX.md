@@ -4940,3 +4940,17 @@ Craft radar (odd date, 12:00 Europe/Bucharest slot on Wednesday 2026-12-23). Ran
 | 2946 | 7 | 2026 | SeQL: An Expressive Query Language for Patterns over Sequence Inverted Indexes | systems |
 
 _Recount after craft-2026-12-23: **2937** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2947+**._
+
+### archive-2026-12-24
+
+Archive radar (even date, 00:00 Europe/Bucharest slot on Thursday 2026-12-24; fired 23:46 EET on Wednesday 2026-12-23). Ranks continue from 2946.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2947 | 8 | 2005 | Cache-Oblivious Mesh Layouts | graphics |
+| 2948 | 8 | 2008 | The Mapping Collector: Virtual Memory Support for Generational, Parallel, and Concurrent Compaction | systems |
+| 2949 | 8 | 2011 | Dthreads: Efficient Deterministic Multithreading | systems |
+| 2950 | 8 | 2004 | Monadic Regions | languages |
+| 2951 | 8 | 2005 | Radiance Cache Splatting: A GPU-Friendly Global Illumination Algorithm | graphics |
+
+_Recount after archive-2026-12-24: **2942** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2952+**._
