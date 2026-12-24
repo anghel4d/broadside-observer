@@ -4968,8 +4968,12 @@ Frontier radar (even date, 12:00 Europe/Bucharest slot, Thursday 2026-12-24). Ra
 | 2956 | 8 | 2026 | What Does a Paused Writer Cost? Exact Space Bounds for Direct CAS Publication | systems |
 | 2957 | 8 | 2026 | Joint Sampling and Grouping Optimization for Blue-Noise Ambient Occlusion with Occlusion-Point Reuse | graphics |
 | 2958 | 8 | 2026 | Static Types, Fast Bytecode: Compile-Time Specialisation in a Reference-Counted Virtual Machine | languages |
+| 2959 | 8 | 2026 | The word problem for the S combinator is decidable | languages |
+| 2960 | 7 | 2026 | Resolving and Reversing the Shower Curtain Effect | maths-foundations |
+| 2961 | 8 | 2026 | On the seventh Busemann-Petty problem | maths-foundations |
+| 2962 | 8 | 2026 | Euclidean Minimum Spanning Trees in Three Dimensions in Near-Linear Time | maths-foundations |
 
-_Recount after frontier-2026-12-24: **2949** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2959+**._
+_Recount after curiosity-2026-12-25: **2953** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2963+**._
 
 ### archive-2026-12-20
 
@@ -4983,4 +4987,4 @@ Archive radar (even date, 00:00 Europe/Bucharest on Sunday 2026-12-20; fired 23:
 | 2929 | 9 | 2008 | Shallow Bounding Volume Hierarchies for Fast SIMD Ray Tracing of Incoherent Rays | graphics |
 | 2930 | 9 | 2004 | Coherent Hierarchical Culling: Hardware Occlusion Queries Made Useful | graphics |
 
-_Recount after `archive-2026-12-20`: **2954** unique title cards on main. Ranks 2931–2934 reserved by open PR #274. Next rank **2959+**._
+_Recount after `archive-2026-12-20`: **2958** unique title cards on main. Ranks 2931–2934 reserved by open PR #274. Next rank **2963+**._

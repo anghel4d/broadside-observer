@@ -3329,7 +3329,11 @@
     "2612.31446",
     "2612.34304",
     "2612.37091",
-    "2612.36303"
+    "2612.36303",
+    "2612.37850",
+    "2612.38923",
+    "2612.39407",
+    "2612.39536"
   ],
   "titles": [
     "\"Close enough?\" An investigation into multiplication errors in LLMs",
@@ -7443,7 +7447,11 @@
     "KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses",
     "What Does a Paused Writer Cost? Exact Space Bounds for Direct CAS Publication",
     "Joint Sampling and Grouping Optimization for Blue-Noise Ambient Occlusion with Occlusion-Point Reuse",
-    "Static Types, Fast Bytecode: Compile-Time Specialisation in a Reference-Counted Virtual Machine"
+    "Static Types, Fast Bytecode: Compile-Time Specialisation in a Reference-Counted Virtual Machine",
+    "The word problem for the S combinator is decidable",
+    "Resolving and Reversing the Shower Curtain Effect",
+    "On the seventh Busemann-Petty problem",
+    "Euclidean Minimum Spanning Trees in Three Dimensions in Near-Linear Time"
   ],
   "updated": "2026-12-24",
   "pass2_batch": "systems-prefill-2026-08-13",
@@ -67905,6 +67913,73 @@
     "shortlist": 33,
     "keepers": 7,
     "keep_rate": 0.212
+  },
+  "curiosity_2026_12_25_batch": "curiosity-2026-12-25",
+  "curiosity_2026_12_25_count": 4,
+  "curiosity_2026_12_25_arxiv": [
+    "2612.37850",
+    "2612.38923",
+    "2612.39407",
+    "2612.39536"
+  ],
+  "curiosity_2026_12_25_titles": [
+    "The word problem for the S combinator is decidable",
+    "Resolving and Reversing the Shower Curtain Effect",
+    "On the seventh Busemann-Petty problem",
+    "Euclidean Minimum Spanning Trees in Three Dimensions in Near-Linear Time"
+  ],
+  "curiosity_2026_12_25_urls": [
+    "https://arxiv.org/abs/2612.37850",
+    "https://arxiv.org/abs/2612.38923",
+    "https://arxiv.org/abs/2612.39407",
+    "https://arxiv.org/abs/2612.39536"
+  ],
+  "curiosity_2026_12_25_near_keepers": [
+    "2612.36749",
+    "2612.36736",
+    "2612.36922",
+    "2612.36706",
+    "2612.37321",
+    "2612.38644"
+  ],
+  "curiosity_2026_12_25_shortlist": [
+    "2612.37850",
+    "2612.38923",
+    "2612.39407",
+    "2612.39536",
+    "2612.36749",
+    "2612.36736",
+    "2612.36922",
+    "2612.36706",
+    "2612.37321",
+    "2612.38644",
+    "2612.38048",
+    "2612.38085",
+    "2612.37824",
+    "2612.39044",
+    "2612.36442",
+    "2612.39297",
+    "2612.37394",
+    "2612.39613",
+    "2612.39750",
+    "2612.38716",
+    "2612.38135",
+    "2612.38811",
+    "2612.37970",
+    "2612.39742",
+    "2612.36614",
+    "2612.39468",
+    "2612.37064"
+  ],
+  "curiosity_2026_12_25_funnel": {
+    "raw": 699,
+    "arxiv": 592,
+    "hn": 102,
+    "quanta": 5,
+    "model_screened": 591,
+    "shortlist": 27,
+    "keepers": 4,
+    "keep_rate": 0.148
   },
   "archive_2026_12_20_batch": "archive-2026-12-20",
   "archive_2026_12_20_count": 5,
