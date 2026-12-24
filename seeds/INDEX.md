@@ -4954,3 +4954,19 @@ Archive radar (even date, 00:00 Europe/Bucharest slot on Thursday 2026-12-24; fi
 | 2951 | 8 | 2005 | Radiance Cache Splatting: A GPU-Friendly Global Illumination Algorithm | graphics |
 
 _Recount after archive-2026-12-24: **2942** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2952+**._
+
+### frontier-2026-12-24
+
+Frontier radar (even date, 12:00 Europe/Bucharest slot, Thursday 2026-12-24). Ranks continue from 2952.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2952 | 9 | 2026 | Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving | systems |
+| 2953 | 9 | 2026 | Linden: Linear-Typed Agent Collaboration | languages |
+| 2954 | 8 | 2026 | Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries | agents |
+| 2955 | 8 | 2026 | KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses | agents |
+| 2956 | 8 | 2026 | What Does a Paused Writer Cost? Exact Space Bounds for Direct CAS Publication | systems |
+| 2957 | 8 | 2026 | Joint Sampling and Grouping Optimization for Blue-Noise Ambient Occlusion with Occlusion-Point Reuse | graphics |
+| 2958 | 8 | 2026 | Static Types, Fast Bytecode: Compile-Time Specialisation in a Reference-Counted Virtual Machine | languages |
+
+_Recount after frontier-2026-12-24: **2949** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2959+**._
