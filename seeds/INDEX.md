@@ -4955,6 +4955,22 @@ Archive radar (even date, 00:00 Europe/Bucharest slot on Thursday 2026-12-24; fi
 
 _Recount after archive-2026-12-24: **2942** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2952+**._
 
+### frontier-2026-12-24
+
+Frontier radar (even date, 12:00 Europe/Bucharest slot, Thursday 2026-12-24). Ranks continue from 2952.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2952 | 9 | 2026 | Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving | systems |
+| 2953 | 9 | 2026 | Linden: Linear-Typed Agent Collaboration | languages |
+| 2954 | 8 | 2026 | Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries | agents |
+| 2955 | 8 | 2026 | KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses | agents |
+| 2956 | 8 | 2026 | What Does a Paused Writer Cost? Exact Space Bounds for Direct CAS Publication | systems |
+| 2957 | 8 | 2026 | Joint Sampling and Grouping Optimization for Blue-Noise Ambient Occlusion with Occlusion-Point Reuse | graphics |
+| 2958 | 8 | 2026 | Static Types, Fast Bytecode: Compile-Time Specialisation in a Reference-Counted Virtual Machine | languages |
+
+_Recount after frontier-2026-12-24: **2949** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2959+**._
+
 ### archive-2026-12-20
 
 Archive radar (even date, 00:00 Europe/Bucharest on Sunday 2026-12-20; fired 23:53 EET on 2026-12-19). Crossref CGF 2001–2008 (ISSN 0167-7055, 896 <=2017), Crossref proceedings queries (ASPLOS 431, APLQQ 250, EuroSys 234, EGSR 234, VEE 233), and jsoftware.com/papers/ archive (99 <=2017). Live main at first numbering: `0f1b4b0` (2922). Renumbered 2923–2927 → **2926–2930** after `craft-2026-12-21`. Later batches skipped 2926–2934 on purpose, so these ranks stay.
@@ -4967,4 +4983,4 @@ Archive radar (even date, 00:00 Europe/Bucharest on Sunday 2026-12-20; fired 23:
 | 2929 | 9 | 2008 | Shallow Bounding Volume Hierarchies for Fast SIMD Ray Tracing of Incoherent Rays | graphics |
 | 2930 | 9 | 2004 | Coherent Hierarchical Culling: Hardware Occlusion Queries Made Useful | graphics |
 
-_Recount after `archive-2026-12-20`: **2947** unique title cards on main. Ranks 2931–2934 reserved by open PR #274. Next rank **2952+**._
+_Recount after `archive-2026-12-20`: **2954** unique title cards on main. Ranks 2931–2934 reserved by open PR #274. Next rank **2959+**._
