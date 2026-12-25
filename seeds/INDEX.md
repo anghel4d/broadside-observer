@@ -4974,3 +4974,16 @@ Frontier radar (even date, 12:00 Europe/Bucharest slot, Thursday 2026-12-24). Ra
 | 2962 | 8 | 2026 | Euclidean Minimum Spanning Trees in Three Dimensions in Near-Linear Time | maths-foundations |
 
 _Recount after curiosity-2026-12-25: **2953** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2963+**._
+
+### craft-2026-12-25
+
+Craft radar (odd date, 12:00 Europe/Bucharest slot, Friday 2026-12-25). Ranks continue from 2963.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2963 | 9 | 2026 | Optimizing Spatiotemporal Variance-Guided Filtering for Modern GPU Architectures | graphics |
+| 2964 | 9 | 2026 | A Closed-Form Cell-Size Rule for Uniform-Grid Collision Detection | graphics |
+| 2965 | 9 | 2026 | One Ring to Shuffle Them All: Scalable Intra-Process Data Redistribution with Ring-Buffer Shuffle in Redpanda Oxla | systems |
+| 2966 | 8 | 2026 | Maintaining Queries under Updates Using Heavy-Light Partitioning of the Input Relations | systems |
+
+_Recount after craft-2026-12-25: **2957** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2967+**._
