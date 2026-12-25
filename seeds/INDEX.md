@@ -4987,3 +4987,17 @@ Craft radar (odd date, 12:00 Europe/Bucharest slot, Friday 2026-12-25). Ranks co
 | 2966 | 8 | 2026 | Maintaining Queries under Updates Using Heavy-Light Partitioning of the Input Relations | systems |
 
 _Recount after craft-2026-12-25: **2957** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2967+**._
+
+### archive-2026-12-26
+
+Archive radar (even date, 00:00 Europe/Bucharest slot, Saturday 2026-12-26; fired 23:54 EET Friday 2026-12-25). Ranks continue from 2967.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2967 | 9 | 2007 | Practical Type Inference for Arbitrary-Rank Types | languages |
+| 2968 | 8 | 1990 | Efficient Ray Tracing of Volume Data | graphics |
+| 2969 | 8 | 2002 | Fast Bilateral Filtering for the Display of High-Dynamic-Range Images | graphics |
+| 2970 | 8 | 2006 | Optimizing Bitmap Indices with Efficient Compression | systems |
+| 2971 | 8 | 2005 | Making Snapshot Isolation Serializable | systems |
+
+_Recount after archive-2026-12-26: **2962** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2972+**._
