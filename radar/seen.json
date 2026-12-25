@@ -3333,7 +3333,9 @@
     "2612.37850",
     "2612.38923",
     "2612.39407",
-    "2612.39536"
+    "2612.39536",
+    "2605.29099",
+    "2605.08397"
   ],
   "titles": [
     "\"Close enough?\" An investigation into multiplication errors in LLMs",
@@ -7451,9 +7453,13 @@
     "The word problem for the S combinator is decidable",
     "Resolving and Reversing the Shower Curtain Effect",
     "On the seventh Busemann-Petty problem",
-    "Euclidean Minimum Spanning Trees in Three Dimensions in Near-Linear Time"
+    "Euclidean Minimum Spanning Trees in Three Dimensions in Near-Linear Time",
+    "Optimizing Spatiotemporal Variance-Guided Filtering for Modern GPU Architectures",
+    "A Closed-Form Cell-Size Rule for Uniform-Grid Collision Detection",
+    "One Ring to Shuffle Them All: Scalable Intra-Process Data Redistribution with Ring-Buffer Shuffle in Redpanda Oxla",
+    "Maintaining Queries under Updates Using Heavy-Light Partitioning of the Input Relations"
   ],
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "pass2_batch": "systems-prefill-2026-08-13",
   "pass2_count": 250,
   "curiosity_batch": "curiosity-2026-12-23",
@@ -67980,6 +67986,58 @@
     "shortlist": 27,
     "keepers": 4,
     "keep_rate": 0.148
+  },
+  "craft_2026_12_25_batch": "craft-2026-12-25",
+  "craft_2026_12_25_count": 4,
+  "craft_2026_12_25_arxiv": [
+    "2605.29099",
+    "2605.08397"
+  ],
+  "craft_2026_12_25_titles": [
+    "Optimizing Spatiotemporal Variance-Guided Filtering for Modern GPU Architectures",
+    "A Closed-Form Cell-Size Rule for Uniform-Grid Collision Detection",
+    "One Ring to Shuffle Them All: Scalable Intra-Process Data Redistribution with Ring-Buffer Shuffle in Redpanda Oxla",
+    "Maintaining Queries under Updates Using Heavy-Light Partitioning of the Input Relations"
+  ],
+  "craft_2026_12_25_urls": [
+    "https://jcgt.org/published/0015/01/02/",
+    "https://jcgt.org/published/0015/02/04/",
+    "https://arxiv.org/abs/2605.29099",
+    "https://arxiv.org/abs/2605.08397"
+  ],
+  "craft_2026_12_25_near_keepers": [
+    "2612.40742",
+    "2612.34975",
+    "https://jcgt.org/published/0014/01/08",
+    "2608.15927",
+    "2612.31663",
+    "2612.36277"
+  ],
+  "craft_2026_12_25_shortlist": [
+    "https://jcgt.org/published/0015/01/02/",
+    "https://jcgt.org/published/0015/02/04/",
+    "2605.29099",
+    "2605.08397",
+    "2612.40742",
+    "2612.34975",
+    "https://jcgt.org/published/0014/01/08",
+    "2608.15927",
+    "2612.31663",
+    "2612.36277",
+    "2612.35546",
+    "2611.05612",
+    "https://jcgt.org/published/0015/02/05",
+    "2602.03207",
+    "2605.10511",
+    "2603.27775"
+  ],
+  "craft_2026_12_25_funnel": {
+    "raw": 936,
+    "unique_unseen": 634,
+    "cheap_filtered": 111,
+    "shortlist": 16,
+    "keepers": 4,
+    "keep_rate": 0.25
   },
   "archive_2026_12_20_batch": "archive-2026-12-20",
   "archive_2026_12_20_count": 5,
