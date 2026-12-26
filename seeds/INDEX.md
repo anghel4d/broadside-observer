@@ -5002,6 +5002,22 @@ Archive radar (even date, 00:00 Europe/Bucharest slot, Saturday 2026-12-26; fire
 
 _Recount after archive-2026-12-26: **2962** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2972+**._
 
+### frontier-2026-12-26
+
+Frontier radar (even date, 12:00 Europe/Bucharest slot, Saturday 2026-12-26). Ranks continue from 2972.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2972 | 8 | 2026 | Weft: A Composable Programming Model and Compiler for High-Performance CPU Kernels | languages |
+| 2973 | 8 | 2026 | A Formal Semantics of Mojo 1.2 and Its Ownership Checker | languages |
+| 2974 | 8 | 2026 | Everett: Exact and Efficient State Restoration for Autoregressive World Models | systems |
+| 2975 | 8 | 2026 | Rill: Reclaiming Memory from Live Agent MicroVMs | systems |
+| 2976 | 8 | 2026 | 3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements | game-ai |
+| 2977 | 8 | 2026 | DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses | agents |
+| 2978 | 8 | 2026 | Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent | agents |
+
+_Recount after frontier-2026-12-26: **2969** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2979+**._
+
 ### archive-2026-12-20
 
 Archive radar (even date, 00:00 Europe/Bucharest on Sunday 2026-12-20; fired 23:53 EET on 2026-12-19). Crossref CGF 2001–2008 (ISSN 0167-7055, 896 <=2017), Crossref proceedings queries (ASPLOS 431, APLQQ 250, EuroSys 234, EGSR 234, VEE 233), and jsoftware.com/papers/ archive (99 <=2017). Live main at first numbering: `0f1b4b0` (2922). Renumbered 2923–2927 → **2926–2930** after `craft-2026-12-21`. Later batches skipped 2926–2934 on purpose, so these ranks stay.
@@ -5014,4 +5030,4 @@ Archive radar (even date, 00:00 Europe/Bucharest on Sunday 2026-12-20; fired 23:
 | 2929 | 9 | 2008 | Shallow Bounding Volume Hierarchies for Fast SIMD Ray Tracing of Incoherent Rays | graphics |
 | 2930 | 9 | 2004 | Coherent Hierarchical Culling: Hardware Occlusion Queries Made Useful | graphics |
 
-_Recount after `archive-2026-12-20`: **2967** unique title cards on main. Ranks 2931–2934 reserved by open PR #274. Next rank **2972+**._
+_Recount after `archive-2026-12-20`: **2974** unique title cards on main. Ranks 2931–2934 reserved by open PR #274. Next rank **2979+**._
