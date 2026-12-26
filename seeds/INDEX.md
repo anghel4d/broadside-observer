@@ -5001,3 +5001,19 @@ Archive radar (even date, 00:00 Europe/Bucharest slot, Saturday 2026-12-26; fire
 | 2971 | 8 | 2005 | Making Snapshot Isolation Serializable | systems |
 
 _Recount after archive-2026-12-26: **2962** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2972+**._
+
+### frontier-2026-12-26
+
+Frontier radar (even date, 12:00 Europe/Bucharest slot, Saturday 2026-12-26). Ranks continue from 2972.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2972 | 8 | 2026 | Weft: A Composable Programming Model and Compiler for High-Performance CPU Kernels | languages |
+| 2973 | 8 | 2026 | A Formal Semantics of Mojo 1.2 and Its Ownership Checker | languages |
+| 2974 | 8 | 2026 | Everett: Exact and Efficient State Restoration for Autoregressive World Models | systems |
+| 2975 | 8 | 2026 | Rill: Reclaiming Memory from Live Agent MicroVMs | systems |
+| 2976 | 8 | 2026 | 3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements | game-ai |
+| 2977 | 8 | 2026 | DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses | agents |
+| 2978 | 8 | 2026 | Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent | agents |
+
+_Recount after frontier-2026-12-26: **2969** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2979+**._
