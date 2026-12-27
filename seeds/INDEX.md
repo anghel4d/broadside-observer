@@ -5018,6 +5018,20 @@ Frontier radar (even date, 12:00 Europe/Bucharest slot, Saturday 2026-12-26). Ra
 
 _Recount after frontier-2026-12-26: **2969** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2979+**._
 
+### archive-2026-12-28
+
+Archive radar (even date, 00:00 Europe/Bucharest slot, Monday 2026-12-28; fired 23:50 EET Sunday 2026-12-27). Ranks continue from 2979.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2979 | 9 | 2007 | Combinators for Bidirectional Tree Transformations: A Linguistic Approach to the View-Update Problem | languages |
+| 2980 | 9 | 1984 | R-Trees: A Dynamic Index Structure for Spatial Searching | systems |
+| 2981 | 8 | 2014 | Fixed-Rate Compressed Floating-Point Arrays | systems |
+| 2982 | 8 | 2014 | A Survey of Efficient Representations for Independent Unit Vectors | graphics |
+| 2983 | 8 | 2015 | General Incremental Sliding-Window Aggregation | systems |
+
+_Recount after archive-2026-12-28: **2974** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2984+**._
+
 ### archive-2026-12-20
 
 Archive radar (even date, 00:00 Europe/Bucharest on Sunday 2026-12-20; fired 23:53 EET on 2026-12-19). Crossref CGF 2001–2008 (ISSN 0167-7055, 896 <=2017), Crossref proceedings queries (ASPLOS 431, APLQQ 250, EuroSys 234, EGSR 234, VEE 233), and jsoftware.com/papers/ archive (99 <=2017). Live main at first numbering: `0f1b4b0` (2922). Renumbered 2923–2927 → **2926–2930** after `craft-2026-12-21`. Later batches skipped 2926–2934 on purpose, so these ranks stay.
@@ -5030,4 +5044,4 @@ Archive radar (even date, 00:00 Europe/Bucharest on Sunday 2026-12-20; fired 23:
 | 2929 | 9 | 2008 | Shallow Bounding Volume Hierarchies for Fast SIMD Ray Tracing of Incoherent Rays | graphics |
 | 2930 | 9 | 2004 | Coherent Hierarchical Culling: Hardware Occlusion Queries Made Useful | graphics |
 
-_Recount after `archive-2026-12-20`: **2974** unique title cards on main. Ranks 2931–2934 reserved by open PR #274. Next rank **2979+**._
+_Recount after `archive-2026-12-20`: **2979** unique title cards on main. Ranks 2931–2934 reserved by open PR #274. Next rank **2984+**._
