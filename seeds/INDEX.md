@@ -5017,3 +5017,17 @@ Frontier radar (even date, 12:00 Europe/Bucharest slot, Saturday 2026-12-26). Ra
 | 2978 | 8 | 2026 | Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent | agents |
 
 _Recount after frontier-2026-12-26: **2969** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2979+**._
+
+### archive-2026-12-28
+
+Archive radar (even date, 00:00 Europe/Bucharest slot, Monday 2026-12-28; fired 23:50 EET Sunday 2026-12-27). Ranks continue from 2979.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2979 | 9 | 2007 | Combinators for Bidirectional Tree Transformations: A Linguistic Approach to the View-Update Problem | languages |
+| 2980 | 9 | 1984 | R-Trees: A Dynamic Index Structure for Spatial Searching | systems |
+| 2981 | 8 | 2014 | Fixed-Rate Compressed Floating-Point Arrays | systems |
+| 2982 | 8 | 2014 | A Survey of Efficient Representations for Independent Unit Vectors | graphics |
+| 2983 | 8 | 2015 | General Incremental Sliding-Window Aggregation | systems |
+
+_Recount after archive-2026-12-28: **2974** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2984+**._
