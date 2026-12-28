@@ -5032,6 +5032,19 @@ Archive radar (even date, 00:00 Europe/Bucharest slot, Monday 2026-12-28; fired 
 
 _Recount after archive-2026-12-28: **2974** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2984+**._
 
+### curiosity-2026-12-29
+
+Curiosity radar (odd date, 00:00 Europe/Bucharest slot, Tuesday 2026-12-29; fired 23:51 EET Monday 2026-12-28). Ranks continue from 2984.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2984 | 8 | 2026 | The Exact Minimum Distance of the Two-Dimensional Sobol' Sequence | graphics |
+| 2985 | 8 | 2026 | Four questions about circles | maths-foundations |
+| 2986 | 7 | 2026 | On the asymptotic enumeration of simple perfect squared rectangles | maths-foundations |
+| 2987 | 7 | 2026 | The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over Q | maths-foundations |
+
+_Next rank **2988+**. Ranks 2926-2934 still reserved by open PRs #272 and #274._
+
 ### archive-2026-12-20
 
 Archive radar (even date, 00:00 Europe/Bucharest on Sunday 2026-12-20; fired 23:53 EET on 2026-12-19). Crossref CGF 2001–2008 (ISSN 0167-7055, 896 <=2017), Crossref proceedings queries (ASPLOS 431, APLQQ 250, EuroSys 234, EGSR 234, VEE 233), and jsoftware.com/papers/ archive (99 <=2017). Live main at first numbering: `0f1b4b0` (2922). Renumbered 2923–2927 → **2926–2930** after `craft-2026-12-21`. Later batches skipped 2926–2934 on purpose, so these ranks stay.
@@ -5044,4 +5057,4 @@ Archive radar (even date, 00:00 Europe/Bucharest on Sunday 2026-12-20; fired 23:
 | 2929 | 9 | 2008 | Shallow Bounding Volume Hierarchies for Fast SIMD Ray Tracing of Incoherent Rays | graphics |
 | 2930 | 9 | 2004 | Coherent Hierarchical Culling: Hardware Occlusion Queries Made Useful | graphics |
 
-_Recount after `archive-2026-12-20`: **2979** unique title cards on main. Ranks 2931–2934 reserved by open PR #274. Next rank **2984+**._
+_Recount after `archive-2026-12-20`: **2983** unique title cards on main. Ranks 2931–2934 reserved by open PR #274. Next rank **2988+**._
