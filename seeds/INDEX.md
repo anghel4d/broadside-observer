@@ -4902,6 +4902,19 @@ Craft radar (odd date, 12:00 Europe/Bucharest on Monday 2026-12-21; fired 11:53 
 
 _Recount after `craft-2026-12-21`: **2925** unique title cards on main. Next rank **2926+**._
 
+### archive-2026-12-22
+
+Archive radar (even date, 00:00 Europe/Bucharest on Tuesday 2026-12-22; fired 23:52 EET on Monday 2026-12-21). Table-of-contents sweep, round thirteen: Crossref polite-pool (`mailto=radar@broadside.tech`, `until-pub-date:2017-12-31`) bibliographic queries for EGSR / Rendering Techniques, SOSP, OSDI, USENIX ATC, EuroSys, ISMM, POPL, PLDI, ICFP, APL Quote Quad, SIGGRAPH and production-rule systems, plus the `jsoftware.com/papers/` HTML index. Live main before this batch: `bccb5e3`, **2925** unique, max rank **2925**. Renumbered **2926–2929 → 2931–2934** so open PR #272 keeps 2926–2930; later main batches already reserved 2926–2934 and continued from 2935. 5,850 unique unseen records, strict shortlist 26, 4 keepers (0.154, cap 0.20). seed_batch: `archive-2026-12-22`.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2931 | 9 | 2002 | A Simple and Robust Mutation Strategy for the Metropolis Light Transport Algorithm | graphics |
+| 2932 | 8 | 2011 | Multicore Garbage Collection with Local Heaps | systems |
+| 2933 | 8 | 1986 | Empty Frames in SHARP APL | languages |
+| 2934 | 9 | 2003 | The Marriage of Effects and Monads | languages |
+
+_Recount after `archive-2026-12-22`: fills reserved 2931–2934. On current main (**2978** unique, max rank **2987**, hole 2926–2934) this lands **2982** unique; hole **2926–2930** remains for PR #272. Next rank **2988+**._
+
 ### frontier-2026-12-22
 
 Frontier radar (even date, 12:00 Europe/Bucharest on Tuesday 2026-12-22; fired 11:53 EET = 09:53 UTC). Window since the 2026-12-20 noon Frontier run. arXiv pastweek listings (Mon 21 Dec) for cs.AI CL LG PL DC DS GR DB OS SE MA AR PF CR plus Hugging Face daily papers 21–22 Dec. Live main before this batch: `bccb5e3`, **2925** unique, max rank 2925. Ranks start at **2935** on purpose: open PRs #272 (2926–2930) and #274 (2926–2929) hold 2926–2934 once one of them is renumbered. seed_batch: `frontier-2026-12-22`.
