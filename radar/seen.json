@@ -3363,7 +3363,10 @@
     "2612.41443",
     "2612.41368",
     "2612.41320",
-    "2612.39772"
+    "2612.39772",
+    "2612.40175",
+    "2612.40110",
+    "2612.40591"
   ],
   "titles": [
     "\"Close enough?\" An investigation into multiplication errors in LLMs",
@@ -7487,12 +7490,16 @@
     "Rill: Reclaiming Memory from Live Agent MicroVMs",
     "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
     "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses",
-    "Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent"
+    "Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent",
+    "The Exact Minimum Distance of the Two-Dimensional Sobol' Sequence",
+    "Four questions about circles",
+    "On the asymptotic enumeration of simple perfect squared rectangles",
+    "The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over Q"
   ],
-  "updated": "2026-12-26",
+  "updated": "2026-12-29",
   "pass2_batch": "systems-prefill-2026-08-13",
   "pass2_count": 250,
-  "curiosity_batch": "curiosity-2026-12-23",
+  "curiosity_batch": "curiosity-2026-12-29",
   "curiosity_count": 4,
   "craft_batch": "craft-2026-12-23",
   "craft_count": 3,
@@ -9930,7 +9937,11 @@
     "https://arxiv.org/abs/2612.40713",
     "https://arxiv.org/abs/2612.41291",
     "https://arxiv.org/abs/2612.39844",
-    "https://arxiv.org/abs/2612.40356"
+    "https://arxiv.org/abs/2612.40356",
+    "https://arxiv.org/abs/2612.40175",
+    "https://arxiv.org/abs/2612.40110",
+    "https://arxiv.org/abs/2612.40591",
+    "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026"
   ],
   "rc_wip_batch": "radiance-cascades-wip-2026-08-20",
   "rc_wip_count": 8,
@@ -68325,5 +68336,39 @@
     "shortlist": 26,
     "keepers": 5,
     "keep_rate": 0.192
+  },
+  "curiosity_2026_12_29_batch": "curiosity-2026-12-29",
+  "curiosity_2026_12_29_count": 4,
+  "curiosity_2026_12_29_arxiv": [
+    "2612.40175",
+    "2612.40110",
+    "2612.40591"
+  ],
+  "curiosity_2026_12_29_titles": [
+    "The Exact Minimum Distance of the Two-Dimensional Sobol' Sequence",
+    "Four questions about circles",
+    "On the asymptotic enumeration of simple perfect squared rectangles",
+    "The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over Q"
+  ],
+  "curiosity_2026_12_29_urls": [
+    "https://arxiv.org/abs/2612.40175",
+    "https://arxiv.org/abs/2612.40110",
+    "https://arxiv.org/abs/2612.40591",
+    "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026"
+  ],
+  "curiosity_2026_12_29_shortlist": 33,
+  "curiosity_2026_12_29_near_keepers": [
+    "2612.41055 (liquid-rope meandering/pearling, Floquet tongues and anti-tongues)",
+    "2612.40485 (six-vertex arctic curves via tangent method)",
+    "2612.41444 (nonlinearity-induced active cooling)",
+    "2612.40505 (algebraic limit cycles of every even degree)",
+    "2612.40666 (infinite Delaunay triangulations)",
+    "hn:51079811 (neural nets in SMB1 via ACE)"
+  ],
+  "curiosity_2026_12_29_funnel": {
+    "raw": 379,
+    "unique_unseen": 379,
+    "shortlist": 33,
+    "keepers": 4
   }
 }
