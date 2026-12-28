@@ -5031,4 +5031,16 @@ Archive radar (even date, 00:00 Europe/Bucharest slot, Monday 2026-12-28; fired 
 | 2983 | 8 | 2015 | General Incremental Sliding-Window Aggregation | systems |
 
 _Recount after archive-2026-12-28: **2974** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274. Next rank **2984+**._
-\n## curiosity-2026-12-29\n\nCuriosity radar (odd date, 00:00 Europe/Bucharest slot, Tuesday 2026-12-29; fired 23:51 EET Monday 2026-12-28). Ranks continue from 2984.\n\n| rank | score | year | title | pool |\n|---|---|---|---|---|\n| 2984 | 8 | 2026 | The Exact Minimum Distance of the Two-Dimensional Sobol' Sequence | graphics |\n| 2985 | 8 | 2026 | Four questions about circles | maths-foundations |\n| 2986 | 7 | 2026 | On the asymptotic enumeration of simple perfect squared rectangles | maths-foundations |\n| 2987 | 7 | 2026 | The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over Q | maths-foundations |\n\n_Next rank **2988+**. Ranks 2926-2934 still reserved by open PRs #272 and #274._\n
+
+### curiosity-2026-12-29
+
+Curiosity radar (odd date, 00:00 Europe/Bucharest slot, Tuesday 2026-12-29; fired 23:51 EET Monday 2026-12-28). Ranks continue from 2984.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2984 | 8 | 2026 | The Exact Minimum Distance of the Two-Dimensional Sobol' Sequence | graphics |
+| 2985 | 8 | 2026 | Four questions about circles | maths-foundations |
+| 2986 | 7 | 2026 | On the asymptotic enumeration of simple perfect squared rectangles | maths-foundations |
+| 2987 | 7 | 2026 | The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over Q | maths-foundations |
+
+_Next rank **2988+**. Ranks 2926-2934 still reserved by open PRs #272 and #274._
