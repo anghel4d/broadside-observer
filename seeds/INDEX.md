@@ -5045,6 +5045,20 @@ Curiosity radar (odd date, 00:00 Europe/Bucharest slot, Tuesday 2026-12-29; fire
 
 _Next rank **2988+**. Ranks 2926-2934 still reserved by open PRs #272 and #274._
 
+### craft-2026-12-29
+
+Craft radar (odd date, 12:00 Europe/Bucharest slot, Tuesday 2026-12-29; fired 11:45 EET). Ranks continue from 2988.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2988 | 9 | 2020 | Hash Functions for GPU Rendering | graphics |
+| 2989 | 9 | 2021 | Improved Shader and Texture Level of Detail Using Ray Cones | graphics |
+| 2990 | 8 | 2024 | Aggregating Funnels for Faster Fetch&Add and Queues | systems |
+| 2991 | 8 | 2026 | Fusing DG-FEM Array Programs into Mega-kernels: An Automatic Code Generation Approach | language |
+| 2992 | 8 | 2024 | OpenIVM: a SQL-to-SQL Compiler for Incremental Computations | systems |
+
+_Next rank **2993+**. Ranks 2926-2934 still reserved by open PRs #272 and #274._
+
 ### archive-2026-12-20
 
 Archive radar (even date, 00:00 Europe/Bucharest on Sunday 2026-12-20; fired 23:53 EET on 2026-12-19). Crossref CGF 2001–2008 (ISSN 0167-7055, 896 <=2017), Crossref proceedings queries (ASPLOS 431, APLQQ 250, EuroSys 234, EGSR 234, VEE 233), and jsoftware.com/papers/ archive (99 <=2017). Live main at first numbering: `0f1b4b0` (2922). Renumbered 2923–2927 → **2926–2930** after `craft-2026-12-21`. Later batches skipped 2926–2934 on purpose, so these ranks stay.
@@ -5057,4 +5071,4 @@ Archive radar (even date, 00:00 Europe/Bucharest on Sunday 2026-12-20; fired 23:
 | 2929 | 9 | 2008 | Shallow Bounding Volume Hierarchies for Fast SIMD Ray Tracing of Incoherent Rays | graphics |
 | 2930 | 9 | 2004 | Coherent Hierarchical Culling: Hardware Occlusion Queries Made Useful | graphics |
 
-_Recount after `archive-2026-12-20`: **2983** unique title cards on main. Ranks 2931–2934 reserved by open PR #274. Next rank **2988+**._
+_Recount after `archive-2026-12-20`: **2988** unique title cards on main. Ranks 2931–2934 reserved by open PR #274. Next rank **2993+**._

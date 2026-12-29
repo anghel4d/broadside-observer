@@ -3366,7 +3366,10 @@
     "2612.39772",
     "2612.40175",
     "2612.40110",
-    "2612.40591"
+    "2612.40591",
+    "2411.14420",
+    "2612.42996",
+    "2404.16486"
   ],
   "titles": [
     "\"Close enough?\" An investigation into multiplication errors in LLMs",
@@ -7499,15 +7502,20 @@
     "The Exact Minimum Distance of the Two-Dimensional Sobol' Sequence",
     "Four questions about circles",
     "On the asymptotic enumeration of simple perfect squared rectangles",
-    "The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over Q"
+    "The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over Q",
+    "Hash Functions for GPU Rendering",
+    "Improved Shader and Texture Level of Detail Using Ray Cones",
+    "Aggregating Funnels for Faster Fetch&Add and Queues",
+    "Fusing DG-FEM Array Programs into Mega-kernels: An Automatic Code Generation Approach",
+    "OpenIVM: a SQL-to-SQL Compiler for Incremental Computations"
   ],
   "updated": "2026-12-29",
   "pass2_batch": "systems-prefill-2026-08-13",
   "pass2_count": 250,
   "curiosity_batch": "curiosity-2026-12-29",
   "curiosity_count": 4,
-  "craft_batch": "craft-2026-12-23",
-  "craft_count": 3,
+  "craft_batch": "craft-2026-12-29",
+  "craft_count": 5,
   "archive_batch": "archive-2026-12-18",
   "archive_count": 5,
   "frontier_batch": "frontier-2026-12-26",
@@ -9901,7 +9909,6 @@
     "https://www.terathon.com/",
     "https://www.thesalmons.org/john/random123/papers/random123sc11.pdf",
     "https://www.tuhh.de/ti3/paper/rump/OgRuOi05.pdf",
-    "https://www.uni-ulm.de/fileadmin/website_uni_ulm/iui.inst.100/institut/Papers/QBVH.pdf",
     "https://www.unicode.org/reports/tr29/",
     "https://www.unicode.org/reports/tr36/",
     "https://www.unicode.org/reports/tr55/",
@@ -9956,7 +9963,13 @@
     "https://arxiv.org/abs/2612.40175",
     "https://arxiv.org/abs/2612.40110",
     "https://arxiv.org/abs/2612.40591",
-    "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026"
+    "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+    "https://jcgt.org/published/0009/03/02/",
+    "https://jcgt.org/published/0010/01/01/",
+    "https://arxiv.org/abs/2411.14420",
+    "https://arxiv.org/abs/2612.42996",
+    "https://arxiv.org/abs/2404.16486",
+    "https://www.uni-ulm.de/fileadmin/website_uni_ulm/iui.inst.100/institut/Papers/QBVH.pdf"
   ],
   "rc_wip_batch": "radiance-cascades-wip-2026-08-20",
   "rc_wip_count": 8,
@@ -68385,6 +68398,66 @@
     "unique_unseen": 379,
     "shortlist": 33,
     "keepers": 4
+  },
+  "craft_2026_12_29_batch": "craft-2026-12-29",
+  "craft_2026_12_29_count": 5,
+  "craft_2026_12_29_arxiv": [
+    "2411.14420",
+    "2612.42996",
+    "2404.16486"
+  ],
+  "craft_2026_12_29_titles": [
+    "Hash Functions for GPU Rendering",
+    "Improved Shader and Texture Level of Detail Using Ray Cones",
+    "Aggregating Funnels for Faster Fetch&Add and Queues",
+    "Fusing DG-FEM Array Programs into Mega-kernels: An Automatic Code Generation Approach",
+    "OpenIVM: a SQL-to-SQL Compiler for Incremental Computations"
+  ],
+  "craft_2026_12_29_urls": [
+    "https://jcgt.org/published/0009/03/02/",
+    "https://jcgt.org/published/0010/01/01/",
+    "https://arxiv.org/abs/2411.14420",
+    "https://arxiv.org/abs/2612.42996",
+    "https://arxiv.org/abs/2404.16486"
+  ],
+  "craft_2026_12_29_near_keepers": [
+    "2410.19102",
+    "2612.43612",
+    "2504.11652",
+    "2612.37907",
+    "https://jcgt.org/published/0010/02/02",
+    "https://jcgt.org/published/0009/04/01"
+  ],
+  "craft_2026_12_29_shortlist": [
+    "https://jcgt.org/published/0009/03/02/",
+    "https://jcgt.org/published/0010/01/01/",
+    "2411.14420",
+    "2612.42996",
+    "2404.16486",
+    "2410.19102",
+    "2612.43612",
+    "2504.11652",
+    "2612.37907",
+    "https://jcgt.org/published/0010/02/02",
+    "https://jcgt.org/published/0009/04/01",
+    "https://jcgt.org/published/0007/04/01",
+    "https://jcgt.org/published/0002/01/03",
+    "https://jcgt.org/published/0010/03/02",
+    "https://jcgt.org/published/0011/03/04",
+    "https://jcgt.org/published/0010/02/04",
+    "https://jcgt.org/published/0006/01/01",
+    "https://jcgt.org/published/0004/03/02",
+    "2602.12949",
+    "2612.41484"
+  ],
+  "craft_2026_12_29_funnel": {
+    "raw": 1666,
+    "unique": 1589,
+    "unique_unseen": 1063,
+    "cheap_filtered": 537,
+    "shortlist": 20,
+    "keepers": 5,
+    "keep_rate": 0.25
   },
   "archive_2026_12_20_batch": "archive-2026-12-20",
   "archive_2026_12_20_count": 5,
