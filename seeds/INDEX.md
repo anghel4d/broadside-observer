@@ -5044,3 +5044,17 @@ Curiosity radar (odd date, 00:00 Europe/Bucharest slot, Tuesday 2026-12-29; fire
 | 2987 | 7 | 2026 | The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over Q | maths-foundations |
 
 _Next rank **2988+**. Ranks 2926-2934 still reserved by open PRs #272 and #274._
+
+### craft-2026-12-29
+
+Craft radar (odd date, 12:00 Europe/Bucharest slot, Tuesday 2026-12-29; fired 11:45 EET). Ranks continue from 2988.
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2988 | 9 | 2020 | Hash Functions for GPU Rendering | graphics |
+| 2989 | 9 | 2021 | Improved Shader and Texture Level of Detail Using Ray Cones | graphics |
+| 2990 | 8 | 2024 | Aggregating Funnels for Faster Fetch&Add and Queues | systems |
+| 2991 | 8 | 2026 | Fusing DG-FEM Array Programs into Mega-kernels: An Automatic Code Generation Approach | language |
+| 2992 | 8 | 2024 | OpenIVM: a SQL-to-SQL Compiler for Incremental Computations | systems |
+
+_Next rank **2993+**. Ranks 2926-2934 still reserved by open PRs #272 and #274._
