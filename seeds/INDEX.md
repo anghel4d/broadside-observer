@@ -5059,6 +5059,19 @@ Craft radar (odd date, 12:00 Europe/Bucharest slot, Tuesday 2026-12-29; fired 11
 
 _Next rank **2993+**. Ranks 2926-2934 still reserved by open PRs #272 and #274._
 
+### archive-2026-12-30
+
+Archive radar (even date, 00:00 Europe/Bucharest slot, Wednesday 2026-12-30; fired 23:46 EET Tuesday 2026-12-29). Ranks continue from 2998 (2993-2997 reserved for five unpushed curiosity cards).
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2998 | 8 | 1992 | Lock-Free Garbage Collection for Multiprocessors | systems |
+| 2999 | 7 | 1993 | Surpassing the Information Theoretic Bound with Fusion Trees | maths-foundations |
+| 3000 | 9 | 1996 | An Incremental Algorithm for a Generalization of the Shortest-Path Problem | game-ai |
+| 3001 | 8 | 1981 | New Hash Functions and Their Use in Authentication and Set Equality | systems |
+
+_Recount after archive-2026-12-30: **2984** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274; 2993-2997 reserved for unpushed curiosity cards. Next rank **3002+**._
+
 ### archive-2026-12-20
 
 Archive radar (even date, 00:00 Europe/Bucharest on Sunday 2026-12-20; fired 23:53 EET on 2026-12-19). Crossref CGF 2001–2008 (ISSN 0167-7055, 896 <=2017), Crossref proceedings queries (ASPLOS 431, APLQQ 250, EuroSys 234, EGSR 234, VEE 233), and jsoftware.com/papers/ archive (99 <=2017). Live main at first numbering: `0f1b4b0` (2922). Renumbered 2923–2927 → **2926–2930** after `craft-2026-12-21`. Later batches skipped 2926–2934 on purpose, so these ranks stay.
@@ -5071,4 +5084,4 @@ Archive radar (even date, 00:00 Europe/Bucharest on Sunday 2026-12-20; fired 23:
 | 2929 | 9 | 2008 | Shallow Bounding Volume Hierarchies for Fast SIMD Ray Tracing of Incoherent Rays | graphics |
 | 2930 | 9 | 2004 | Coherent Hierarchical Culling: Hardware Occlusion Queries Made Useful | graphics |
 
-_Recount after `archive-2026-12-20`: **2988** unique title cards on main. Ranks 2931–2934 reserved by open PR #274. Next rank **2993+**._
+_Recount after `archive-2026-12-20`: **2992** unique title cards on main. Ranks 2931–2934 reserved by open PR #274; 2993–2997 reserved for unpushed curiosity cards. Next rank **3002+**._
