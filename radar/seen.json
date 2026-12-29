@@ -7504,7 +7504,7 @@
     "Fusing DG-FEM Array Programs into Mega-kernels: An Automatic Code Generation Approach",
     "OpenIVM: a SQL-to-SQL Compiler for Incremental Computations"
   ],
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "pass2_batch": "systems-prefill-2026-08-13",
   "pass2_count": 250,
   "curiosity_batch": "curiosity-2026-12-29",
@@ -68443,5 +68443,84 @@
     "shortlist": 20,
     "keepers": 5,
     "keep_rate": 0.25
+  },
+  "archive_2026_12_30_batch": [
+    "2998-lock-free-garbage-collection-for-multiprocessors",
+    "2999-surpassing-the-information-theoretic-bound-with-fusion-trees",
+    "3000-an-incremental-algorithm-for-a-generalization-of-the-shortest-path-problem",
+    "3001-new-hash-functions-and-their-use-in-authentication-and-set-equality"
+  ],
+  "archive_2026_12_30_count": 4,
+  "archive_2026_12_30_titles": [
+    "Lock-Free Garbage Collection for Multiprocessors",
+    "Surpassing the Information Theoretic Bound with Fusion Trees",
+    "An Incremental Algorithm for a Generalization of the Shortest-Path Problem",
+    "New Hash Functions and Their Use in Authentication and Set Equality"
+  ],
+  "archive_2026_12_30_urls": [
+    "https://doi.org/10.1109/71.139204",
+    "https://bitsavers.org/pdf/dec/tech_reports/CRL-90-9.pdf",
+    "https://doi.org/10.1016/0022-0000(93)90040-4",
+    "https://users.cs.utah.edu/~pandey/courses/cs6968/spring23/papers/fusiontree.pdf",
+    "https://doi.org/10.1006/jagm.1996.0046",
+    "https://research.cs.wisc.edu/wpis/papers/jalg96.pdf",
+    "https://doi.org/10.1016/0022-0000(81)90033-7",
+    "https://archive.org/details/wegman-m.-n.-carter-j.-l.-1981.-new-hash-functions-and-their-use-in-authenticati"
+  ],
+  "archive_2026_12_30_arxiv": [],
+  "archive_2026_12_30_shortlist": [
+    "Lock-free garbage collection for multiprocessors (Herlihy & Moss, IEEE TPDS 1992) — KEPT 2998",
+    "Surpassing the information theoretic bound with fusion trees (Fredman & Willard, JCSS 1993) — KEPT 2999",
+    "An Incremental Algorithm for a Generalization of the Shortest-Path Problem (Ramalingam & Reps, J. Algorithms 1996) — KEPT 3000",
+    "New hash functions and their use in authentication and set equality (Wegman & Carter, JCSS 1981) — KEPT 3001",
+    "Efficient and Reliable Lock-Free Memory Reclamation Based on Reference Counting (Gidenstam, Papatriantafilou, Sundell & Tsigas, IEEE TPDS 2009) — NEAR KEEPER",
+    "Selection predicate indexing for active databases using interval skip lists (Hanson & Johnson, Information Systems 1996) — NEAR KEEPER",
+    "Parallel rule firing in production systems (Ishida, IEEE TKDE 1991) — NEAR KEEPER",
+    "A loop transformation theory and an algorithm to maximize parallelism (Wolf & Lam, IEEE TPDS 1991) — NEAR KEEPER",
+    "Incremental recomputation of active relational expressions (Qian & Wiederhold, IEEE TKDE 1991) — NEAR KEEPER",
+    "Least fixed point of a functor (Adámek & Koubek, JCSS 1979) — NEAR KEEPER",
+    "Locality and bounding-box quality of two-dimensional space-filling curves (Haverkort & Walderveen, Computational Geometry 2010) — NEAR KEEPER",
+    "Time-Based Software Transactional Memory (Felber, Fetzer, Marlier & Riegel, IEEE TPDS 2010) — SCREENED",
+    "Stack-based scheduling of realtime processes (Baker, Real-Time Systems 1991) — SCREENED",
+    "Main memory database systems: an overview (Garcia-Molina & Salem, IEEE TKDE 1992) — SCREENED",
+    "Two-tree algorithms for full bandwidth broadcast, reduction and scan (Sanders, Speck & Träff, Parallel Computing 2009) — SCREENED",
+    "A survey of strategies in rule-based program transformation systems (Visser, J. Symbolic Computation 2005) — SCREENED",
+    "Multiresolution hierarchies on unstructured triangle meshes (Kobbelt, Vorsatz & Seidel, Computational Geometry 1999) — SCREENED",
+    "The organization and performance of a TREAT-based production system compiler (Miranker & Lofaso, IEEE TKDE 1991) — SCREENED",
+    "A storage scheme for extendible arrays (Otoo & Merrett, Computing 1983) — SCREENED",
+    "Fractional cascading: I. A data structuring technique (Chazelle & Guibas, Algorithmica 1986) — CARRY-OVER, NOT KEPT",
+    "Lazy task creation: a technique for increasing the granularity of parallel programs (Mohr, Kranz & Halstead, IEEE TPDS 1991) — CARRY-OVER, NOT KEPT"
+  ],
+  "archive_2026_12_30_near_keepers": [
+    "Efficient and Reliable Lock-Free Memory Reclamation Based on Reference Counting (Gidenstam, Papatriantafilou, Sundell & Tsigas, IEEE TPDS 2009, 10.1109/tpds.2008.167) — lock-free reference-counting reclamation with a bound on unreclaimed memory; strong but overlaps 2998 and the existing memory-reclamation lineage, deferred for keep rate",
+    "Selection predicate indexing for active databases using interval skip lists (Hanson & Johnson, Information Systems 1996, 10.1016/0306-4379(96)00015-4) — interval skip lists to index rule/trigger selection predicates; fits production-rule matching, but no open full text found (only ScienceDirect abstract and UFDC catalog page), deferred",
+    "Parallel rule firing in production systems (Ishida, IEEE TKDE 1991, 10.1109/69.75883) — parallel firing of production rules (title/abstract-level screen); Rete/OPS5 lineage, deferred for keep rate",
+    "A loop transformation theory and an algorithm to maximize parallelism (Wolf & Lam, IEEE TPDS 1991, 10.1109/71.97902) — loop transformation theory for maximizing parallelism (title-level screen); relevant to ano loop scheduling, deferred for keep rate",
+    "Incremental recomputation of active relational expressions (Qian & Wiederhold, IEEE TKDE 1991, 10.1109/69.91063) — incremental recomputation of active relational expressions (title-level screen); incremental-computation lineage already dense, deferred",
+    "Least fixed point of a functor (Adámek & Koubek, JCSS 1979, 10.1016/0022-0000(79)90026-6) — category-theory classic on least fixed points of functors (title-level screen); deferred, weak build bridge",
+    "Locality and bounding-box quality of two-dimensional space-filling curves (Haverkort & Walderveen, Computational Geometry 2010, 10.1016/j.comgeo.2009.06.002) — space-filling-curve locality and bounding-box quality (title-level screen); spatial index/ECS layout relevance, deferred for keep rate"
+  ],
+  "archive_2026_12_30_screened": [
+    "Time-Based Software Transactional Memory (Felber, Fetzer, Marlier & Riegel, IEEE TPDS 2010, 10.1109/tpds.2010.49)",
+    "Stack-based scheduling of realtime processes (Baker, Real-Time Systems 1991, 10.1007/bf00365393)",
+    "Main memory database systems: an overview (Garcia-Molina & Salem, IEEE TKDE 1992, 10.1109/69.180602)",
+    "Two-tree algorithms for full bandwidth broadcast, reduction and scan (Sanders, Speck & Träff, Parallel Computing 2009, 10.1016/j.parco.2009.09.001)",
+    "A survey of strategies in rule-based program transformation systems (Visser, J. Symbolic Computation 2005, 10.1016/j.jsc.2004.12.011)",
+    "Multiresolution hierarchies on unstructured triangle meshes (Kobbelt, Vorsatz & Seidel, Computational Geometry 1999, 10.1016/s0925-7721(99)00032-2)",
+    "The organization and performance of a TREAT-based production system compiler (Miranker & Lofaso, IEEE TKDE 1991, 10.1109/69.75882)",
+    "A storage scheme for extendible arrays (Otoo & Merrett, Computing 1983, 10.1007/bf02247933)",
+    "Fractional cascading: I. A data structuring technique (Chazelle & Guibas, Algorithmica 1986, 10.1007/bf01840440) — carry-over near keeper from archive-2026-10-30, re-screened; not kept (no new reason to promote over fresh keepers)",
+    "Lazy task creation: a technique for increasing the granularity of parallel programs (Mohr, Kranz & Halstead, IEEE TPDS 1991, 10.1109/71.86103) — carry-over near keeper from archive-2026-10-18, re-screened; not kept"
+  ],
+  "archive_2026_12_30_funnel": {
+    "raw_records": 28606,
+    "unique_titles": 24510,
+    "already_seen": 41,
+    "unique_unseen": 24469,
+    "cheap_filter_slice": 8090,
+    "keyword_scored": 5570,
+    "shortlist": 21,
+    "keepers": 4,
+    "keep_rate": 0.19
   }
 }

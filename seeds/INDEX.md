@@ -5058,3 +5058,16 @@ Craft radar (odd date, 12:00 Europe/Bucharest slot, Tuesday 2026-12-29; fired 11
 | 2992 | 8 | 2024 | OpenIVM: a SQL-to-SQL Compiler for Incremental Computations | systems |
 
 _Next rank **2993+**. Ranks 2926-2934 still reserved by open PRs #272 and #274._
+
+### archive-2026-12-30
+
+Archive radar (even date, 00:00 Europe/Bucharest slot, Wednesday 2026-12-30; fired 23:46 EET Tuesday 2026-12-29). Ranks continue from 2998 (2993-2997 reserved for five unpushed curiosity cards).
+
+| rank | score | year | title | pool |
+|---|---|---|---|---|
+| 2998 | 8 | 1992 | Lock-Free Garbage Collection for Multiprocessors | systems |
+| 2999 | 7 | 1993 | Surpassing the Information Theoretic Bound with Fusion Trees | maths-foundations |
+| 3000 | 9 | 1996 | An Incremental Algorithm for a Generalization of the Shortest-Path Problem | game-ai |
+| 3001 | 8 | 1981 | New Hash Functions and Their Use in Authentication and Set Equality | systems |
+
+_Recount after archive-2026-12-30: **2984** unique title cards on main. Ranks 2926-2934 still reserved by open PRs #272 and #274; 2993-2997 reserved for unpushed curiosity cards. Next rank **3002+**._
